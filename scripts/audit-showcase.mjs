@@ -5,13 +5,16 @@ import crypto from 'node:crypto';
 import sharp from 'sharp';
 const model=JSON.parse(await fs.readFile('content/apps.json','utf8'));
 const source=process.argv[2];
-const records=[];let bytes=0;
+const records=[],seen=new Map();let bytes=0;
 for(const app of model.apps)for(const capture of app.images){
  if(!capture.sha256||capture.sources.length!==[768,1280,1920,2560].filter(width=>width<=capture.width).length)throw Error('Import incomplete: '+capture.sourceFilename);
  const file=`${capture.base}/full.webp`,meta=await sharp(file).metadata();
  if(meta.width!==capture.width||meta.height!==capture.height)throw Error('Incorrect dimensions: '+file);
  const fullDigest=crypto.createHash('sha256').update(await fs.readFile(file)).digest('hex');
  if(fullDigest!==capture.sha256)throw Error('Full-resolution asset differs from manifest: '+file);
+ const scene=`${app.id}/${capture.theme}/${fullDigest}`;
+ if(seen.has(scene))throw Error(`Duplicate capture for ${app.name}: ${seen.get(scene)} and ${capture.sourceFilename}`);
+ seen.set(scene,capture.sourceFilename);
  if(source){
   const digest=crypto.createHash('sha256').update(await fs.readFile(path.join(source,capture.sourceFilename))).digest('hex');
   if(digest!==(capture.sourceSha256 || capture.sha256))throw Error('Source hash mismatch: '+capture.sourceFilename);

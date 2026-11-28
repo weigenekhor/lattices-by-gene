@@ -66,6 +66,7 @@ export function layoutVariant(data,theme,width){
 export function desktopWorkspace(shell,model){
  const container=document.createElement('section');container.className='desktop-workspace';container.hidden=true;
  const parent=shell.querySelector('.app-content');parent.append(container);
+ const title=shell.querySelector('.app-greeting'),homeTitle=title?.innerHTML;
  const cache=new Map();let active=null,request=0,lastVariant=null;
  let warmScope='',warmHandle=null;
  const views=createWorkspaceViewCache((variant,key)=>{
@@ -99,15 +100,17 @@ export function desktopWorkspace(shell,model){
   container.setAttribute('aria-label',model.apps.find(a=>a.id===active).name+' — desktop layout');
   warmArrangements(theme);
  }
- function close(){request++;stopWarming();active=null;lastVariant=null;views.clear();container.replaceChildren();container.hidden=true;shell.querySelector('.app-home').classList.remove('workspace-open');shell.querySelectorAll('[data-locate-app]').forEach(b=>b.removeAttribute('aria-current'));shell.querySelector('[data-home]').setAttribute('aria-current','page');}
+ function close(){request++;stopWarming();active=null;lastVariant=null;views.clear();container.replaceChildren();container.hidden=true;shell.querySelector('.app-home').classList.remove('workspace-open');shell.querySelectorAll('[data-locate-app]').forEach(b=>b.removeAttribute('aria-current'));shell.querySelector('[data-home]').setAttribute('aria-current','page');if(title){title.innerHTML=homeTitle;title.classList.remove('app-greeting-workspace');}}
  async function open(id){
-  if(!model.apps.some(a=>a.id===id))return;
+  const app=model.apps.find(a=>a.id===id);
+  if(!app)return;
   stopWarming();views.clear();
   active=id;lastVariant=null;const token=++request;
+  if(title){title.textContent=app.name;title.classList.add('app-greeting-workspace');}
   container.hidden=false;container.innerHTML='';shell.querySelector('.app-home').classList.add('workspace-open');shell.querySelector('[data-home]').removeAttribute('aria-current');
   shell.querySelectorAll('[data-locate-app]').forEach(b=>{if(b.dataset.locateApp===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(!cache.has(id)){
-   try{const response=await fetch(`content/desktop-layouts/${id}.json?v=20261114-met-layout`);if(!response.ok)throw Error('Layout unavailable');cache.set(id,await response.json());}
+   try{const response=await fetch(`content/desktop-layouts/${id}.json?v=202612-refresh`);if(!response.ok)throw Error('Layout unavailable');cache.set(id,await response.json());}
    catch{if(active===id&&request===token){const status=document.createElement('p');status.className='desktop-load-error';status.textContent='The desktop layout could not load. Select the application again to retry.';container.append(status);}return;}
   }
   if(active===id&&request===token)draw();
