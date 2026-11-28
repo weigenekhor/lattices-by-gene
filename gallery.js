@@ -159,7 +159,8 @@ async function showViewerSlide(index){
  if(request!==viewerRequest||!viewer.open)return;
  current.srcset='';current.src=next.src;current.alt=next.alt;current.width=capture.width;current.height=capture.height;
  loading.hidden=true;loading.textContent='Loading capture…';
- const preload=new Image();preload.src=`${app.images[(viewerIndex+1)%app.images.length].base}/2560.webp`;
+ const nextCapture=app.images[(viewerIndex+1)%app.images.length];
+ const preload=new Image();preload.src=asset(nextCapture,nextCapture.sources.at(-1)?.src||`${nextCapture.base}/full.webp`);
 }
 viewer.querySelector('[data-viewer-close]').addEventListener('click',()=>viewer.close());
 viewer.querySelector('[data-viewer-prev]').addEventListener('click',()=>showViewerSlide(viewerIndex-1));
