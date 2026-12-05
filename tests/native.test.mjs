@@ -191,7 +191,7 @@ test('Hero opens desktop layouts without replacing the screenshot gallery or app
  assert.match(html,/data-product-status>Pentimento</);
  const credit=html.slice(html.indexOf('<section class="authorship'),html.indexOf('<footer class="ending'));
  const words=credit.replace(/<svg[\s\S]*?<\/svg>/g,'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
- assert.equal(words,'BUILT BY GENE The work is personal. The standard isn’t. Wei Gene Khor | latticesbygene.com Email LinkedIn');
+ assert.equal(words,'BUILT BY GENE The work is personal. The standard isn’t. Wei Gene Khor | LatticesByGene.com Email LinkedIn');
 });
 
 test('Gallery body clicks advance while the dedicated expand control remains separate',async()=>{

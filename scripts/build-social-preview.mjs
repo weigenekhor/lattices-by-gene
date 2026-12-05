@@ -11,7 +11,7 @@ const artwork = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="63
 <text x="60" y="302" font-size="146" fill="#e9edf0">LATTICES</text>
 <path d="M66 354H1134" stroke="#242529"/>
 <text x="66" y="439" font-size="36" fill="#a6a6a6">Built around real engineering work.</text>
-<text x="66" y="568" font-size="20" fill="#aaa4af">latticesbygene.com</text>
+<text x="66" y="568" font-size="20" fill="#aaa4af">LatticesByGene.com</text>
 </g></svg>`;
 await sharp(Buffer.from(artwork)).png().toFile('assets/social-preview.png');
 console.log('Rendered the Lattices social preview from vector artwork.');

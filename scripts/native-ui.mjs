@@ -45,8 +45,8 @@ function information(model){
  ].map(([text,height])=>`<div class="info-copy">${nativeText(text,{width:170,height,size:12,wrap:true,top:true,lineHeight:16/12})}</div>`).join('');
  const fields=[['VERSION','Pentimento'],['APPLICATIONS',model.apps.length],['STARTED','August 2022'],['AGE',calendarAge()],['UPDATED',model.softwareInfo.details.Updated]];
  const rows=fields.map(([key,value])=>`<div><dt>${nativeText(key,{width:67,height:17,size:9})}</dt><dd${key==='AGE'?' data-info-age':''}>${nativeText(value,{width:99,height:17,size:11.5})}</dd></div>`).join('');
- const links=[['website','latticesbygene.com','https://latticesbygene.com/'],['support','weigenekhor@gmail.com','mailto:weigenekhor@gmail.com']];
- const contacts=links.map(([kind,label,url])=>`<a class="info-link info-${kind}" href="${url}" title="${url}"><i aria-hidden="true"></i>${nativeText(label,{width:119,height:27,size:9.73})}<i class="info-external" aria-hidden="true"></i></a>`).join('');
+ const links=[['website','LatticesByGene.com','https://latticesbygene.com/'],['support','weigenekhor@gmail.com','mailto:weigenekhor@gmail.com']];
+ const contacts=links.map(([kind,label,url])=>`<a class="info-link info-${kind}" href="${url}" title="${kind==='website'?label:url}"><i aria-hidden="true"></i>${nativeText(label,{width:119,height:27,size:9.73})}<i class="info-external" aria-hidden="true"></i></a>`).join('');
  return `<div class="info-live"><div class="info-introduction">${infoLogo()}
   <div class="info-wordmark"><svg viewBox="0 0 170 36" role="img" aria-label="LATTICES"><text x="85" y="26" text-anchor="middle">LATTICES</text></svg></div>
   <div class="info-edition">${nativeText('PENTIMENTO',{width:170,height:21,size:10,letterSpacing:2.6,align:'center'})}</div><hr>${copy}</div>
