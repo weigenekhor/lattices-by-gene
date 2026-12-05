@@ -70,7 +70,8 @@ test('Built page links resolve under a Pages subpath as well as the custom domai
  assert.deepEqual([width,height],[1200,630]);
  assert.match(html,/property="og:image:width" content="1200"/);
  assert.match(html,/property="og:image:height" content="630"/);
- assert.match(html,/property="og:image:alt" content="Lattices engineering applications and the desktop Home window"/);
+ assert.match(html,/property="og:image:alt" content="The silver Lattices mark over a graphite wafer"/);
+ assert.doesNotMatch(html.match(/<head>[\s\S]*?<\/head>/)[0],/engineering applications/i);
  assert.doesNotMatch(html,/C:[\\/]|<canvas|<iframe|experience\.js|image-viewer\.js|three years|I built|WebGL/i);
  assert.match(html,/Built against inefficiency\./);
  assert.match(html,/mailto:weigenekhor@gmail\.com/);
