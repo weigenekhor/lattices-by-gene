@@ -59,8 +59,18 @@ test('Built page links resolve under a Pages subpath as well as the custom domai
  }
  assert.equal((await fs.readFile('CNAME','utf8')).trim(),'latticesbygene.com');
  assert.match(html,/<title>Lattices by Gene<\/title>/);
- const social=html.match(/property="og:image" content="https:\/\/latticesbygene.com\/([^"]+)"/);
- assert.ok(social);await fs.access(social[1]);
+ const social=html.match(/property="og:image" content="([^"]+)"/);
+ assert.ok(social);
+ const shareImage=new URL(social[1]);
+ assert.equal(shareImage.origin,'https://latticesbygene.com');
+ assert.equal(shareImage.pathname,'/assets/social-preview.png');
+ const shareBytes=await fs.readFile(shareImage.pathname.slice(1));
+ assert.equal(shareImage.searchParams.get('v'),createHash('sha256').update(shareBytes).digest('hex').slice(0,10));
+ const {width,height}=await sharp(shareBytes).metadata();
+ assert.deepEqual([width,height],[1200,630]);
+ assert.match(html,/property="og:image:width" content="1200"/);
+ assert.match(html,/property="og:image:height" content="630"/);
+ assert.match(html,/property="og:image:alt" content="Lattices engineering applications and the desktop Home window"/);
  assert.doesNotMatch(html,/C:[\\/]|<canvas|<iframe|experience\.js|image-viewer\.js|three years|I built|WebGL/i);
  assert.match(html,/Built against inefficiency\./);
  assert.match(html,/mailto:weigenekhor@gmail\.com/);
