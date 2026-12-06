@@ -4749,7 +4749,7 @@
         {
           "sourceFilename": "original/manufacts2.webp",
           "theme": "imprimatura",
-          "caption": "Realized Yield and Reach Rate by structure",
+          "caption": "Recorded wafer losses by reason",
           "base": "assets/screens/manufacts/imprimatura-2",
           "width": 1920,
           "height": 1280,
@@ -4969,7 +4969,7 @@
         {
           "sourceFilename": "void/manufacts2.webp",
           "theme": "tenebrismo",
-          "caption": "Realized Yield and Reach Rate by structure",
+          "caption": "Recorded wafer losses by reason",
           "base": "assets/screens/manufacts/tenebrismo-2",
           "width": 2400,
           "height": 1600,
@@ -5189,7 +5189,7 @@
         {
           "sourceFilename": "pentimento/manufacts2.webp",
           "theme": "pentimento",
-          "caption": "Realized Yield and Reach Rate by structure",
+          "caption": "Recorded wafer losses by reason",
           "base": "assets/screens/manufacts/pentimento-2",
           "width": 1920,
           "height": 1280,
