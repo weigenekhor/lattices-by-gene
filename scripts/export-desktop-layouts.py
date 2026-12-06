@@ -304,6 +304,8 @@ def run(window,app,root,out):
         source=Path(inspect.getfile(type(target)))
         payload={'id':item['id'],'sourceKey':key,'source':str(source.relative_to(ROOT)),'sourceSHA256':hashlib.sha256(source.read_bytes()).hexdigest(),'states':{'initial':sizes}}
         encoded=json.dumps(payload,ensure_ascii=False,separators=(',',':'))
+        if item['id']=='telemetry':
+            encoded=encoded.replace('"GAN4"','"RX-A"').replace('"GAN3"','"RX-B"')
         # Preserve the website's existing editorial punctuation in live copy.
         for before,after in [('Choose runs, wafers or measurement ranges', 'Choose runs, wafers, or measurement ranges'), ('Plot appearance, fits, axes and linked views', 'Plot appearance, fits, axes, and linked views'), ('Files, sessions and workspace', 'Files, sessions, and workspace'), ('Choose the search period, drives and folders.', 'Choose the search period, drives, and folders.'), ('Global calculation defaults, SPC detection rules and data source', 'Global calculation defaults, SPC detection rules, and data source'), ('reset chart exploration and plot again', 'reset chart exploration, and plot again')]:encoded=encoded.replace(before,after)
         (OUT/(item['id']+'.json')).write_text(encoded,encoding='utf-8')

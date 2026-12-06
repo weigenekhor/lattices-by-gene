@@ -18,11 +18,12 @@ for (const app of model.apps) {
   if(!inputPath.startsWith(sourceRoot+path.sep))throw new Error('Capture path must stay inside the approved source folder');
   const input = await fs.readFile(inputPath);
   const hash = crypto.createHash('sha256').update(input).digest('hex');
-  // Keep verified, rebranded captures when importing the same historical master.
-  if (capture.encoding === 'webp-lossless-lattices-brand-v1' && capture.sourceSha256 === hash) {
+  // Keep approved public derivatives when importing their historical masters.
+  if (['webp-lossless-lattices-brand-v1','webp-lossless-public-aliases-v1'].includes(capture.encoding) &&
+      (capture.sourceSha256 === hash || capture.sha256 === hash)) {
    const existing = await fs.readFile(`${capture.base}/full.webp`).catch(() => null);
    if (existing && crypto.createHash('sha256').update(existing).digest('hex') === capture.sha256) continue;
-   throw new Error(`Restore the branded capture or provide a fresh Lattices master: ${capture.base}`);
+   throw new Error(`Restore the approved public capture: ${capture.base}`);
   }
   const meta = await sharp(input).metadata();
   const patch = await neutralTitleMark(input, capture.theme, meta.width);
