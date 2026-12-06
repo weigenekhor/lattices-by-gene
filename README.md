@@ -4,7 +4,7 @@ The canonical site is https://latticesbygene.com/ with GNX Dashboard at /gnx/. G
 
 ## Product sources
 
-The desktop registry at C:/Users/Gene/Desktop/Lattices/widgets/shell/home_widget.py governs application names, icons, controls and layout. The website model is content/apps.json. It currently contains 20 applications and 180 gallery captures across Imprimatura, Tenebrismo and Pentimento.
+The desktop registry at C:/Users/Gene/Desktop/Lattices/widgets/shell/home_widget.py governs application names, icons, controls and layout. The website model is content/apps.json. It currently contains 20 applications and 192 gallery captures across Imprimatura, Tenebrismo and Pentimento.
 
 The hero defaults to Pentimento edition and Tenebrismo appearance. Edition and appearance are independent controls. The surrounding website uses its graphite palette and local Geist font. Desktop product typography follows Segoe UI.
 

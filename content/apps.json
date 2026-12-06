@@ -2984,6 +2984,54 @@
           ]
         },
         {
+          "sourceFilename": "original/metria_spc5.webp",
+          "theme": "imprimatura",
+          "caption": "Weekly EPI Review - SPC · Specification Exceptions (demonstration data)",
+          "base": "assets/screens/metria-spc/imprimatura-5",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "7d40a21b772e131e486fdbf16196a54655f584540805aceba0bb0caa0a77d6dd",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/imprimatura-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/imprimatura-5/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/metria-spc/imprimatura-5/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
+          "sourceFilename": "original/metria_spc6.webp",
+          "theme": "imprimatura",
+          "caption": "Weekly EPI Review - SPC · Compare Reactors (demonstration data)",
+          "base": "assets/screens/metria-spc/imprimatura-6",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "877ea3ee0ce8643554a1704a4ac916a25c52f7c151f67fdc08af213b44bd65a8",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/imprimatura-6/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/imprimatura-6/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/metria-spc/imprimatura-6/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
           "sourceFilename": "original/metria_spc2.webp",
           "theme": "imprimatura",
           "caption": "Equipment comparison",
@@ -3080,6 +3128,54 @@
           ]
         },
         {
+          "sourceFilename": "void/metria_spc5.webp",
+          "theme": "tenebrismo",
+          "caption": "Weekly EPI Review - SPC · Specification Exceptions (demonstration data)",
+          "base": "assets/screens/metria-spc/tenebrismo-5",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "b692a7fced77ee7209db6661f4033b27f0be810df3881a5e22821dee3262ef94",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-5/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-5/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
+          "sourceFilename": "void/metria_spc6.webp",
+          "theme": "tenebrismo",
+          "caption": "Weekly EPI Review - SPC · Compare Reactors (demonstration data)",
+          "base": "assets/screens/metria-spc/tenebrismo-6",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "0ecb3b3faecc523c5d230680401100b1615e7264298d9cc5af99280812894425",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-6/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-6/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-6/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/metria_spc2.webp",
           "theme": "tenebrismo",
           "caption": "Equipment comparison",
@@ -3171,6 +3267,54 @@
             },
             {
               "src": "assets/screens/metria-spc/pentimento-4/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/metria_spc5.webp",
+          "theme": "pentimento",
+          "caption": "Weekly EPI Review - SPC · Specification Exceptions (demonstration data)",
+          "base": "assets/screens/metria-spc/pentimento-5",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "9aac5d4312ea3f802aa0cfce0da69e9a968b53b50ff7fe6a1b25cd7c83fabd98",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/pentimento-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/pentimento-5/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/metria-spc/pentimento-5/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/metria_spc6.webp",
+          "theme": "pentimento",
+          "caption": "Weekly EPI Review - SPC · Compare Reactors (demonstration data)",
+          "base": "assets/screens/metria-spc/pentimento-6",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "c7a3ea639325b5baecdce7268dc9e49708d1dd4c33726d76323bd2ad1dd65de5",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/pentimento-6/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/pentimento-6/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/metria-spc/pentimento-6/1920.webp",
               "width": 1920
             }
           ]
@@ -4496,6 +4640,54 @@
           ]
         },
         {
+          "sourceFilename": "original/manufacts8.webp",
+          "theme": "imprimatura",
+          "caption": "Weekly EPI Review - MPA · State History (demonstration data)",
+          "base": "assets/screens/manufacts/imprimatura-8",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "d7e74e5f9ca7ff17cd0b76deec84754a32e9e864b19bae548b7aff97e031b7ec",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/imprimatura-8/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-8/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-8/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
+          "sourceFilename": "original/manufacts9.webp",
+          "theme": "imprimatura",
+          "caption": "Weekly EPI Review - MPA · Reactor Performance (demonstration data)",
+          "base": "assets/screens/manufacts/imprimatura-9",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "46b5f4c5831c104480cbe5ff6605d655336bde6281ab4e6fa14aff79891eaa64",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/imprimatura-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-9/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-9/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
           "sourceFilename": "original/manufacts2.webp",
           "theme": "imprimatura",
           "caption": "Realized and unrealized yield by structure",
@@ -4664,6 +4856,54 @@
           ]
         },
         {
+          "sourceFilename": "void/manufacts8.webp",
+          "theme": "tenebrismo",
+          "caption": "Weekly EPI Review - MPA · State History (demonstration data)",
+          "base": "assets/screens/manufacts/tenebrismo-8",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "449e163c9218065076c1ef02d4278898ea88a6a74b36353c3a0f6be4b490b944",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/tenebrismo-8/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-8/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-8/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
+          "sourceFilename": "void/manufacts9.webp",
+          "theme": "tenebrismo",
+          "caption": "Weekly EPI Review - MPA · Reactor Performance (demonstration data)",
+          "base": "assets/screens/manufacts/tenebrismo-9",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "c59005e01e59ef6a0d7cb47824e0f8f097182b9996fe9b5a8df75778b85be405",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/tenebrismo-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-9/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-9/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/manufacts2.webp",
           "theme": "tenebrismo",
           "caption": "Realized and unrealized yield by structure",
@@ -4827,6 +5067,54 @@
             },
             {
               "src": "assets/screens/manufacts/pentimento-7/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/manufacts8.webp",
+          "theme": "pentimento",
+          "caption": "Weekly EPI Review - MPA · State History (demonstration data)",
+          "base": "assets/screens/manufacts/pentimento-8",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "5e219b5727466685652d33297a11c62dbc4357154820ed83d4a75ddd00497cd2",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/pentimento-8/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-8/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-8/1920.webp",
+              "width": 1920
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/manufacts9.webp",
+          "theme": "pentimento",
+          "caption": "Weekly EPI Review - MPA · Reactor Performance (demonstration data)",
+          "base": "assets/screens/manufacts/pentimento-9",
+          "width": 1920,
+          "height": 1280,
+          "sha256": "60c85f39520c9fd5c8f4d4cccdcd8798026a264fa0c62161fa2a9df7e0ff1cc5",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/pentimento-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-9/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-9/1920.webp",
               "width": 1920
             }
           ]

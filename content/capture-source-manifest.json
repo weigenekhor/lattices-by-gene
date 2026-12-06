@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-06",
   "applications": 20,
   "themes": [
     {
@@ -15,9 +15,9 @@
       "name": "Pentimento"
     }
   ],
-  "captures": 180,
+  "captures": 192,
   "encoding": "Lossless native WebP with neutral title-mark background where displaySha256 is recorded. Responsive WebP quality 94.",
-  "bytes": 72223742,
+  "bytes": 76813486,
   "records": [
     {
       "app": "altus-lotviewer",
@@ -931,6 +931,24 @@
     {
       "app": "metria-spc",
       "theme": "imprimatura",
+      "source": "original/metria_spc5.webp",
+      "sourceSha256": "7d40a21b772e131e486fdbf16196a54655f584540805aceba0bb0caa0a77d6dd",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/metria-spc/imprimatura-5/full.webp"
+    },
+    {
+      "app": "metria-spc",
+      "theme": "imprimatura",
+      "source": "original/metria_spc6.webp",
+      "sourceSha256": "877ea3ee0ce8643554a1704a4ac916a25c52f7c151f67fdc08af213b44bd65a8",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/metria-spc/imprimatura-6/full.webp"
+    },
+    {
+      "app": "metria-spc",
+      "theme": "imprimatura",
       "source": "original/metria_spc2.webp",
       "sourceSha256": "bd027761259dc8d9ef54f271f687ab7c4f0fa98c7c1978afbee0be4233e327f3",
       "width": 1920,
@@ -967,6 +985,24 @@
     {
       "app": "metria-spc",
       "theme": "tenebrismo",
+      "source": "void/metria_spc5.webp",
+      "sourceSha256": "b692a7fced77ee7209db6661f4033b27f0be810df3881a5e22821dee3262ef94",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/metria-spc/tenebrismo-5/full.webp"
+    },
+    {
+      "app": "metria-spc",
+      "theme": "tenebrismo",
+      "source": "void/metria_spc6.webp",
+      "sourceSha256": "0ecb3b3faecc523c5d230680401100b1615e7264298d9cc5af99280812894425",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/metria-spc/tenebrismo-6/full.webp"
+    },
+    {
+      "app": "metria-spc",
+      "theme": "tenebrismo",
       "source": "void/metria_spc2.webp",
       "sourceSha256": "db692627962b4d8b9e2fd76420d8dd8015410a0c6ad07677f735f8fe97672c66",
       "width": 1920,
@@ -999,6 +1035,24 @@
       "width": 1920,
       "height": 1280,
       "full": "assets/screens/metria-spc/pentimento-4/full.webp"
+    },
+    {
+      "app": "metria-spc",
+      "theme": "pentimento",
+      "source": "pentimento/metria_spc5.webp",
+      "sourceSha256": "9aac5d4312ea3f802aa0cfce0da69e9a968b53b50ff7fe6a1b25cd7c83fabd98",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/metria-spc/pentimento-5/full.webp"
+    },
+    {
+      "app": "metria-spc",
+      "theme": "pentimento",
+      "source": "pentimento/metria_spc6.webp",
+      "sourceSha256": "c7a3ea639325b5baecdce7268dc9e49708d1dd4c33726d76323bd2ad1dd65de5",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/metria-spc/pentimento-6/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1471,6 +1525,24 @@
     {
       "app": "manufacts",
       "theme": "imprimatura",
+      "source": "original/manufacts8.webp",
+      "sourceSha256": "d7e74e5f9ca7ff17cd0b76deec84754a32e9e864b19bae548b7aff97e031b7ec",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/manufacts/imprimatura-8/full.webp"
+    },
+    {
+      "app": "manufacts",
+      "theme": "imprimatura",
+      "source": "original/manufacts9.webp",
+      "sourceSha256": "46b5f4c5831c104480cbe5ff6605d655336bde6281ab4e6fa14aff79891eaa64",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/manufacts/imprimatura-9/full.webp"
+    },
+    {
+      "app": "manufacts",
+      "theme": "imprimatura",
       "source": "original/manufacts2.webp",
       "sourceSha256": "a37b35808e8404c2f33b4f1959134cc72722b019a57c11237c997887b2b6744f",
       "width": 1920,
@@ -1534,6 +1606,24 @@
     {
       "app": "manufacts",
       "theme": "tenebrismo",
+      "source": "void/manufacts8.webp",
+      "sourceSha256": "449e163c9218065076c1ef02d4278898ea88a6a74b36353c3a0f6be4b490b944",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/manufacts/tenebrismo-8/full.webp"
+    },
+    {
+      "app": "manufacts",
+      "theme": "tenebrismo",
+      "source": "void/manufacts9.webp",
+      "sourceSha256": "c59005e01e59ef6a0d7cb47824e0f8f097182b9996fe9b5a8df75778b85be405",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/manufacts/tenebrismo-9/full.webp"
+    },
+    {
+      "app": "manufacts",
+      "theme": "tenebrismo",
       "source": "void/manufacts2.webp",
       "sourceSha256": "fad3c9e4803ff0f0f352ba4343ee7abf8f114b595d8e8556ccd5478487d11fce",
       "width": 2400,
@@ -1593,6 +1683,24 @@
       "width": 1920,
       "height": 1280,
       "full": "assets/screens/manufacts/pentimento-7/full.webp"
+    },
+    {
+      "app": "manufacts",
+      "theme": "pentimento",
+      "source": "pentimento/manufacts8.webp",
+      "sourceSha256": "5e219b5727466685652d33297a11c62dbc4357154820ed83d4a75ddd00497cd2",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/manufacts/pentimento-8/full.webp"
+    },
+    {
+      "app": "manufacts",
+      "theme": "pentimento",
+      "source": "pentimento/manufacts9.webp",
+      "sourceSha256": "60c85f39520c9fd5c8f4d4cccdcd8798026a264fa0c62161fa2a9df7e0ff1cc5",
+      "width": 1920,
+      "height": 1280,
+      "full": "assets/screens/manufacts/pentimento-9/full.webp"
     },
     {
       "app": "manufacts",
