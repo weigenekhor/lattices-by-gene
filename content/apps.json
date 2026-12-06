@@ -4703,7 +4703,7 @@
           "base": "assets/screens/manufacts/imprimatura-8",
           "width": 1920,
           "height": 1280,
-          "sha256": "5133f0438ce6189ae3c42667bfe48cde856bfffc6ac48efaede3a022c5c4c291",
+          "sha256": "9316e781a10a045b1d3c3b211cb469b6d5130e7addec9682455227e0c6bfe5b3",
           "encoding": "webp-lossless-public-aliases-v1",
           "sources": [
             {
@@ -4728,7 +4728,7 @@
           "base": "assets/screens/manufacts/imprimatura-9",
           "width": 1920,
           "height": 1280,
-          "sha256": "f725e01ae42663dbc4301afa3e334beaab1fdd8073997b7312567724fd246105",
+          "sha256": "5a19318db6d3ed78082d6fba4f2575f98ea27c6db607d710e70a43d2d0280f55",
           "encoding": "webp-lossless-public-aliases-v1",
           "sources": [
             {
@@ -4749,7 +4749,7 @@
         {
           "sourceFilename": "original/manufacts2.webp",
           "theme": "imprimatura",
-          "caption": "Realized and unrealized yield by structure",
+          "caption": "Realized Yield and Reach Rate by structure",
           "base": "assets/screens/manufacts/imprimatura-2",
           "width": 1920,
           "height": 1280,
@@ -4923,7 +4923,7 @@
           "base": "assets/screens/manufacts/tenebrismo-8",
           "width": 1920,
           "height": 1280,
-          "sha256": "042c5d1c9c444c34e9c20df38a5c88fbb622dec2148ad376d6c553f844a4b0c5",
+          "sha256": "9860a526250ebb41d0b17eb7af1ff906481b6ad997ce3f2dc2d40e192df973bd",
           "encoding": "webp-lossless-public-aliases-v1",
           "sources": [
             {
@@ -4948,7 +4948,7 @@
           "base": "assets/screens/manufacts/tenebrismo-9",
           "width": 1920,
           "height": 1280,
-          "sha256": "a8898d77a465991b96fe55bee5b53122005e2bac4541141209b06b23d1aed910",
+          "sha256": "c6c52426136edb70d15d8b17d9b6b70f51ae97a6214b6ffd8804b82f21a8f1d4",
           "encoding": "webp-lossless-public-aliases-v1",
           "sources": [
             {
@@ -4969,7 +4969,7 @@
         {
           "sourceFilename": "void/manufacts2.webp",
           "theme": "tenebrismo",
-          "caption": "Realized and unrealized yield by structure",
+          "caption": "Realized Yield and Reach Rate by structure",
           "base": "assets/screens/manufacts/tenebrismo-2",
           "width": 2400,
           "height": 1600,
@@ -5143,7 +5143,7 @@
           "base": "assets/screens/manufacts/pentimento-8",
           "width": 1920,
           "height": 1280,
-          "sha256": "1b20627be7970818550b52e244fb5f2ed3a2af651546e088f462f9a04a7d3ce0",
+          "sha256": "d26f1113b54aeb99472afb2f22cf7130222a9edc66153e8b74a9ccbcce716e41",
           "encoding": "webp-lossless-public-aliases-v1",
           "sources": [
             {
@@ -5168,7 +5168,7 @@
           "base": "assets/screens/manufacts/pentimento-9",
           "width": 1920,
           "height": 1280,
-          "sha256": "7306da103b3ac753754faabf17ad2200e2380b5177c3632deeaca4f358a88a33",
+          "sha256": "1682da1c525a985e6b4420ebabff5b7ac7a10928536bdd6ccd39b017d8997227",
           "encoding": "webp-lossless-public-aliases-v1",
           "sources": [
             {
@@ -5189,7 +5189,7 @@
         {
           "sourceFilename": "pentimento/manufacts2.webp",
           "theme": "pentimento",
-          "caption": "Realized and unrealized yield by structure",
+          "caption": "Realized Yield and Reach Rate by structure",
           "base": "assets/screens/manufacts/pentimento-2",
           "width": 1920,
           "height": 1280,

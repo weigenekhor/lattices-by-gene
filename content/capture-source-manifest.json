@@ -17,7 +17,7 @@
   ],
   "captures": 192,
   "encoding": "Lossless WebP. Public derivatives may include neutral title marks or fictional display identifiers. Responsive WebP quality 94.",
-  "bytes": 77352434,
+  "bytes": 77333248,
   "records": [
     {
       "app": "altus-lotviewer",
@@ -1584,7 +1584,7 @@
       "theme": "imprimatura",
       "source": "original/manufacts8.webp",
       "sourceSha256": "d7e74e5f9ca7ff17cd0b76deec84754a32e9e864b19bae548b7aff97e031b7ec",
-      "displaySha256": "5133f0438ce6189ae3c42667bfe48cde856bfffc6ac48efaede3a022c5c4c291",
+      "displaySha256": "9316e781a10a045b1d3c3b211cb469b6d5130e7addec9682455227e0c6bfe5b3",
       "width": 1920,
       "height": 1280,
       "full": "assets/screens/manufacts/imprimatura-8/full.webp"
@@ -1594,7 +1594,7 @@
       "theme": "imprimatura",
       "source": "original/manufacts9.webp",
       "sourceSha256": "46b5f4c5831c104480cbe5ff6605d655336bde6281ab4e6fa14aff79891eaa64",
-      "displaySha256": "f725e01ae42663dbc4301afa3e334beaab1fdd8073997b7312567724fd246105",
+      "displaySha256": "5a19318db6d3ed78082d6fba4f2575f98ea27c6db607d710e70a43d2d0280f55",
       "width": 1920,
       "height": 1280,
       "full": "assets/screens/manufacts/imprimatura-9/full.webp"
@@ -1669,7 +1669,7 @@
       "theme": "tenebrismo",
       "source": "void/manufacts8.webp",
       "sourceSha256": "449e163c9218065076c1ef02d4278898ea88a6a74b36353c3a0f6be4b490b944",
-      "displaySha256": "042c5d1c9c444c34e9c20df38a5c88fbb622dec2148ad376d6c553f844a4b0c5",
+      "displaySha256": "9860a526250ebb41d0b17eb7af1ff906481b6ad997ce3f2dc2d40e192df973bd",
       "width": 1920,
       "height": 1280,
       "full": "assets/screens/manufacts/tenebrismo-8/full.webp"
@@ -1679,7 +1679,7 @@
       "theme": "tenebrismo",
       "source": "void/manufacts9.webp",
       "sourceSha256": "c59005e01e59ef6a0d7cb47824e0f8f097182b9996fe9b5a8df75778b85be405",
-      "displaySha256": "a8898d77a465991b96fe55bee5b53122005e2bac4541141209b06b23d1aed910",
+      "displaySha256": "c6c52426136edb70d15d8b17d9b6b70f51ae97a6214b6ffd8804b82f21a8f1d4",
       "width": 1920,
       "height": 1280,
       "full": "assets/screens/manufacts/tenebrismo-9/full.webp"
@@ -1754,7 +1754,7 @@
       "theme": "pentimento",
       "source": "pentimento/manufacts8.webp",
       "sourceSha256": "5e219b5727466685652d33297a11c62dbc4357154820ed83d4a75ddd00497cd2",
-      "displaySha256": "1b20627be7970818550b52e244fb5f2ed3a2af651546e088f462f9a04a7d3ce0",
+      "displaySha256": "d26f1113b54aeb99472afb2f22cf7130222a9edc66153e8b74a9ccbcce716e41",
       "width": 1920,
       "height": 1280,
       "full": "assets/screens/manufacts/pentimento-8/full.webp"
@@ -1764,7 +1764,7 @@
       "theme": "pentimento",
       "source": "pentimento/manufacts9.webp",
       "sourceSha256": "60c85f39520c9fd5c8f4d4cccdcd8798026a264fa0c62161fa2a9df7e0ff1cc5",
-      "displaySha256": "7306da103b3ac753754faabf17ad2200e2380b5177c3632deeaca4f358a88a33",
+      "displaySha256": "1682da1c525a985e6b4420ebabff5b7ac7a10928536bdd6ccd39b017d8997227",
       "width": 1920,
       "height": 1280,
       "full": "assets/screens/manufacts/pentimento-9/full.webp"
