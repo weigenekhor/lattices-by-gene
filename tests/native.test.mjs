@@ -241,24 +241,32 @@ test('All twenty apps have complete, separate sequences for all three appearance
  assert.equal(model.apps.length,20);
  assert.deepEqual(model.themes.map(t=>t.name),['Imprimatura','Tenebrismo','Pentimento']);
  assert.equal(model.defaultTheme,'tenebrismo');
- assert.equal(model.apps.reduce((n,a)=>n+a.images.length,0),192);
+ assert.equal(model.apps.reduce((n,a)=>n+a.images.length,0),240);
+ const expeditionSixCounts=new Map([
+  ['gan-met-compiler',6], ['metria-spc',8], ['aperture-spc',7],
+  ['data-lens',10], ['telemetry',8], ['manufacts',12],
+ ]);
  for(const app of model.apps){
   const counts=model.themes.map(t=>app.images.filter(image=>image.theme===t.id).length);
   assert.ok(counts[0]>0,app.name);assert.ok(counts.every(n=>n===counts[0]),app.name);
-  assert.deepEqual(app.images.filter(i=>i.theme==='imprimatura').map(i=>i.caption),app.images.filter(i=>i.theme==='tenebrismo').map(i=>i.caption));
+  if(expeditionSixCounts.has(app.id)) assert.equal(counts[0],expeditionSixCounts.get(app.id),app.name);
+  const captions=model.themes.map(({id})=>app.images.filter(image=>image.theme===id).map(image=>image.caption));
+  for(const captionSequence of captions.slice(1)) assert.deepEqual(captionSequence,captions[0],app.name);
+  for(const {id} of model.themes){
+   const captures=app.images.filter(image=>image.theme===id);
+   assert.equal(new Set(captures.map(image=>image.sha256)).size,captures.length,`${app.name} ${id}`);
+  }
  }
  assert.ok(model.apps.find(a=>a.id==='aperture-spc'));
  assert.ok(model.apps.find(a=>a.id==='telemetry'));
  const reportGalleries=[
-  ['metria-spc',6,['Specification Exceptions','Compare Reactors']],
-  ['manufacts',9,['State History','Reactor Performance']],
+  ['metria-spc',['Specification Exceptions','Compare Reactors']],
+  ['manufacts',['State History','Reactor Performance']],
  ];
- for(const [id,count,views] of reportGalleries){
+ for(const [id,views] of reportGalleries){
   const app=model.apps.find(candidate=>candidate.id===id);
   for(const theme of model.themes){
    const captures=app.images.filter(image=>image.theme===theme.id);
-   assert.equal(captures.length,count);
-   assert.equal(new Set(captures.map(image=>image.sha256)).size,count);
    views.forEach((view,index)=>{
     assert.ok(captures[index+2].caption.endsWith(view+' (demonstration data)'),view);
    });

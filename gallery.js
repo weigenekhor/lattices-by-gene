@@ -8,12 +8,13 @@ let central=null,timer=null,progressAnimation=null,selectionFrame=0,viewerCard=n
 const INTERVAL=3600;
 const caption=c=>c.caption;
 const asset=(c,path)=>`${path}?v=${c.sha256.slice(0,12)}`;
+const fallback=c=>c.sources.find(source=>source.width===1280)?.src??c.sources.at(-1)?.src??`${c.base}/full.webp`;
 const srcset=c=>c.sources.map(s=>`${asset(c,s.src)} ${s.width}w`).join(', ');
 function makeImage(c,app,large=false){
  const img=new Image();img.alt=`${app.name} — ${c.caption}`;img.decoding='async';
  img.width=c.width;img.height=c.height;
  img.sizes=large?'90vw':'(max-width:760px) 94vw, (max-width:1300px) 46vw, 800px';
- img.srcset=srcset(c);img.src=asset(c,`${c.base}/1280.webp`);
+ img.srcset=srcset(c);img.src=asset(c,fallback(c));
  return img;
 }
 function stopTimer(){clearTimeout(timer);timer=null;progressAnimation?.cancel();progressAnimation=null;if(central)central.element.dataset.autoplay='false';}
@@ -42,7 +43,7 @@ function selectCentral(){
 function requestSelection(){if(!selectionFrame)selectionFrame=requestAnimationFrame(selectCentral);}
 function preloadNext(card){
  const capture=card.app.images[(card.index+1)%card.app.images.length];
- const img=new Image();img.src=asset(capture,`${capture.base}/1280.webp`);card.preload=img;
+ const img=new Image();img.src=asset(capture,fallback(capture));card.preload=img;
 }
 function updateCaption(card){
  card.element.querySelector('.gallery-count').innerHTML=`${num(card.index+1)} <span>/ ${num(card.app.images.length)}</span>`;
