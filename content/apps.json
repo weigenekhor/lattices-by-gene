@@ -3504,9 +3504,9 @@
           "theme": "imprimatura",
           "caption": "Run-to-run trends (Moonstone)",
           "base": "assets/screens/metria-spc/imprimatura-1",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "458648e004660625e6aebbdeddc48fe2caabd3e145d17aea4bcff0d73b11040f",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "40f645fa7fc371acf124602ed694e0956b7259b0ff72b96f399fbff0c73a1d72",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -3532,9 +3532,9 @@
           "theme": "imprimatura",
           "caption": "Run-to-run trends (Nocturne)",
           "base": "assets/screens/metria-spc/imprimatura-4",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "119e511cdd5c488acc7edf813534ef0bf6e83cd7836a1b5bedc8401d8b6f2a2e",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "e7e2c06bd21cb33fe74b45beb78b413cbd75a6d7ff013b772b28c0175a985bbd",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -3698,11 +3698,11 @@
         {
           "sourceFilename": "original/metria_spc8.webp",
           "theme": "imprimatura",
-          "caption": "Run-to-run trends with analysis controls open",
+          "caption": "Compare reactors with the analysis ribbon open",
           "base": "assets/screens/metria-spc/imprimatura-8",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "e9d26ff9cac5de92d5729d0f2e2e1004c2529e750c86298133ea5b14402c3359",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "6f6e3007ed157eba90b0a5da4f947f137a726a40215143e006e8c2a918b81bbe",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -3728,9 +3728,9 @@
           "theme": "tenebrismo",
           "caption": "Run-to-run trends (Moonstone)",
           "base": "assets/screens/metria-spc/tenebrismo-1",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "f9fa0647a5162674ac09841bd601483a0d039245bf2d6339b366c4c705db6771",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "76b279fb75e2f9cb221b0f3a9c6deb1f137009e166d5a44dfc368971b5145718",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -3756,9 +3756,9 @@
           "theme": "tenebrismo",
           "caption": "Run-to-run trends (Nocturne)",
           "base": "assets/screens/metria-spc/tenebrismo-4",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "450a63165f652ffe175af8f3d045b255b23dec32abbe287785d2aebd023484a8",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "04e7d459b34388969f89c7c7129b99a4f135f8fd25adfd41480ee6fb4ee54fbb",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -3922,11 +3922,11 @@
         {
           "sourceFilename": "void/metria_spc8.webp",
           "theme": "tenebrismo",
-          "caption": "Run-to-run trends with analysis controls open",
+          "caption": "Compare reactors with the analysis ribbon open",
           "base": "assets/screens/metria-spc/tenebrismo-8",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "741e50d83569d64b10ffa2703dea456bc1c059bc7b032ff1c79694f0e2ffe53d",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "bdac1286356f6e08f7d543c7c2da94729418c7edb91b7831f7b431765b8c2066",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -3952,9 +3952,9 @@
           "theme": "pentimento",
           "caption": "Run-to-run trends (Moonstone)",
           "base": "assets/screens/metria-spc/pentimento-1",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "1961bfd091aedf32e6dae5992dc797ae25f08e6400da61d9ed4a2e2a77e1dfa1",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "6d29be790f990feb5bcd798002f76820100106a06910e61a8e3247e916ef05f6",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -3980,9 +3980,9 @@
           "theme": "pentimento",
           "caption": "Run-to-run trends (Nocturne)",
           "base": "assets/screens/metria-spc/pentimento-4",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "b3324d5487479c5a6822d688e7c48f45907f903b2bd9bd096460812151166fc2",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "377ec9a56f31a9d69062e5834f2cec3155c4d3eb898745364a0522a2263a830c",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4146,11 +4146,11 @@
         {
           "sourceFilename": "pentimento/metria_spc8.webp",
           "theme": "pentimento",
-          "caption": "Run-to-run trends with analysis controls open",
+          "caption": "Compare reactors with the analysis ribbon open",
           "base": "assets/screens/metria-spc/pentimento-8",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "07ea7f002d15a3c06969795ef108b4cad2a151991bec8631158d65d294279191",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "75a909f1d53b86c36e338d1fe094d8324e97662a4127e0c4857f04b980b41181",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4197,9 +4197,9 @@
           "theme": "imprimatura",
           "caption": "Metrology trends (Moonstone)",
           "base": "assets/screens/aperture-spc/imprimatura-1",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "c356c74bcd9d115b4149a823439e12dc5dae971d937a9b3cdec8cd6fb4b3dfc8",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "e711eaae2c39a2fe1290246bd2af11568ec0ee6bfd072efe4fdc8315c416ed93",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4225,9 +4225,9 @@
           "theme": "imprimatura",
           "caption": "Metrology trends (Nocturne)",
           "base": "assets/screens/aperture-spc/imprimatura-5",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "0fe9ed8b67e60e6b3e1ba54a8ef2cbd36eaf508605103d3bcb96c29f833e4aa1",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "c55ec6338b16d434fb9f8712976b5c130da5baf95020ee7047a236cd515159ff",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4393,9 +4393,9 @@
           "theme": "tenebrismo",
           "caption": "Metrology trends (Moonstone)",
           "base": "assets/screens/aperture-spc/tenebrismo-1",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "7d161e4f27fa880aecba7be1c63b0610ee5ed732833da38a95a9fa73c71dab5a",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "57524271296b05df197e0ecff745989a20f5b12ada4abfa714bd79ca7582cafc",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4421,9 +4421,9 @@
           "theme": "tenebrismo",
           "caption": "Metrology trends (Nocturne)",
           "base": "assets/screens/aperture-spc/tenebrismo-5",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "acd907e12982ff70f030315f970c2f12a57a0941a95690e6d241885c791ad6f7",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "9bfd8a54dd8efc2036029d7a8ebb285c89209d0f5931109caa10112a52e17372",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4589,9 +4589,9 @@
           "theme": "pentimento",
           "caption": "Metrology trends (Moonstone)",
           "base": "assets/screens/aperture-spc/pentimento-1",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "6a3e9b6fe069c6846ee90a9ab78fe789d351cf256961749f2f216dd3e67b3784",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "adc16f274388461666c268d1878e198638f6ce5bbcebb3500f7266779ce3a8ae",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4617,9 +4617,9 @@
           "theme": "pentimento",
           "caption": "Metrology trends (Nocturne)",
           "base": "assets/screens/aperture-spc/pentimento-5",
-          "width": 3075,
-          "height": 2050,
-          "sha256": "e4e6aea29a1337378749f2edaceb98f0d8ec287283b98dc689854978080d5c76",
+          "width": 3780,
+          "height": 2520,
+          "sha256": "1ec0cf6bcdc84d3807e0d7453dd3ed65effe326884bd5cd6c684b0b15688c108",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
