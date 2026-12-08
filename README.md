@@ -31,7 +31,7 @@ The preview server listens at http://127.0.0.1:8001/. Normal website builds use 
 - native-home.js and native-shell.js render the home and shell.
 - desktop-workspace.js renders measured application controls from content/desktop-layouts/.
 - content/home-layouts.json, content/panel-reference.json and content/info-reference.json contain native reference geometry.
-- content/capture-source-manifest.json records capture provenance. assets/screens/ contains gallery images and responsive derivatives.
+- content/capture-source-manifest.json records capture provenance. assets/screens/ contains full-window, lossless captures at 3072 × 2048 or larger and responsive derivatives. The gallery uses responsive images and the lightbox opens the original.
 - assets/native/ contains native home and information-panel artwork. assets/hero/ contains the mobile hero.
 
 Optional native exports require Windows, Segoe UI, PySide6 and the current desktop source. Inspect script arguments before running scripts/export-home-layouts.py, scripts/export-panel-reference.py or scripts/export-desktop-layouts.py. Preserve existing capture masters and user data. Export actual widgets through the existing isolated harness.

@@ -36,6 +36,8 @@ test('All explicitly mapped captures decode, preserve composition and have no mi
    assert.match(capture.sourceFilename,/^(original|void|pentimento)\/[a-z0-9_]+\.webp$/);
    assert.ok(!/empty|homepage/i.test(capture.sourceFilename));
    assert.match(capture.sha256,/^[a-f0-9]{64}$/);
+   assert.ok(capture.width>=3072&&capture.height>=2048,`High-resolution capture: ${capture.sourceFilename}`);
+   assert.ok(Math.abs(capture.width/capture.height-1.5)<.005,`Full-window framing: ${capture.sourceFilename}`);
    assert.equal(createHash('sha256').update(await fs.readFile(`${capture.base}/full.webp`)).digest('hex'),capture.sha256,`HD master identity: ${capture.sourceFilename}`);
    for(const {src,width} of [...capture.sources,{src:`${capture.base}/full.webp`,width:capture.width}]){
     const meta=await sharp(src).metadata();

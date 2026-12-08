@@ -152,16 +152,16 @@ async function showViewerSlide(index){
  document.querySelector('#viewer-title').textContent=app.name;
  document.querySelector('#viewer-caption').textContent=caption(capture);
  document.querySelector('#viewer-count').textContent=`${num(viewerIndex+1)} / ${num(app.images.length)}`;
- document.querySelector('#viewer-original').href=asset(capture,`${capture.base}/full.webp`);
+ const original=asset(capture,`${capture.base}/full.webp`);
+ document.querySelector('#viewer-original').href=original;
  loading.hidden=false;
- const next=makeImage(capture,app,true);
- next.srcset='';next.src=asset(capture,capture.sources.at(-1)?.src||`${capture.base}/full.webp`);
+ const next=new Image();next.src=original;next.alt=`${app.name} — ${capture.caption}`;
  try{await next.decode();}catch{if(request===viewerRequest){loading.textContent='Capture could not load. Try the full-resolution link.';}return;}
  if(request!==viewerRequest||!viewer.open)return;
  current.srcset='';current.src=next.src;current.alt=next.alt;current.width=capture.width;current.height=capture.height;
  loading.hidden=true;loading.textContent='Loading capture…';
  const nextCapture=app.images[(viewerIndex+1)%app.images.length];
- const preload=new Image();preload.src=asset(nextCapture,nextCapture.sources.at(-1)?.src||`${nextCapture.base}/full.webp`);
+ const preload=new Image();preload.src=asset(nextCapture,`${nextCapture.base}/full.webp`);
 }
 viewer.querySelector('[data-viewer-close]').addEventListener('click',()=>viewer.close());
 viewer.querySelector('[data-viewer-prev]').addEventListener('click',()=>showViewerSlide(viewerIndex-1));
