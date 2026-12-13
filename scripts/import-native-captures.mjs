@@ -5,18 +5,26 @@ import sharp from 'sharp';
 import { neutralTitleMark } from './neutral-title-mark.mjs';
 
 // Explicit ownership (including theme-relative paths) is in the manifest.
-const [source,...ids] = process.argv.slice(2);
-if (!source) throw new Error('Usage: node scripts/import-native-captures.mjs <source-image-folder> [app-id ...]');
+const [source,...selectors] = process.argv.slice(2);
+if (!source) throw new Error('Usage: node scripts/import-native-captures.mjs <source-image-folder> [--only-staged] [app-id ...]');
+const onlyStaged=selectors.includes('--only-staged');
+const ids=selectors.filter(selector=>selector!=='--only-staged');
 const model = JSON.parse(await fs.readFile('content/apps.json','utf8'));
 for (const id of ids) if (!model.apps.some(app => app.id===id)) throw new Error(`Unknown application: ${id}`);
 sharp.cache(false);
 sharp.concurrency(2);
+let staged=0;
 for (const app of model.apps) {
  if (ids.length && !ids.includes(app.id)) continue;
  for (const capture of app.images) {
   const sourceRoot=path.resolve(source),inputPath=path.resolve(sourceRoot,capture.sourceFilename);
   if(!inputPath.startsWith(sourceRoot+path.sep))throw new Error('Capture path must stay inside the approved source folder');
-  const input = await fs.readFile(inputPath);
+  const input = await fs.readFile(inputPath).catch(error=>{
+   if(onlyStaged && error.code==='ENOENT' && capture.sha256)return null;
+   throw error;
+  });
+  if(input===null)continue;
+  staged++;
   const hash = crypto.createHash('sha256').update(input).digest('hex');
   // Keep approved public derivatives when importing their historical masters.
   if (['webp-lossless-lattices-brand-v1','webp-lossless-public-aliases-v1'].includes(capture.encoding) &&
@@ -49,4 +57,5 @@ for (const app of model.apps) {
  }
  await fs.writeFile('content/apps.json',JSON.stringify(model,null,2)+'\n');
 }
+if(onlyStaged && staged===0)throw new Error('No staged capture files matched the gallery catalog');
 console.log('Capture import complete. Source masters unchanged.');

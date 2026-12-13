@@ -8,7 +8,7 @@ let central=null,timer=null,progressAnimation=null,selectionFrame=0,viewerCard=n
 const INTERVAL=3600;
 const caption=c=>c.caption;
 const asset=(c,path)=>`${path}?v=${c.sha256.slice(0,12)}`;
-const fallback=c=>c.sources.find(source=>source.width===1280)?.src??c.sources.at(-1)?.src??`${c.base}/full.webp`;
+const fallback=c=>c.sources.find(source=>source.width===model.previewDisplayWidth)?.src??c.sources.at(-1)?.src??`${c.base}/full.webp`;
 const srcset=c=>c.sources.map(s=>`${asset(c,s.src)} ${s.width}w`).join(', ');
 function makeImage(c,app,large=false){
  const img=new Image();img.alt=`${app.name} — ${c.caption}`;img.decoding='async';

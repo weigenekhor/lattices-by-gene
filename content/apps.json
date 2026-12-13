@@ -565,6 +565,35 @@
           ]
         },
         {
+          "sourceFilename": "original/topotracer_initial.webp",
+          "theme": "imprimatura",
+          "caption": "Measurement entry and plot guidance",
+          "base": "assets/screens/topotracer/imprimatura-4",
+          "sourceSha256": "e75836b389f73512dabd968be56200d039ae6183eacdd85eb02caccb1467e34a",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "a5ba9a2c613c472ab655ad119bccf67f88e8f8790e336aad9328c977b0c2ee90",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/topotracer/imprimatura-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/topotracer/imprimatura-4/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/topotracer/imprimatura-4/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/topotracer/imprimatura-4/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/topotracer.webp",
           "theme": "tenebrismo",
           "caption": "TopoPro interactive 3D surface",
@@ -649,6 +678,34 @@
           ]
         },
         {
+          "sourceFilename": "void/topotracer_initial.webp",
+          "theme": "tenebrismo",
+          "caption": "Measurement entry and plot guidance",
+          "base": "assets/screens/topotracer/tenebrismo-4",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "42622da7614e5f2d5acd1a4136bf99f1e695c50f3ca1218f4f794b9bfd80471d",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/topotracer/tenebrismo-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/topotracer/tenebrismo-4/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/topotracer/tenebrismo-4/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/topotracer/tenebrismo-4/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "pentimento/topotracer.webp",
           "theme": "pentimento",
           "caption": "TopoPro interactive 3D surface",
@@ -728,6 +785,35 @@
             },
             {
               "src": "assets/screens/topotracer/pentimento-3/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/topotracer_initial.webp",
+          "theme": "pentimento",
+          "caption": "Measurement entry and plot guidance",
+          "base": "assets/screens/topotracer/pentimento-4",
+          "sourceSha256": "106012e8a563ddd8bad76c38ecdbec838cb0b36c5343d52a63db4a38e730ea26",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "df15bccd92d3cc7c1da967cc817a6719dbcf1e2b7216dc380e1614ebb469b355",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/topotracer/pentimento-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/topotracer/pentimento-4/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/topotracer/pentimento-4/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/topotracer/pentimento-4/2560.webp",
               "width": 2560
             }
           ]
@@ -817,6 +903,35 @@
           ]
         },
         {
+          "sourceFilename": "original/papyrus_reader_initial.webp",
+          "theme": "imprimatura",
+          "caption": "Opening files for reading or comparison",
+          "base": "assets/screens/papyrus-reader/imprimatura-3",
+          "sourceSha256": "44521fb4373bbe89ee199c39c6dcd580e0fbfb5664046c4324d9a2dd926278a3",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "ac9c02a3ca5576beca921bb683b3df44366a575ead134f8689dc25a092863a5e",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/papyrus-reader/imprimatura-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/papyrus-reader/imprimatura-3/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/papyrus-reader/imprimatura-3/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/papyrus-reader/imprimatura-3/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/papyrus_reader.webp",
           "theme": "tenebrismo",
           "caption": "Exhaustive XML comparison",
@@ -873,6 +988,34 @@
           ]
         },
         {
+          "sourceFilename": "void/papyrus_reader_initial.webp",
+          "theme": "tenebrismo",
+          "caption": "Opening files for reading or comparison",
+          "base": "assets/screens/papyrus-reader/tenebrismo-3",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "26264d662a867fd01bb452dda2bbb12a118d28a1b87ebd7c4f449fa8465681e1",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/papyrus-reader/tenebrismo-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/papyrus-reader/tenebrismo-3/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/papyrus-reader/tenebrismo-3/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/papyrus-reader/tenebrismo-3/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "pentimento/papyrus_reader.webp",
           "theme": "pentimento",
           "caption": "Exhaustive XML comparison",
@@ -924,6 +1067,35 @@
             },
             {
               "src": "assets/screens/papyrus-reader/pentimento-2/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/papyrus_reader_initial.webp",
+          "theme": "pentimento",
+          "caption": "Opening files for reading or comparison",
+          "base": "assets/screens/papyrus-reader/pentimento-3",
+          "sourceSha256": "3e851a2d4b3069a60a298621b546f7f7df84e2ea3b78378c33a1ba7b3ad281ae",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "69f9fc7336279b032a6b438970c140bc48a656df41d2a4c7eb6d6e1987a612e0",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/papyrus-reader/pentimento-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/papyrus-reader/pentimento-3/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/papyrus-reader/pentimento-3/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/papyrus-reader/pentimento-3/2560.webp",
               "width": 2560
             }
           ]
@@ -2188,6 +2360,35 @@
           ]
         },
         {
+          "sourceFilename": "original/aix_xml_assistant_initial.webp",
+          "theme": "imprimatura",
+          "caption": "Loading reference and target XML files",
+          "base": "assets/screens/gan-xml-assistant/imprimatura-4",
+          "sourceSha256": "9560d99eccc8274b367c8927ff77b21f70e836ac6fa4f3e4fad04b3ddd9ee535",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "e3450ad441e519a27e6a8456c0047d006378bdce4cb1fd68623779883273ba96",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/gan-xml-assistant/imprimatura-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/imprimatura-4/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/imprimatura-4/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/imprimatura-4/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/aix_xml_assistant.webp",
           "theme": "tenebrismo",
           "caption": "Device comparison",
@@ -2272,6 +2473,34 @@
           ]
         },
         {
+          "sourceFilename": "void/aix_xml_assistant_initial.webp",
+          "theme": "tenebrismo",
+          "caption": "Loading reference and target XML files",
+          "base": "assets/screens/gan-xml-assistant/tenebrismo-4",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "0bccb9ea77573a1dd6cfbc4f636dc663ab7415ced5c59dc9d3d182dd2a0b610f",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/gan-xml-assistant/tenebrismo-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/tenebrismo-4/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/tenebrismo-4/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/tenebrismo-4/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "pentimento/aix_xml_assistant.webp",
           "theme": "pentimento",
           "caption": "Device comparison",
@@ -2351,6 +2580,35 @@
             },
             {
               "src": "assets/screens/gan-xml-assistant/pentimento-3/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/aix_xml_assistant_initial.webp",
+          "theme": "pentimento",
+          "caption": "Loading reference and target XML files",
+          "base": "assets/screens/gan-xml-assistant/pentimento-4",
+          "sourceSha256": "aad6d03a22109b5aa8079b4975e7c138ba872c5e670e4f26185863c03a0965c2",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "02a7ce0dff66b481c308fa91150a28f8c1ce9819040547d199781cebdcc3d4ad",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/gan-xml-assistant/pentimento-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/pentimento-4/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/pentimento-4/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/pentimento-4/2560.webp",
               "width": 2560
             }
           ]
@@ -3417,6 +3675,35 @@
           ]
         },
         {
+          "sourceFilename": "original/lt_report_compiler_initial.webp",
+          "theme": "imprimatura",
+          "caption": "Selecting files for report compilation",
+          "base": "assets/screens/lt-report-compiler/imprimatura-2",
+          "sourceSha256": "dbedc12c42f479588e7f655e6489eaa4e9d227da3e7f0683c48d4c1836bf0a2c",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "dd7be98d6b17f2c7d249774319c00e297c3fa341830d5951ad19020128f5a05a",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/lt-report-compiler/imprimatura-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/imprimatura-2/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/imprimatura-2/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/imprimatura-2/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/lt_report_compiler.webp",
           "theme": "tenebrismo",
           "caption": "Compiled LayTec analysis reports",
@@ -3445,6 +3732,34 @@
           ]
         },
         {
+          "sourceFilename": "void/lt_report_compiler_initial.webp",
+          "theme": "tenebrismo",
+          "caption": "Selecting files for report compilation",
+          "base": "assets/screens/lt-report-compiler/tenebrismo-2",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "a875dded3f04b899fa73b2e271de7fc8285fdc967a0415c94291992ae0d6f9cb",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/lt-report-compiler/tenebrismo-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/tenebrismo-2/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/tenebrismo-2/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/tenebrismo-2/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "pentimento/lt_report_compiler.webp",
           "theme": "pentimento",
           "caption": "Compiled LayTec analysis reports",
@@ -3468,6 +3783,35 @@
             },
             {
               "src": "assets/screens/lt-report-compiler/pentimento-1/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/lt_report_compiler_initial.webp",
+          "theme": "pentimento",
+          "caption": "Selecting files for report compilation",
+          "base": "assets/screens/lt-report-compiler/pentimento-2",
+          "sourceSha256": "22b30c20a082f569932038f416e20dc0c9f575942ceca3529a3d0a8e386bff0a",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "7676a3d5b1a8d94462a3c82c974bd00368931d3e15109807a48fca03133ebc26",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/lt-report-compiler/pentimento-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/pentimento-2/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/pentimento-2/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/pentimento-2/2560.webp",
               "width": 2560
             }
           ]
@@ -3724,6 +4068,35 @@
           ]
         },
         {
+          "sourceFilename": "original/metria_spc_initial.webp",
+          "theme": "imprimatura",
+          "caption": "Loading measurement workbooks",
+          "base": "assets/screens/metria-spc/imprimatura-9",
+          "sourceSha256": "5a0640a60199d69279333f173efbb5337d3d233a4b693e3827fee667b0ad97fa",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "3c31cd1f7a7da8b200c543723dec7959f971d900167b9a3ab7e4e950baff2d49",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/imprimatura-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/imprimatura-9/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/metria-spc/imprimatura-9/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/metria-spc/imprimatura-9/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/metria_spc.webp",
           "theme": "tenebrismo",
           "caption": "Run-to-run trends (Moonstone)",
@@ -3943,6 +4316,34 @@
             },
             {
               "src": "assets/screens/metria-spc/tenebrismo-8/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "void/metria_spc_initial.webp",
+          "theme": "tenebrismo",
+          "caption": "Loading measurement workbooks",
+          "base": "assets/screens/metria-spc/tenebrismo-9",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "8d03bfe4551800a999448b7fcd1695f3f1a5fba88d6da740e85a4efe5a7f1b7e",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-9/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-9/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/metria-spc/tenebrismo-9/2560.webp",
               "width": 2560
             }
           ]
@@ -4170,6 +4571,35 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "sourceFilename": "pentimento/metria_spc_initial.webp",
+          "theme": "pentimento",
+          "caption": "Loading measurement workbooks",
+          "base": "assets/screens/metria-spc/pentimento-9",
+          "sourceSha256": "7f4368512746669c84f7c35fa3a8b5be47f879c1ac8d101178af4050d6e7ceaf",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "04c88a7864b24087b16ff0af95455b9cd971e3ee9b30cce58df51e286d65a304",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/pentimento-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/pentimento-9/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/metria-spc/pentimento-9/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/metria-spc/pentimento-9/2560.webp",
+              "width": 2560
+            }
+          ]
         }
       ],
       "navigationIcon": "assets/native/navigation/plessey_spc_tab.svg",
@@ -4389,6 +4819,35 @@
           ]
         },
         {
+          "sourceFilename": "original/aperture_spc_initial.webp",
+          "theme": "imprimatura",
+          "caption": "Configuring a metrology analysis",
+          "base": "assets/screens/aperture-spc/imprimatura-8",
+          "sourceSha256": "94279607ced59bf48b81a4c323e56dda3e526db4b8bc513b2f62b9c1b638cf60",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "fb56bd3a526bad59fc6d398fd3673fb5c61bc9360c5602e36247b9ef37ad886b",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/imprimatura-8/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/imprimatura-8/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aperture-spc/imprimatura-8/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aperture-spc/imprimatura-8/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/aperture_spc.webp",
           "theme": "tenebrismo",
           "caption": "Metrology trends (Moonstone)",
@@ -4585,6 +5044,34 @@
           ]
         },
         {
+          "sourceFilename": "void/aperture_spc_initial.webp",
+          "theme": "tenebrismo",
+          "caption": "Configuring a metrology analysis",
+          "base": "assets/screens/aperture-spc/tenebrismo-8",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "4b7488141d90ce7eab67bbd6a476afc7b72cb47f81a2d43eda3f84cb9dd2abff",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/tenebrismo-8/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/tenebrismo-8/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aperture-spc/tenebrismo-8/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aperture-spc/tenebrismo-8/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "pentimento/aperture_spc.webp",
           "theme": "pentimento",
           "caption": "Metrology trends (Moonstone)",
@@ -4776,6 +5263,35 @@
             },
             {
               "src": "assets/screens/aperture-spc/pentimento-7/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/aperture_spc_initial.webp",
+          "theme": "pentimento",
+          "caption": "Configuring a metrology analysis",
+          "base": "assets/screens/aperture-spc/pentimento-8",
+          "sourceSha256": "96160a0743991ca0c4f24cab8c940547f3e5f6fab4b3167554910359704ebf4d",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "71858283a3ada7ec8006d012ca200dd85e59844366d786975846af4ee41e3fa5",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/pentimento-8/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/pentimento-8/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aperture-spc/pentimento-8/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aperture-spc/pentimento-8/2560.webp",
               "width": 2560
             }
           ]
@@ -5085,6 +5601,35 @@
           ]
         },
         {
+          "sourceFilename": "original/data_lens_initial.webp",
+          "theme": "imprimatura",
+          "caption": "Opening measurement files",
+          "base": "assets/screens/data-lens/imprimatura-11",
+          "sourceSha256": "4bb91aae636f59d8e34502bad98ad7fe57764f3bfa94560f78dde92903df747a",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "5c029ac09d16289b12f04c6e65e5daa4516abaea3d7fa2f49a161f58766252d4",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/imprimatura-11/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/imprimatura-11/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/data-lens/imprimatura-11/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/data-lens/imprimatura-11/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/data_lens.webp",
           "theme": "tenebrismo",
           "caption": "E-Test wafer comparison",
@@ -5360,6 +5905,34 @@
             },
             {
               "src": "assets/screens/data-lens/tenebrismo-10/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "void/data_lens_initial.webp",
+          "theme": "tenebrismo",
+          "caption": "Opening measurement files",
+          "base": "assets/screens/data-lens/tenebrismo-11",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "932cd582e640e076e50419cf59834e74e669bbf585c742e0b134d544c9b904c4",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/tenebrismo-11/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/tenebrismo-11/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/data-lens/tenebrismo-11/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/data-lens/tenebrismo-11/2560.webp",
               "width": 2560
             }
           ]
@@ -5643,6 +6216,35 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "sourceFilename": "pentimento/data_lens_initial.webp",
+          "theme": "pentimento",
+          "caption": "Opening measurement files",
+          "base": "assets/screens/data-lens/pentimento-11",
+          "sourceSha256": "3410769349965c918032acb740f50af1803a5fc995389c0ac28f14664e1d89c2",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "5dbc586a1905d72a5afed9715dafc99809a47b320997af03f53a75522c107ba6",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/pentimento-11/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/pentimento-11/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/data-lens/pentimento-11/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/data-lens/pentimento-11/2560.webp",
+              "width": 2560
+            }
+          ]
         }
       ],
       "navigationIcon": "assets/native/navigation/datalens_tab.svg",
@@ -5890,6 +6492,35 @@
           ]
         },
         {
+          "sourceFilename": "original/telemetry_initial.webp",
+          "theme": "imprimatura",
+          "caption": "Choosing a tool and time range",
+          "base": "assets/screens/telemetry/imprimatura-9",
+          "sourceSha256": "0fafbbe2be163d780aaeafbd88411ccee01538fc269c625ff49d51e8c9fcec26",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "5d7c8bc52a4738706c46d79ede83bdaf29134280a6e19964540ec3a5f3a42e1e",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/imprimatura-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/imprimatura-9/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/telemetry/imprimatura-9/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/telemetry/imprimatura-9/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/telemetry.webp",
           "theme": "tenebrismo",
           "caption": "Reactor status and current runs (Moonstone)",
@@ -6114,6 +6745,34 @@
           ]
         },
         {
+          "sourceFilename": "void/telemetry_initial.webp",
+          "theme": "tenebrismo",
+          "caption": "Choosing a tool and time range",
+          "base": "assets/screens/telemetry/tenebrismo-9",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "30c0e96431fba7d109b44068ae331cc048866de9b069d87da69db5903c2e579d",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/tenebrismo-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/tenebrismo-9/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/telemetry/tenebrismo-9/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/telemetry/tenebrismo-9/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "pentimento/telemetry.webp",
           "theme": "pentimento",
           "caption": "Reactor status and current runs (Moonstone)",
@@ -6333,6 +6992,35 @@
             },
             {
               "src": "assets/screens/telemetry/pentimento-8/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/telemetry_initial.webp",
+          "theme": "pentimento",
+          "caption": "Choosing a tool and time range",
+          "base": "assets/screens/telemetry/pentimento-9",
+          "sourceSha256": "a376932c41b012e5bacc0274f50ddf8581a20a2600d727a37c146463cdaac492",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "a9a7c7a68a0a49d913b2f02a847a0e2ef02899ab339426fae24fdc1412cee7fa",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/pentimento-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/pentimento-9/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/telemetry/pentimento-9/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/telemetry/pentimento-9/2560.webp",
               "width": 2560
             }
           ]
@@ -6692,6 +7380,64 @@
           ]
         },
         {
+          "sourceFilename": "original/manufacts_initial.webp",
+          "theme": "imprimatura",
+          "caption": "Choosing a manufacturing retrieval scope",
+          "base": "assets/screens/manufacts/imprimatura-13",
+          "sourceSha256": "74307f9c7aabec7a8f6abdd2a012d54832bad014831a951f81579f055aa87c5c",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "775991513523c9c6ec28ad1a8ddc165d36068a820cb6a9dffdda849ef5e114cb",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/imprimatura-13/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-13/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-13/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-13/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "original/manufacts_lot.webp",
+          "theme": "imprimatura",
+          "caption": "Lot Viewer search and recovery guidance",
+          "base": "assets/screens/manufacts/imprimatura-14",
+          "sourceSha256": "aa70c44f480b338bd7f119c98a5f87712a0085c12cb34f349479eec0cba71fb7",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "c120aa2df60cdb35f32485bc7cd4ea66f4aaa6fea52dcf44f89fd8b98e3845e4",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/imprimatura-14/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-14/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-14/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/manufacts/imprimatura-14/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
           "sourceFilename": "void/manufacts.webp",
           "theme": "tenebrismo",
           "caption": "Yield overview and checkpoint performance (Moonstone)",
@@ -7023,6 +7769,62 @@
             },
             {
               "src": "assets/screens/manufacts/tenebrismo-12/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "void/manufacts_initial.webp",
+          "theme": "tenebrismo",
+          "caption": "Choosing a manufacturing retrieval scope",
+          "base": "assets/screens/manufacts/tenebrismo-13",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "8e28db9f23b6157fa225eedc591023b0183b32573ea4ec86bbe29f9ed59c8cfa",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/tenebrismo-13/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-13/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-13/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-13/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "void/manufacts_lot.webp",
+          "theme": "tenebrismo",
+          "caption": "Lot Viewer search and recovery guidance",
+          "base": "assets/screens/manufacts/tenebrismo-14",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "c89898de5bda15d32c435499f62826a0316033a0592cd96063d8cf90083088a5",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/tenebrismo-14/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-14/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-14/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/manufacts/tenebrismo-14/2560.webp",
               "width": 2560
             }
           ]
@@ -7362,6 +8164,64 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "sourceFilename": "pentimento/manufacts_initial.webp",
+          "theme": "pentimento",
+          "caption": "Choosing a manufacturing retrieval scope",
+          "base": "assets/screens/manufacts/pentimento-13",
+          "sourceSha256": "54ae19152957599d2fa8297f22a8ad650ffc0da196172af9747069bba00395eb",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "9593a03bba17bd1b5098bf54e49daa46693a5a05f4517354ebe640be3fafd3ff",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/pentimento-13/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-13/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-13/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-13/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/manufacts_lot.webp",
+          "theme": "pentimento",
+          "caption": "Lot Viewer search and recovery guidance",
+          "base": "assets/screens/manufacts/pentimento-14",
+          "sourceSha256": "7ea127579bcf4e0faf0d7324aa2b53ba082d7d8277084e61ef50f135fd827d37",
+          "width": 3080,
+          "height": 2060,
+          "sha256": "887fae8f6dacbe77eb9cfec6455f75bd9befcab0fd711a902c5d431337e51bc1",
+          "encoding": "webp-lossless-neutral-title-v1",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/pentimento-14/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-14/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-14/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/manufacts/pentimento-14/2560.webp",
+              "width": 2560
+            }
+          ]
         }
       ]
     }
@@ -7375,5 +8235,6 @@
       "Updated": "December 2026"
     },
     "started": "2022-08-28"
-  }
+  },
+  "previewDisplayWidth": 1920
 }

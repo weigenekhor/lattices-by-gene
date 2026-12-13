@@ -25,7 +25,7 @@
 .settings-drawer{position:absolute;left:60px;top:0;width:240px;height:820px;transform:translateX(var(--nav-shift));clip-path:inset(0 calc(240px - var(--info-width)) 0 0);transition:transform 220ms cubic-bezier(.215,.61,.355,1),clip-path 240ms cubic-bezier(.215,.61,.355,1);z-index:2;background:var(--panel)}
 .settings-drawer>img{width:240px;height:820px;max-width:none}
 .app-titlebar{position:absolute;inset:0 0 auto 60px;height:44px;display:flex;align-items:center;padding-right:10px;background:var(--surface);border-bottom:1px solid var(--border);z-index:1}
-.window-controls{margin-left:auto;display:flex;align-items:center;gap:7px}.window-control{display:grid;place-items:center;width:30px;height:30px;border:1px solid transparent;border-radius:7px;padding:0;background:none;color:#e2e1e5}.window-control:disabled{opacity:1;cursor:default}.website-control{border-color:var(--control-border);background:var(--control)}.window-control:not(:disabled):hover{background:var(--control-hover);border-color:var(--border-hover)}
+.window-controls{--title-control-height:32px;margin-left:auto;display:flex;align-items:center}.window-control{display:grid;place-items:center;width:48px;height:var(--title-control-height);border:0;border-radius:7px;padding:0;background:none;color:#bac2cc}.window-control:disabled{opacity:1;cursor:default}.window-control svg{width:22px;height:22px}
 .control-divider{height:15px;width:1px;background:var(--divider);margin:0 4px}.theme-control{display:flex;flex:none}
 .mode-control{height:30px;display:flex;align-items:center;gap:9px;border:1px solid var(--control-border);border-radius:6px;background:var(--control);color:#e8e1e8;padding:0 8px 0 4px;font:600 11px "Segoe UI",sans-serif}.mode-control [data-mode-range]{background:var(--chip);padding:3px 7px;border-radius:4px}
 .app-content{position:absolute;left:66px;top:49px;width:calc(1161px - var(--panel-shift));height:750px;transform:translateX(var(--panel-shift));transition:transform 240ms cubic-bezier(.215,.61,.355,1);overflow:hidden}
@@ -58,20 +58,33 @@
 .app-titlebar{z-index:5;background:#0e1214}
 .app-greeting{min-width:0;margin:0 12px 0 14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#e2e7eb;font-size:12px;font-weight:600}
 .app-greeting-workspace{padding-left:8px;border-left:1px solid var(--control-border,#34393d);line-height:18px}
-.window-controls{gap:0}
-.mode-control,.theme-trigger{height:32px;border:.85px solid var(--control-border);border-radius:7px;background:linear-gradient(var(--switch-top),var(--switch-bottom));color:var(--text);transition:background 120ms}
+.mode-control,.theme-trigger{height:var(--title-control-height);border:.85px solid var(--control-border);border-radius:7px;background:linear-gradient(var(--switch-top),var(--switch-bottom));color:var(--text)}
 .mode-control{width:132px;gap:11px;margin-right:10px;padding:0 5px 0 4px;justify-content:flex-start}
 .mode-control [data-mode-range]{display:grid;place-items:center;width:42px;height:23px;padding:0;flex:none;border:.65px solid var(--chip-edge);background:var(--chip);color:var(--chip-text);border-radius:5px;font-size:11px}
 .mode-control [data-mode-name]{flex:1;text-align:center;font-size:11px}
 .mode-control:hover [data-mode-range],.mode-control:active [data-mode-range]{background:var(--chip-hover);color:var(--chip-text)}
 .app-shell[data-theme=imprimatura]{--chip:#293834;--chip-text:#e5f0ea;--control-border:#263234}
 .app-shell[data-theme=pentimento]{--chip:#332b34;--chip-text:#f3eaf2;--control-border:#24222a}
-.theme-control{position:relative;width:64px;height:32px;padding:0;border:0;background:none;border-radius:7px}
+.theme-control{position:relative;width:64px;height:var(--title-control-height);padding:0;border:0;background:none;border-radius:7px}
 .theme-control .theme-trigger{display:flex;width:64px;align-items:center;justify-content:flex-start;padding:0 10px 0 12px;gap:6px}
 .theme-trigger img{width:22px;height:22px;flex:none}.theme-trigger svg{flex:none}
-.mode-control:hover,.mode-control:focus-visible,.theme-trigger:hover,.theme-trigger:focus-visible{background:linear-gradient(var(--switch-hover),var(--switch-bottom))}
-.mode-control:active,.theme-trigger[aria-expanded=true]{background:linear-gradient(var(--switch-bottom),var(--switch-hover))}
-.theme-trigger:focus-visible{outline:0}.theme-trigger:focus-visible svg{stroke-width:2;color:var(--focus)}
+/* The feedback stays inside the control while its full hit area remains active. */
+.window-controls :is(.mode-control,.theme-trigger,.window-control){position:relative;isolation:isolate}
+.window-controls :is(.mode-control,.theme-trigger,.window-control)>*{pointer-events:none}
+.window-controls :is(.mode-control,.theme-trigger,.window-control):not(:disabled)::before{
+ content:"";position:absolute;inset:3px 4px;z-index:-1;pointer-events:none;border-radius:5px;
+ background:var(--title-control-fill,transparent);border:1px solid var(--title-control-focus,transparent);
+}
+.window-controls .window-control:not(:disabled)::before{inset-block:0;border-radius:7px}
+.window-controls :is(.mode-control,.theme-trigger,.window-control):not(:disabled):hover{--title-control-fill:#ffffff0e}
+.window-controls :is(.mode-control,.theme-trigger,.window-control):not(:disabled):active,
+.window-controls .theme-trigger[aria-expanded=true]{--title-control-fill:#ffffff16}
+.window-controls :is(.mode-control,.theme-trigger,.window-control):focus-visible{
+ --title-control-focus:var(--focus);outline:1px solid transparent;outline-offset:-4px;
+}
+@media(forced-colors:active){
+ .window-controls :is(.mode-control,.theme-trigger,.window-control):focus-visible{--title-control-focus:Highlight}
+}
 .theme-menu{position:absolute;left:0;top:calc(100% + 5px);width:144px;padding:5px;border:.9px solid #2a2e33;border-radius:7px;background:linear-gradient(#111518,#101316);box-shadow:0 5px 14px #0006;z-index:10}
 .theme-menu:before{content:"";position:absolute;top:-4px;left:18px;width:6px;height:6px;background:#111518;border-top:.9px solid #2a2e33;border-left:.9px solid #2a2e33;transform:rotate(45deg)}
 .theme-control .theme-menu button{display:flex;align-items:center;gap:7px;width:132px;height:26px;padding:0 6px;border:0;border-radius:5px;background:none;color:#bac2cc;font:11px "Segoe UI",sans-serif;text-align:left}
@@ -81,8 +94,6 @@
 .theme-control .theme-menu [data-theme-choice=imprimatura][aria-checked=true]{background:linear-gradient(90deg,#20383b,#172b2f);color:#b7ebeb}
 .theme-control .theme-menu [data-theme-choice=tenebrismo][aria-checked=true]{background:linear-gradient(90deg,#2a353e,#202a33);color:#d6e7f2}
 .theme-control .theme-menu [data-theme-choice=pentimento][aria-checked=true]{background:linear-gradient(90deg,#332c35,#2c252f);color:#ecc7ec}
-.window-control{width:48px;height:32px;color:#bac2cc;border:0;background:none}.window-control svg{width:22px;height:22px}
-.website-control{background:none;border:0}.window-control:not(:disabled):hover{background:#ffffff0c;border:0}
 .control-divider{height:20px;margin:0;width:1px;background:#23272c}
 .app-sidebar button{padding-left:21px;gap:27px;color:var(--muted)}
 .app-sidebar button>span:not(.native-nav-icon){opacity:0}.nav-expanded .app-sidebar button>span:not(.native-nav-icon){opacity:1}
@@ -96,9 +107,7 @@
 
 /* Notification geometry and materials mirror widgets/notifications/ui.py. */
 .notification-control-wrap{position:relative;flex:none}
-.notification-control{position:relative}
 .notification-control [data-notification-bell]{display:flex}
-.notification-control:not(:disabled):hover{border-color:transparent}
 [data-notification-badge]{position:absolute;right:2px;top:1px;min-width:11px;height:11px;border-radius:5.5px;padding:0 2px;background:#BBD1C7;color:#193A32;font:700 8px/11px "Segoe UI",sans-serif}
 .notification-centre{position:absolute;right:0;top:calc(100% + 12px);width:512px;max-height:720px;padding:18px 16px 14px;border:1px solid var(--notice-edge);border-radius:14px;background:var(--notice-bg);color:var(--text);display:flex;flex-direction:column;gap:16px;text-align:left}
 .notification-centre header{display:flex;align-items:center;gap:8px;flex:none}

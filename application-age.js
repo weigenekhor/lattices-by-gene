@@ -1,8 +1,6 @@
-/** Whole elapsed local calendar years and months since 28 August 2022. */
+/** Calendar age in years and months since August 2022. */
 export function calendarAge(date=new Date()){
- let months=(date.getFullYear()-2022)*12+date.getMonth()-7;
- if(date.getDate()<28)months--;
- months=Math.max(0,months);
+ const months=Math.max(0,(date.getFullYear()-2022)*12+date.getMonth()-7);
  return `${Math.floor(months/12)}y ${months%12}m`;
 }
 export function maintainApplicationAge(element,render=value=>{element.textContent=value;}){

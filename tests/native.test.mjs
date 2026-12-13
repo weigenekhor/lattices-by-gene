@@ -243,10 +243,11 @@ test('All twenty apps have complete, separate sequences for all three appearance
  assert.equal(model.apps.length,20);
  assert.deepEqual(model.themes.map(t=>t.name),['Imprimatura','Tenebrismo','Pentimento']);
  assert.equal(model.defaultTheme,'tenebrismo');
- assert.equal(model.apps.reduce((n,a)=>n+a.images.length,0),240);
+ assert.equal(model.previewDisplayWidth,1920);
+ assert.equal(model.apps.reduce((n,a)=>n+a.images.length,0),270);
  const expeditionSixCounts=new Map([
-  ['gan-met-compiler',6], ['metria-spc',8], ['aperture-spc',7],
-  ['data-lens',10], ['telemetry',8], ['manufacts',12],
+  ['gan-met-compiler',6], ['metria-spc',9], ['aperture-spc',8],
+  ['data-lens',11], ['telemetry',9], ['manufacts',14],
  ]);
  for(const app of model.apps){
   const counts=model.themes.map(t=>app.images.filter(image=>image.theme===t.id).length);
@@ -303,7 +304,7 @@ test('Every new page load starts in Tenebrismo regardless of old saved appearanc
 
 test('Age uses local calendar anniversaries, leap years and years/months only',async()=>{
  const {calendarAge}=await import('../application-age.js');
- for(const [date,expected] of [[[2026,9,16],'4y 1m'],[[2026,9,17],'4y 1m'],[[2026,9,27],'4y 1m'],[[2026,9,28],'4y 2m'],[[2024,1,29],'1y 6m'],[[2023,1,28],'0y 6m'],[[2022,7,27],'0y 0m'],[[2023,7,28],'1y 0m']])assert.equal(calendarAge(new Date(...date)),expected);
+ for(const [date,expected] of [[[2026,9,1],'4y 2m'],[[2026,9,28],'4y 2m'],[[2026,10,30],'4y 3m'],[[2026,11,1],'4y 4m'],[[2026,11,31],'4y 4m'],[[2027,0,1],'4y 5m'],[[2024,1,29],'1y 6m'],[[2022,6,31],'0y 0m'],[[2023,7,1],'1y 0m']])assert.equal(calendarAge(new Date(...date)),expected);
 });
 
 test('Notification samples filter, read, delete and reset without mutating the source',async()=>{

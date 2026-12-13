@@ -74,6 +74,7 @@ test('Info dates show month and year while the age anchor remains unchanged',asy
  const source=await fs.readFile('scripts/native-ui.mjs','utf8');
  assert.ok(source.includes("['STARTED','August 2022']"));
  assert.ok(source.includes("['UPDATED',model.softwareInfo.details.Updated]"));
- const age=await fs.readFile('application-age.js','utf8');
- assert.match(age,/getDate\(\)<28/);
+ const {calendarAge}=await import('../application-age.js');
+ assert.equal(calendarAge(new Date(2026,11,1)),'4y 4m');
+ assert.equal(calendarAge(new Date(2026,11,31)),'4y 4m');
 });
