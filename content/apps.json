@@ -8230,7 +8230,7 @@
       "id": "aix-recipe-analyzer",
       "sourceKey": "aix_recipe_tab",
       "purpose": "Inspect programmed trip risks, trace findings to the recipe, and estimate the time for each layer.",
-      "featured": false,
+      "featured": true,
       "name": "AIX Recipe Analyzer",
       "description": "Review AIXTRON recipes before a run. Jump to flagged lines, estimate step durations, and compare drafts.",
       "metadata": {
@@ -8247,9 +8247,9 @@
           "theme": "imprimatura",
           "caption": "Reactor Trip Check and a pressure finding linked to the recipe",
           "base": "assets/screens/aix-recipe-analyzer/imprimatura-1",
-          "width": 3735,
-          "height": 2490,
-          "sha256": "33c81abf8524c446785e12523ae9144cd9f79636b63070b57463ae125a243bae",
+          "width": 3075,
+          "height": 2050,
+          "sha256": "9b148c399b5065ee27c8fbb61893527fea73468588dded1a3e1e6d21c50be9d4",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -8275,9 +8275,9 @@
           "theme": "imprimatura",
           "caption": "Programmed and estimated duration by layer and step",
           "base": "assets/screens/aix-recipe-analyzer/imprimatura-2",
-          "width": 3735,
-          "height": 2490,
-          "sha256": "283e9dd2cc2b1a97051897e1ac6b25483a9c5a650410c0094199d8504e208dd5",
+          "width": 3075,
+          "height": 2050,
+          "sha256": "85164e7704b0b4ecce21061e89659bb5f5ca5b3a9ff0170b18feb75be6de94bb",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -8303,9 +8303,9 @@
           "theme": "imprimatura",
           "caption": "Compare a draft with the original recipe and jump between changes",
           "base": "assets/screens/aix-recipe-analyzer/imprimatura-3",
-          "width": 3735,
-          "height": 2490,
-          "sha256": "76a31d00dffbe07ce67f68094807894f5accfd9c9a33948dfcc1f143f60c10bf",
+          "width": 3075,
+          "height": 2050,
+          "sha256": "3dedfc55b2673484775f4f0141145d92bbc2989e812095577a0d2bba674cf6e2",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -8331,9 +8331,9 @@
           "theme": "tenebrismo",
           "caption": "Reactor Trip Check and a pressure finding linked to the recipe",
           "base": "assets/screens/aix-recipe-analyzer/tenebrismo-1",
-          "width": 3735,
-          "height": 2490,
-          "sha256": "02afb14ec17cd73ef23ac96cba55f6694fd82d399e6dcb8983ba2f2437f62ccf",
+          "width": 3075,
+          "height": 2050,
+          "sha256": "93bdf31a756b5753b8f74b7f8ca8e8341d9ebadf068e0ecc85d82e41d3a41a01",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -8359,9 +8359,9 @@
           "theme": "tenebrismo",
           "caption": "Programmed and estimated duration by layer and step",
           "base": "assets/screens/aix-recipe-analyzer/tenebrismo-2",
-          "width": 3735,
-          "height": 2490,
-          "sha256": "5b2d5044e74c96f7b23d4ef50045237033bbd60821ea54a0d41afa749e30a8f2",
+          "width": 3075,
+          "height": 2050,
+          "sha256": "2285d65b72a0bdad1827da1f48082239de368af75155be8eb9f6c162603ece7b",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -8387,9 +8387,9 @@
           "theme": "tenebrismo",
           "caption": "Compare a draft with the original recipe and jump between changes",
           "base": "assets/screens/aix-recipe-analyzer/tenebrismo-3",
-          "width": 3735,
-          "height": 2490,
-          "sha256": "89eae092b432fb49bd3448adcd3d5cb19f3a9a0d82618e85a32f7dcb8b22254a",
+          "width": 3075,
+          "height": 2050,
+          "sha256": "df57bf37ddeae7da150b40f94d1681ef544c104cb47177b15e6dd3431f5b7f49",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -8415,9 +8415,9 @@
           "theme": "pentimento",
           "caption": "Reactor Trip Check and a pressure finding linked to the recipe",
           "base": "assets/screens/aix-recipe-analyzer/pentimento-1",
-          "width": 3735,
-          "height": 2490,
-          "sha256": "fc75473a858a8f68a4731e2f5bb586192d0f1d67f6dc3b5fafd78dd7b4a80953",
+          "width": 3075,
+          "height": 2050,
+          "sha256": "3449800194caaba88ce3b3825b4b683858f6c478cc505e7a70c86f7884a1a643",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -8443,9 +8443,9 @@
           "theme": "pentimento",
           "caption": "Programmed and estimated duration by layer and step",
           "base": "assets/screens/aix-recipe-analyzer/pentimento-2",
-          "width": 3735,
-          "height": 2490,
-          "sha256": "eebb4a1657e37710d206612092637c1449ca913e7fac59ebc1360a2d9afad74e",
+          "width": 3075,
+          "height": 2050,
+          "sha256": "d6ea71aa560d04870c13171bb3041514a542bd0a594fcea1b551a642c2c3e371",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -8471,9 +8471,9 @@
           "theme": "pentimento",
           "caption": "Compare a draft with the original recipe and jump between changes",
           "base": "assets/screens/aix-recipe-analyzer/pentimento-3",
-          "width": 3735,
-          "height": 2490,
-          "sha256": "9879297f01feca1d6902fc97fddc5af8dbf75b977c45f7e681e458a8b6116132",
+          "width": 3075,
+          "height": 2050,
+          "sha256": "7a5b9adfc90f9788a977114bdf7cbf1d78f169a13c4e3a5459c83a6c0dc2aaa1",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {

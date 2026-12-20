@@ -233,7 +233,11 @@ test('Thinking graphics use one coordinated motion controller and native windows
 });
 
 test('Requested gallery emphasis, exact supporting copy and theme-free captions survive the build',()=>{
- assert.deepEqual(model.apps.filter(app=>app.featured).map(app=>app.id),['topotracer','gan-met-compiler','gan-temp-diagnoser','aix-dt-assistant','metria-spc','data-lens','manufacts']);
+ assert.deepEqual(model.apps.filter(app=>app.featured).map(app=>app.id),['topotracer','gan-met-compiler','gan-temp-diagnoser','aix-dt-assistant','metria-spc','data-lens','manufacts','aix-recipe-analyzer']);
+ const analyzer=model.apps.find(app=>app.id==='aix-recipe-analyzer');
+ for(const capture of analyzer.images) {
+  assert.deepEqual([capture.width,capture.height],[3075,2050],capture.base);
+ }
  assert.match(html,/A coherent system of tools for analysis, diagnosis, automation, and engineering workflows\./);
  for(const caption of html.matchAll(/<span data-slide-caption>(.*?)<\/span>/g))assert.doesNotMatch(caption[1],/Origin|Pentimento/);
  assert.doesNotMatch(html,/data-shell=|app-workspace|shellPath/);
