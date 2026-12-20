@@ -1327,5 +1327,41 @@
     "sha256": "93e5713c8b5988f320e082cad7dd2899fd9e89aebe87a8bd71c43b38533b7ed9",
     "baseline_phase_rmse": null,
     "preserved_discrete_or_static": false
+  },
+  "imprimatura-pentimento-aix_recipe_tab": {
+    "frames": 86,
+    "duration_ms": 1792,
+    "frame_ms": null,
+    "width": 668,
+    "height": 208,
+    "bytes": 390434,
+    "sha256": "6f5d573e02827d2962a18c2d72bd93b2dd02e082cf350f6049963cea0958c41b",
+    "preserved_discrete_or_static": false,
+    "baseline_phase_rmse": null,
+    "coalesced_native_frames": true
+  },
+  "tenebrismo-pentimento-aix_recipe_tab": {
+    "frames": 86,
+    "duration_ms": 1792,
+    "frame_ms": null,
+    "width": 668,
+    "height": 208,
+    "bytes": 381340,
+    "sha256": "8892bdb1613b46c15bdb19423e658286acf295232163b440fc40e612186825d5",
+    "preserved_discrete_or_static": false,
+    "baseline_phase_rmse": null,
+    "coalesced_native_frames": true
+  },
+  "pentimento-pentimento-aix_recipe_tab": {
+    "frames": 86,
+    "duration_ms": 1792,
+    "frame_ms": null,
+    "width": 668,
+    "height": 208,
+    "bytes": 393208,
+    "sha256": "2be65adb190c4821cfb71224a210a6055a842d87c3513aec213efe6a93b120e4",
+    "preserved_discrete_or_static": false,
+    "baseline_phase_rmse": null,
+    "coalesced_native_frames": true
   }
 }

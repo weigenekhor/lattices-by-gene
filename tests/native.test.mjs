@@ -175,7 +175,7 @@ test('Native details assets match all available tools and retain readable, bound
    const motion=await sharp(`assets/native/panels/${key}-motion.webp`,{animated:true}).metadata();
    const motionManifest=JSON.parse(await fs.readFile('content/panel-motion-manifest.json','utf8'));
    assert.equal(motion.pages||1,motionManifest[key].frames);
-   if(!motionManifest[key].preserved_discrete_or_static){
+   if(!motionManifest[key].preserved_discrete_or_static&&!motionManifest[key].coalesced_native_frames){
     assert.equal(motion.pages,112);assert.ok(motion.delay.every(delay=>delay===16));
    }
    if(motion.delay)assert.equal(motion.delay.reduce((sum,time)=>sum+time,0),1792);
@@ -239,15 +239,15 @@ test('Requested gallery emphasis, exact supporting copy and theme-free captions 
  assert.doesNotMatch(html,/data-shell=|app-workspace|shellPath/);
 });
 
-test('All twenty apps have complete, separate sequences for all three appearances',()=>{
- assert.equal(model.apps.length,20);
+test('All 21 apps have complete, separate sequences for all three appearances',()=>{
+ assert.equal(model.apps.length,21);
  assert.deepEqual(model.themes.map(t=>t.name),['Imprimatura','Tenebrismo','Pentimento']);
  assert.equal(model.defaultTheme,'tenebrismo');
  assert.equal(model.previewDisplayWidth,1920);
- assert.equal(model.apps.reduce((n,a)=>n+a.images.length,0),270);
+ assert.equal(model.apps.reduce((n,a)=>n+a.images.length,0),279);
  const expeditionSixCounts=new Map([
   ['gan-met-compiler',6], ['metria-spc',9], ['aperture-spc',8],
-  ['data-lens',11], ['telemetry',9], ['manufacts',14],
+  ['data-lens',11], ['telemetry',9], ['manufacts',14], ['aix-recipe-analyzer',3],
  ]);
  for(const app of model.apps){
   const counts=model.themes.map(t=>app.images.filter(image=>image.theme===t.id).length);

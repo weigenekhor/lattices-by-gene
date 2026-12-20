@@ -137,13 +137,13 @@ test('Home scrollbar visibility matches native Qt across editions and panel arra
  const home=JSON.parse(await fs.readFile('content/home-layouts.json','utf8'));
  let overflowing=0;
  for(const [key,ref]of Object.entries(home)){
-  const needed=key.includes('-legacy-')&&!key.endsWith('-closed');
+  const needed=key.includes('-legacy-')&&!key.endsWith('-closed')||key.endsWith('-pentimento-both');
   assert.equal(ref.contentHeight>ref.height-28,needed,key);
   assert.ok(homeMarkup(model,home,key).includes(`data-home-overflow="${needed}"`),key);
   if(needed)overflowing++;
   else for(const card of ref.cards)assert.ok(card.y+card.height<=ref.height-28,key);
  }
- assert.equal(overflowing,9);
+ assert.equal(overflowing,12);
  const css=await fs.readFile('shell.css','utf8');
  assert.match(css,/\.home-scroll\{[^}]*overflow:hidden/);
  assert.match(css,/\.home-scroll\[data-home-overflow=true\]\{overflow-y:auto\}/);

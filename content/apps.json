@@ -119,7 +119,8 @@
         "aperture-spc",
         "data-lens",
         "telemetry",
-        "manufacts"
+        "manufacts",
+        "aix-recipe-analyzer"
       ]
     }
   ],
@@ -8224,13 +8225,283 @@
           ]
         }
       ]
+    },
+    {
+      "id": "aix-recipe-analyzer",
+      "sourceKey": "aix_recipe_tab",
+      "purpose": "Inspect programmed trip risks, trace findings to the recipe, and estimate the time for each layer.",
+      "featured": false,
+      "name": "AIX Recipe Analyzer",
+      "description": "Review AIXTRON recipes before a run. Jump to flagged lines, estimate step durations, and compare drafts.",
+      "metadata": {
+        "version": "v1.0.0",
+        "release": "2026-12-19",
+        "status": "Offline recipe review"
+      },
+      "order": 21,
+      "navigationIcon": "assets/native/navigation/aix_recipe_tab.svg",
+      "icon": "assets/native/navigation/aix_recipe_tab.svg",
+      "images": [
+        {
+          "sourceFilename": "original/aix_recipe_analyzer.webp",
+          "theme": "imprimatura",
+          "caption": "Reactor Trip Check and a pressure finding linked to the recipe",
+          "base": "assets/screens/aix-recipe-analyzer/imprimatura-1",
+          "width": 3735,
+          "height": 2490,
+          "sha256": "33c81abf8524c446785e12523ae9144cd9f79636b63070b57463ae125a243bae",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-1/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-1/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-1/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "original/aix_recipe_analyzer_duration.webp",
+          "theme": "imprimatura",
+          "caption": "Programmed and estimated duration by layer and step",
+          "base": "assets/screens/aix-recipe-analyzer/imprimatura-2",
+          "width": 3735,
+          "height": 2490,
+          "sha256": "283e9dd2cc2b1a97051897e1ac6b25483a9c5a650410c0094199d8504e208dd5",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-2/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-2/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-2/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "original/aix_recipe_analyzer_compare.webp",
+          "theme": "imprimatura",
+          "caption": "Compare a draft with the original recipe and jump between changes",
+          "base": "assets/screens/aix-recipe-analyzer/imprimatura-3",
+          "width": 3735,
+          "height": 2490,
+          "sha256": "76a31d00dffbe07ce67f68094807894f5accfd9c9a33948dfcc1f143f60c10bf",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-3/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-3/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/imprimatura-3/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "void/aix_recipe_analyzer.webp",
+          "theme": "tenebrismo",
+          "caption": "Reactor Trip Check and a pressure finding linked to the recipe",
+          "base": "assets/screens/aix-recipe-analyzer/tenebrismo-1",
+          "width": 3735,
+          "height": 2490,
+          "sha256": "02afb14ec17cd73ef23ac96cba55f6694fd82d399e6dcb8983ba2f2437f62ccf",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-1/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-1/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-1/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "void/aix_recipe_analyzer_duration.webp",
+          "theme": "tenebrismo",
+          "caption": "Programmed and estimated duration by layer and step",
+          "base": "assets/screens/aix-recipe-analyzer/tenebrismo-2",
+          "width": 3735,
+          "height": 2490,
+          "sha256": "5b2d5044e74c96f7b23d4ef50045237033bbd60821ea54a0d41afa749e30a8f2",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-2/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-2/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-2/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "void/aix_recipe_analyzer_compare.webp",
+          "theme": "tenebrismo",
+          "caption": "Compare a draft with the original recipe and jump between changes",
+          "base": "assets/screens/aix-recipe-analyzer/tenebrismo-3",
+          "width": 3735,
+          "height": 2490,
+          "sha256": "89eae092b432fb49bd3448adcd3d5cb19f3a9a0d82618e85a32f7dcb8b22254a",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-3/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-3/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/tenebrismo-3/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/aix_recipe_analyzer.webp",
+          "theme": "pentimento",
+          "caption": "Reactor Trip Check and a pressure finding linked to the recipe",
+          "base": "assets/screens/aix-recipe-analyzer/pentimento-1",
+          "width": 3735,
+          "height": 2490,
+          "sha256": "fc75473a858a8f68a4731e2f5bb586192d0f1d67f6dc3b5fafd78dd7b4a80953",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-1/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-1/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-1/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/aix_recipe_analyzer_duration.webp",
+          "theme": "pentimento",
+          "caption": "Programmed and estimated duration by layer and step",
+          "base": "assets/screens/aix-recipe-analyzer/pentimento-2",
+          "width": 3735,
+          "height": 2490,
+          "sha256": "eebb4a1657e37710d206612092637c1449ca913e7fac59ebc1360a2d9afad74e",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-2/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-2/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-2/2560.webp",
+              "width": 2560
+            }
+          ]
+        },
+        {
+          "sourceFilename": "pentimento/aix_recipe_analyzer_compare.webp",
+          "theme": "pentimento",
+          "caption": "Compare a draft with the original recipe and jump between changes",
+          "base": "assets/screens/aix-recipe-analyzer/pentimento-3",
+          "width": 3735,
+          "height": 2490,
+          "sha256": "9879297f01feca1d6902fc97fddc5af8dbf75b977c45f7e681e458a8b6116132",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-3/1280.webp",
+              "width": 1280
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-3/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/pentimento-3/2560.webp",
+              "width": 2560
+            }
+          ]
+        }
+      ]
     }
   ],
   "softwareInfo": {
     "description": "A collection of engineering applications purpose-built for real workflows, real data, and real decisions. Each application is designed to reduce repetition, surface what matters, and make complex engineering work clearer, faster, and more reliable.",
     "details": {
       "Version": "Pentimento",
-      "Applications": "20",
+      "Applications": "21",
       "Started": "August 2022",
       "Updated": "December 2026"
     },

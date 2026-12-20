@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "applications": 20,
+  "date": "2026-12-20",
+  "applications": 21,
   "themes": [
     {
       "id": "imprimatura",
@@ -15,9 +15,9 @@
       "name": "Pentimento"
     }
   ],
-  "captures": 270,
+  "captures": 279,
   "encoding": "Lossless WebP. Public derivatives may include neutral title marks or fictional display identifiers. Responsive WebP quality 94.",
-  "bytes": 198675786,
+  "bytes": 203820356,
   "records": [
     {
       "app": "altus-lotviewer",
@@ -2468,6 +2468,87 @@
       "width": 3080,
       "height": 2060,
       "full": "assets/screens/manufacts/pentimento-14/full.webp"
+    },
+    {
+      "app": "aix-recipe-analyzer",
+      "theme": "imprimatura",
+      "source": "original/aix_recipe_analyzer.webp",
+      "sourceSha256": "33c81abf8524c446785e12523ae9144cd9f79636b63070b57463ae125a243bae",
+      "width": 3735,
+      "height": 2490,
+      "full": "assets/screens/aix-recipe-analyzer/imprimatura-1/full.webp"
+    },
+    {
+      "app": "aix-recipe-analyzer",
+      "theme": "imprimatura",
+      "source": "original/aix_recipe_analyzer_duration.webp",
+      "sourceSha256": "283e9dd2cc2b1a97051897e1ac6b25483a9c5a650410c0094199d8504e208dd5",
+      "width": 3735,
+      "height": 2490,
+      "full": "assets/screens/aix-recipe-analyzer/imprimatura-2/full.webp"
+    },
+    {
+      "app": "aix-recipe-analyzer",
+      "theme": "imprimatura",
+      "source": "original/aix_recipe_analyzer_compare.webp",
+      "sourceSha256": "76a31d00dffbe07ce67f68094807894f5accfd9c9a33948dfcc1f143f60c10bf",
+      "width": 3735,
+      "height": 2490,
+      "full": "assets/screens/aix-recipe-analyzer/imprimatura-3/full.webp"
+    },
+    {
+      "app": "aix-recipe-analyzer",
+      "theme": "tenebrismo",
+      "source": "void/aix_recipe_analyzer.webp",
+      "sourceSha256": "02afb14ec17cd73ef23ac96cba55f6694fd82d399e6dcb8983ba2f2437f62ccf",
+      "width": 3735,
+      "height": 2490,
+      "full": "assets/screens/aix-recipe-analyzer/tenebrismo-1/full.webp"
+    },
+    {
+      "app": "aix-recipe-analyzer",
+      "theme": "tenebrismo",
+      "source": "void/aix_recipe_analyzer_duration.webp",
+      "sourceSha256": "5b2d5044e74c96f7b23d4ef50045237033bbd60821ea54a0d41afa749e30a8f2",
+      "width": 3735,
+      "height": 2490,
+      "full": "assets/screens/aix-recipe-analyzer/tenebrismo-2/full.webp"
+    },
+    {
+      "app": "aix-recipe-analyzer",
+      "theme": "tenebrismo",
+      "source": "void/aix_recipe_analyzer_compare.webp",
+      "sourceSha256": "89eae092b432fb49bd3448adcd3d5cb19f3a9a0d82618e85a32f7dcb8b22254a",
+      "width": 3735,
+      "height": 2490,
+      "full": "assets/screens/aix-recipe-analyzer/tenebrismo-3/full.webp"
+    },
+    {
+      "app": "aix-recipe-analyzer",
+      "theme": "pentimento",
+      "source": "pentimento/aix_recipe_analyzer.webp",
+      "sourceSha256": "fc75473a858a8f68a4731e2f5bb586192d0f1d67f6dc3b5fafd78dd7b4a80953",
+      "width": 3735,
+      "height": 2490,
+      "full": "assets/screens/aix-recipe-analyzer/pentimento-1/full.webp"
+    },
+    {
+      "app": "aix-recipe-analyzer",
+      "theme": "pentimento",
+      "source": "pentimento/aix_recipe_analyzer_duration.webp",
+      "sourceSha256": "eebb4a1657e37710d206612092637c1449ca913e7fac59ebc1360a2d9afad74e",
+      "width": 3735,
+      "height": 2490,
+      "full": "assets/screens/aix-recipe-analyzer/pentimento-2/full.webp"
+    },
+    {
+      "app": "aix-recipe-analyzer",
+      "theme": "pentimento",
+      "source": "pentimento/aix_recipe_analyzer_compare.webp",
+      "sourceSha256": "9879297f01feca1d6902fc97fddc5af8dbf75b977c45f7e681e458a8b6116132",
+      "width": 3735,
+      "height": 2490,
+      "full": "assets/screens/aix-recipe-analyzer/pentimento-3/full.webp"
     }
   ]
 }

@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
+import sharp from 'sharp';
 import {createHash} from 'node:crypto';
 import {createPanelMovies} from '../panel-movies.js';
 
@@ -72,6 +73,16 @@ test('Every mapped movie has audited bytes, retained dimensions and matching nat
   assert.equal(createHash('sha256').update(bytes).digest('hex'),entry.sha256,key);
   assert.equal(bytes.length,entry.bytes);assert.equal(entry.width,refs[key].motion.width*2);
   assert.equal(entry.height,refs[key].motion.height*2);
+  if(entry.coalesced_native_frames){
+   assert.ok(key.endsWith('-aix_recipe_tab'));
+   assert.equal(entry.baseline_phase_rmse,null);
+   const motion=await sharp(bytes,{animated:true}).metadata();
+   assert.equal(motion.pages,entry.frames);
+   assert.ok(motion.pages>1&&motion.pages<112);
+   assert.ok(motion.delay.every(time=>time%16===0));
+   assert.equal(motion.delay.reduce((sum,time)=>sum+time,0),1792);
+   continue;
+  }
   if(key.endsWith('-manufacts_tab')){
    assert.equal(entry.baseline_phase_rmse,null);
    assert.equal(entry.duration_ms,1792);

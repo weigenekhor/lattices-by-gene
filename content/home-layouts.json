@@ -134,7 +134,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -406,7 +406,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -678,7 +678,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -950,7 +950,7 @@
         "width": 140,
         "height": 110,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 56,
           "width": 120,
@@ -1147,7 +1147,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -1289,6 +1289,21 @@
           "height": 42,
           "color": "#d4c6a8"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 320,
+        "y": 462,
+        "width": 148,
+        "height": 116,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 62,
+          "width": 128,
+          "height": 42,
+          "color": "#d4c6a8"
+        }
       }
     ],
     "headings": [
@@ -1313,7 +1328,8 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "imprimatura-pentimento-navigation": {
     "width": 981,
@@ -1375,7 +1391,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -1517,6 +1533,21 @@
           "height": 42,
           "color": "#d4c6a8"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 320,
+        "y": 462,
+        "width": 148,
+        "height": 116,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 62,
+          "width": 128,
+          "height": 42,
+          "color": "#d4c6a8"
+        }
       }
     ],
     "headings": [
@@ -1541,7 +1572,8 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "imprimatura-pentimento-information": {
     "width": 943,
@@ -1603,7 +1635,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -1745,6 +1777,21 @@
           "height": 42,
           "color": "#d4c6a8"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 320,
+        "y": 462,
+        "width": 148,
+        "height": 116,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 62,
+          "width": 128,
+          "height": 42,
+          "color": "#d4c6a8"
+        }
       }
     ],
     "headings": [
@@ -1769,13 +1816,14 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "imprimatura-pentimento-both": {
     "width": 763,
     "height": 750,
     "contentWidth": 719,
-    "contentHeight": 722,
+    "contentHeight": 814,
     "renderDensity": 4,
     "materialDensity": 2,
     "cards": [
@@ -1831,7 +1879,7 @@
         "width": 140,
         "height": 110,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 56,
           "width": 120,
@@ -1973,6 +2021,21 @@
           "height": 42,
           "color": "#d4c6a8"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 0,
+        "y": 688,
+        "width": 140,
+        "height": 110,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 56,
+          "width": 120,
+          "height": 42,
+          "color": "#d4c6a8"
+        }
       }
     ],
     "headings": [
@@ -1997,7 +2060,8 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "tenebrismo-legacy-closed": {
     "width": 1161,
@@ -2134,7 +2198,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -2406,7 +2470,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -2678,7 +2742,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -2950,7 +3014,7 @@
         "width": 140,
         "height": 110,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 56,
           "width": 120,
@@ -3147,7 +3211,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -3289,6 +3353,21 @@
           "height": 42,
           "color": "#e1e6e7"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 320,
+        "y": 462,
+        "width": 148,
+        "height": 116,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 62,
+          "width": 128,
+          "height": 42,
+          "color": "#e1e6e7"
+        }
       }
     ],
     "headings": [
@@ -3313,7 +3392,8 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "tenebrismo-pentimento-navigation": {
     "width": 981,
@@ -3375,7 +3455,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -3517,6 +3597,21 @@
           "height": 42,
           "color": "#e1e6e7"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 320,
+        "y": 462,
+        "width": 148,
+        "height": 116,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 62,
+          "width": 128,
+          "height": 42,
+          "color": "#e1e6e7"
+        }
       }
     ],
     "headings": [
@@ -3541,7 +3636,8 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "tenebrismo-pentimento-information": {
     "width": 943,
@@ -3603,7 +3699,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -3745,6 +3841,21 @@
           "height": 42,
           "color": "#e1e6e7"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 320,
+        "y": 462,
+        "width": 148,
+        "height": 116,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 62,
+          "width": 128,
+          "height": 42,
+          "color": "#e1e6e7"
+        }
       }
     ],
     "headings": [
@@ -3769,13 +3880,14 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "tenebrismo-pentimento-both": {
     "width": 763,
     "height": 750,
     "contentWidth": 719,
-    "contentHeight": 722,
+    "contentHeight": 814,
     "renderDensity": 4,
     "materialDensity": 2,
     "cards": [
@@ -3831,7 +3943,7 @@
         "width": 140,
         "height": 110,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 56,
           "width": 120,
@@ -3973,6 +4085,21 @@
           "height": 42,
           "color": "#e1e6e7"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 0,
+        "y": 688,
+        "width": 140,
+        "height": 110,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 56,
+          "width": 120,
+          "height": 42,
+          "color": "#e1e6e7"
+        }
       }
     ],
     "headings": [
@@ -3997,7 +4124,8 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "pentimento-legacy-closed": {
     "width": 1161,
@@ -4134,7 +4262,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -4406,7 +4534,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -4678,7 +4806,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -4950,7 +5078,7 @@
         "width": 140,
         "height": 110,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 56,
           "width": 120,
@@ -5147,7 +5275,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -5289,6 +5417,21 @@
           "height": 42,
           "color": "#e5e8ec"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 320,
+        "y": 462,
+        "width": 148,
+        "height": 116,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 62,
+          "width": 128,
+          "height": 42,
+          "color": "#e5e8ec"
+        }
       }
     ],
     "headings": [
@@ -5313,7 +5456,8 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "pentimento-pentimento-navigation": {
     "width": 981,
@@ -5375,7 +5519,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -5517,6 +5661,21 @@
           "height": 42,
           "color": "#e5e8ec"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 320,
+        "y": 462,
+        "width": 148,
+        "height": 116,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 62,
+          "width": 128,
+          "height": 42,
+          "color": "#e5e8ec"
+        }
       }
     ],
     "headings": [
@@ -5541,7 +5700,8 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "pentimento-pentimento-information": {
     "width": 943,
@@ -5603,7 +5763,7 @@
         "width": 148,
         "height": 116,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 62,
           "width": 128,
@@ -5745,6 +5905,21 @@
           "height": 42,
           "color": "#e5e8ec"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 320,
+        "y": 462,
+        "width": 148,
+        "height": 116,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 62,
+          "width": 128,
+          "height": 42,
+          "color": "#e5e8ec"
+        }
       }
     ],
     "headings": [
@@ -5769,13 +5944,14 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   },
   "pentimento-pentimento-both": {
     "width": 763,
     "height": 750,
     "contentWidth": 719,
-    "contentHeight": 722,
+    "contentHeight": 814,
     "renderDensity": 4,
     "materialDensity": 2,
     "cards": [
@@ -5831,7 +6007,7 @@
         "width": 140,
         "height": 110,
         "label": {
-          "text": "AIX \u0394T Assistant",
+          "text": "AIX ΔT Assistant",
           "x": 10,
           "y": 56,
           "width": 120,
@@ -5973,6 +6149,21 @@
           "height": 42,
           "color": "#e5e8ec"
         }
+      },
+      {
+        "key": "aix_recipe_tab",
+        "x": 0,
+        "y": 688,
+        "width": 140,
+        "height": 110,
+        "label": {
+          "text": "AIX Recipe Analyzer",
+          "x": 10,
+          "y": 56,
+          "width": 120,
+          "height": 42,
+          "color": "#e5e8ec"
+        }
       }
     ],
     "headings": [
@@ -5997,6 +6188,7 @@
       "size": 922.5864464971797,
       "originX": 49.920255183413076,
       "originY": 49.20255183413078
-    }
+    },
+    "assetVersion": "20261220-recipe-analyzer"
   }
 }
