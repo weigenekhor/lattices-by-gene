@@ -230,6 +230,7 @@ test('Every native panel geometry keeps its source cards accessible and aligned'
 
 test('Native details assets match all available tools and retain readable, bounded motion areas',async()=>{
  const references=JSON.parse(await fs.readFile('content/panel-reference.json','utf8'));
+ const motionManifest=JSON.parse(await fs.readFile('content/panel-motion-manifest.json','utf8'));
  for(const {id:theme} of model.themes)for(const mode of model.modes){
   for(const id of model.expeditions.filter(e=>e.mode===mode.id).flatMap(e=>e.apps)){
    const key=`${theme}-${mode.id}-${model.apps.find(a=>a.id===id).sourceKey}`,ref=references[key];
@@ -237,10 +238,9 @@ test('Native details assets match all available tools and retain readable, bound
    const meta=await sharp(`assets/native/panels/${key}.webp`).metadata();
    assert.equal(meta.width,744);assert.equal(meta.height,1130);
    const motion=await sharp(`assets/native/panels/${key}-motion.webp`,{animated:true}).metadata();
-   const motionManifest=JSON.parse(await fs.readFile('content/panel-motion-manifest.json','utf8'));
    assert.equal(motion.pages||1,motionManifest[key].frames);
    if(motionManifest[key].native_appearance){
-    const maxFrames=motionManifest[key].duration_ms/motionManifest[key].frame_ms;
+    const maxFrames=Math.max(1,motionManifest[key].duration_ms/motionManifest[key].frame_ms);
     assert.ok((motion.pages||1)<=maxFrames);
     assert.ok(!motion.delay||motion.delay.every(time=>time%16===0));
    }else if(!motionManifest[key].preserved_discrete_or_static&&!motionManifest[key].coalesced_native_frames){

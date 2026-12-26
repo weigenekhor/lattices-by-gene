@@ -2493,7 +2493,8 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "fb8f5299e148"
   },
   "imprimatura-pentimento-manufacts_tab": {
     "width": 372,
@@ -5085,7 +5086,8 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "9dc7e8da23c7"
   },
   "tenebrismo-pentimento-manufacts_tab": {
     "width": 372,
@@ -7677,7 +7679,8 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "b0f37b3e119a"
   },
   "pentimento-pentimento-manufacts_tab": {
     "width": 372,
@@ -8640,7 +8643,8 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "3c356b331d77"
   },
   "diafano-legacy-metro_tab": {
     "width": 372,
@@ -9216,7 +9220,8 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "e47e6b9463bc"
   },
   "diafano-legacy-dnd2_tab": {
     "width": 372,
@@ -10560,7 +10565,8 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "2b000711f55b"
   },
   "diafano-pentimento-manufacts_tab": {
     "width": 372,

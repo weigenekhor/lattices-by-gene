@@ -1,5 +1,5 @@
 """Render current desktop panels and glyphs without opening processing apps."""
-import hashlib,os,sys,json
+import os,sys,json
 from pathlib import Path
 os.environ['QT_QPA_PLATFORM']='offscreen';sys.dont_write_bytecode=True
 site=Path.cwd();source=Path(sys.argv[1]).resolve();sys.path.insert(0,str(source));os.chdir(source)
@@ -16,6 +16,7 @@ from widgets.application_info_panel import ApplicationInfoPanel,info_panel_color
 from widgets.edition_theme import application_stylesheet,edition_name
 from widgets.sidebar_icons import GLYPHS,GLYPH_EXTENT,STROKE_WIDTH
 from widgets.titlebar_appearance import appearance_icon
+from desktop_panel_motion import render_panel_motion
 exec((site/'scripts/desktop-export-style.py').read_text(),globals())
 
 app=QApplication([])
@@ -24,8 +25,11 @@ app.setFont(QFont('Segoe UI',9))
 out=site/'assets/native/panels';out.mkdir(parents=True,exist_ok=True)
 reference_file=site/'content/panel-reference.json'
 info_file=site/'content/info-reference.json'
+motion_file=site/'content/panel-motion-manifest.json'
+motion_manifest=json.loads(motion_file.read_text(encoding='utf-8')) if motion_file.exists() else {}
+previous_refs=json.loads(reference_file.read_text(encoding='utf-8')) if reference_file.exists() else {}
 only=os.environ.get('LATTICES_EXPORT_THEME')
-refs=json.loads(reference_file.read_text(encoding='utf-8')) if only else {}
+refs=previous_refs.copy() if only else {}
 info_refs=json.loads(info_file.read_text(encoding='utf-8')) if only else {}
 catalog=json.loads((site/'content/apps.json').read_text(encoding='utf-8'))['apps']
 descriptions={app['sourceKey']:app['description'] for app in catalog}
@@ -89,6 +93,8 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
             panel.set_module(card.tab_key,card.letters);panel.show();panel.ensurePolished();app.processEvents()
             panel.motion.setPaused(True);panel.preview_frame._timer.stop();panel.motion._phase=.45
             motion=panel.motion;refs[key]={'width':panel.width(),'height':panel.height(),'motion':bounds(motion,panel),'text':[]}
+            if version:=previous_refs.get(key,{}).get('motionVersion'):
+                refs[key]['motionVersion']=version
             styles=[]
             for label in panel.findChildren(QLabel):
                 if not label.text() or not label.isVisible():continue
@@ -104,29 +110,16 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
             raster(panel).save(out/f'{key}.webp',quality=96)
             category.setText(category_text);category.setMinimumSize(category_min);category.setMaximumSize(category_max)
             for label,css in styles:original_style(label,css)
-            # The audited schematic animations are unchanged. Preserve their
-            # approved frames while refreshing screenshot/glyph panel surfaces.
-            if not (out/f'{key}-motion.webp').exists():
-                frames=[]
-                for frame in range(112):
-                    motion._phase=frame/112;frames.append(raster(motion))
-                frames[0].save(out/f'{key}-motion.webp',save_all=True,append_images=frames[1:],duration=16,loop=0,quality=88)
+            # A still export preserves the audited movie and its playback metadata.
+            movie_path=out/f'{key}-motion.webp'
+            if not movie_path.exists():
+                entry=render_panel_motion(motion,movie_path,appearance)
+                motion_manifest[key]=entry
+                refs[key]['motionVersion']=entry['sha256'][:12]
             panel.hide()
         home.hide();home.deleteLater();parent.deleteLater();app.processEvents()
     host.deleteLater();app.processEvents()
 reference_file.write_text(json.dumps(refs,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
 info_file.write_text(json.dumps(info_refs,indent=2)+'\n',encoding='utf-8')
-if not only or only=='diafano':
-    motion_file=site/'content/panel-motion-manifest.json'
-    manifest=json.loads(motion_file.read_text(encoding='utf-8'))
-    for key in refs:
-        if not key.startswith('diafano-'):continue
-        path=out/f'{key}-motion.webp'
-        data=path.read_bytes()
-        with Image.open(path) as movie:
-            manifest[key]=dict(frames=movie.n_frames,duration_ms=1792,frame_ms=16,
-                               native_appearance='diafano',width=movie.width,height=movie.height,
-                               bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),
-                               baseline_phase_rmse=None)
-    motion_file.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
+motion_file.write_text(json.dumps(motion_manifest,indent=2)+'\n',encoding='utf-8')
 print(f'Saved {len(refs)} native panels and {len(info_refs)} Application Info drawers.',flush=True)

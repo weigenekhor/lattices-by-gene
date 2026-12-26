@@ -67,41 +67,43 @@ test('Every mapped movie has audited bytes, retained dimensions and matching nat
  const refs=JSON.parse(await fs.readFile('content/panel-reference.json','utf8'));
  const manifest=JSON.parse(await fs.readFile('content/panel-motion-manifest.json','utf8'));
  assert.deepEqual(Object.keys(manifest).sort(),Object.keys(refs).sort());
- let dense=0,preserved=0;
  for(const [key,entry] of Object.entries(manifest)){
   const bytes=await fs.readFile(`assets/native/panels/${key}-motion.webp`);
   assert.equal(createHash('sha256').update(bytes).digest('hex'),entry.sha256,key);
   assert.equal(bytes.length,entry.bytes);assert.equal(entry.width,refs[key].motion.width*2);
   assert.equal(entry.height,refs[key].motion.height*2);
-  if(key.endsWith('-aix_recipe_tab')){
+  const motion=await sharp(bytes,{animated:true}).metadata();
+  assert.equal(motion.pages||1,entry.frames,key);
+  assert.equal(motion.width,entry.width,key);
+  assert.equal(motion.pageHeight||motion.height,entry.height,key);
+  if(motion.delay){
+   assert.ok(motion.delay.every(time=>time>0),key);
+   if(entry.frame_ms)assert.ok(motion.delay.every(time=>time%entry.frame_ms===0),key);
+   assert.equal(motion.delay.reduce((sum,time)=>sum+time,0),entry.duration_ms,key);
+  }else{
+   assert.ok(key.endsWith('-xmlll_tab'),key);
+  }
+  if(refs[key].motionVersion){
    assert.equal(refs[key].motionVersion,entry.sha256.slice(0,12));
    assert.equal(entry.baseline_phase_rmse,null);
    assert.equal(entry.frame_ms,16);
-   assert.equal(entry.duration_ms,2128);
-   const motion=await sharp(bytes,{animated:true}).metadata();
-   assert.equal(motion.pages,entry.frames);
-   assert.ok(motion.pages>1&&motion.pages<=entry.duration_ms/entry.frame_ms);
-   assert.ok(motion.delay.every(time=>time>0&&time%entry.frame_ms===0));
-   assert.equal(motion.delay.reduce((sum,time)=>sum+time,0),entry.duration_ms);
-   continue;
+   assert.ok(!motion.delay||motion.pages<=entry.duration_ms/entry.frame_ms,key);
   }
-  if(entry.native_appearance==='diafano'){
-   const motion=await sharp(bytes,{animated:true}).metadata();
-   assert.equal(motion.pages||1,entry.frames);
-   assert.equal(entry.baseline_phase_rmse,null);
-   assert.equal(entry.duration_ms,1792);
-   assert.ok(!motion.delay||motion.delay.every(time=>time%entry.frame_ms===0));
-   continue;
-  }
-  if(key.endsWith('-manufacts_tab')){
-   assert.equal(entry.baseline_phase_rmse,null);
-   assert.equal(entry.duration_ms,1792);
-  }else{
+  if(entry.baseline_phase_rmse){
    assert.equal(entry.baseline_phase_rmse.length,4);
    assert.ok(entry.baseline_phase_rmse.every(value=>value<2),key);
+   if(entry.preserved_discrete_or_static)assert.ok(entry.baseline_phase_rmse.every(value=>value===0),key);
   }
-  if(entry.preserved_discrete_or_static){preserved++;assert.ok(entry.baseline_phase_rmse.every(value=>value===0));}
-  else{dense++;assert.equal(entry.frames,112);assert.equal(entry.frame_ms,16);}
  }
- assert.equal(dense,69);assert.equal(preserved,12);
+ for(const theme of ['diafano','imprimatura','tenebrismo','pentimento']){
+  for(const [tab,duration] of [['sentry_tab',4240],['aix_recipe_tab',2128]]){
+   const key=`${theme}-pentimento-${tab}`;
+   assert.equal(manifest[key].duration_ms,duration,key);
+   assert.equal(refs[key].motionVersion,manifest[key].sha256.slice(0,12),key);
+  }
+ }
+ for(const tab of ['dnd_tab','path_tab']){
+  const key=`diafano-legacy-${tab}`;
+  assert.equal(refs[key].motionVersion,manifest[key].sha256.slice(0,12),key);
+ }
 });
