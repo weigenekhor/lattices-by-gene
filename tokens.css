@@ -1,5 +1,39 @@
-/* Exact desktop colours: widgets/lattices_style.py, edition_theme.py and Lattices.py. */
+/* Diafano materials from application_code/appearance/edition_theme.py. */
+:root {
+ color-scheme:light;
+ --surface:#f7f8fa;--frame:#ebeef0;--panel:#eff2f4;--raised:#fff;
+ --chrome:#dbdfe4;--navigation:#e0e4e8;--hover:#dde7ee;--selection:#cadbe6;
+ --border:#b2bec8;--edge:#687a86;--border-hover:#8599aa;--focus:#3a6079;
+ --accent:#335a73;--text:#202931;--muted:#475661;--disabled:#505e68;
+ --success:#256649;--warning:#825313;--error:#a43143;--info:#315e87;
+ --selected-fill:#566d7c;--selected-ink:#fff;--selected-edge:#354c5c;
+ --rule:color-mix(in srgb,var(--border) 65%,var(--surface));
+ --shadow:0 22px 48px -24px #354c5c45,0 4px 12px -6px #354c5c2e;
+ --popup-shadow:0 8px 24px #354c5c2b,0 2px 5px #354c5c15;
+ --font:"Segoe UI",system-ui,sans-serif;
+ --ease:cubic-bezier(.22,.61,.36,1);--quick:160ms;--change:250ms;--gallery:300ms;
+ --gutter:clamp(24px,6vw,100px);
+}
+
+/* Global appearance controls belong to the embedded desktop preview. */
 .app-shell{color-scheme:dark;--ease:cubic-bezier(.22,.61,.36,1)}
+.app-shell[data-theme="diafano"] {
+ color-scheme:light;
+ --title:var(--chrome);--heading:var(--text);
+ --nav:var(--navigation);--nav-active:var(--selected-fill);
+ --nav-current-ink:var(--selected-ink);--divider:var(--edge);
+ --control:var(--raised);--control-hover:var(--hover);--control-border:var(--border);
+ --switch-top:#fdfefe;--switch-bottom:var(--surface);--switch-hover:var(--hover);
+ --chip:#dce5eb;--chip-text:var(--text);--chip-edge:#9caab5;--chip-hover:#cbdce7;
+ --home-heading:var(--text);--wafer-opacity:.98;
+ --info-top:var(--raised);--info-bottom:var(--surface);--info-edge:var(--border);
+ --info-copy:var(--text);--info-label:var(--muted);--info-link:var(--accent);
+ --info-title:var(--text);--info-muted:var(--muted);--info-hover:var(--hover);--info-shade:var(--accent);
+ --notice-bg:var(--surface);--notice-raised:var(--raised);--notice-edge:var(--border);
+ --notice-badge:var(--selection);--notice-accent:var(--accent);
+ --notice-critical:var(--error);--notice-success:var(--success);
+ --notice-alert-bg:#f4e7ea;--notice-alert-edge:#be8791;
+}
 .app-shell[data-theme="tenebrismo"]{
  --surface:#101213;--frame:#090b0c;--title:#101213;--panel:#171a1c;
  --raised:#202426;--hover:#292f32;--selected:#252d30;--border:#303638;

@@ -9,6 +9,7 @@
 .desktop-label p{margin:0}.desktop-label br{display:block}
 .desktop-button{appearance:none;display:flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;cursor:default}
 .desktop-button-label,.desktop-select>span:not(.desktop-chrome){position:relative;z-index:1}
+.desktop-button-caption{position:absolute;display:flex;align-items:center;overflow:hidden}
 .desktop-icon{display:inline-flex;flex:none;position:relative;z-index:1}
 .desktop-node svg{display:block;width:100%;height:100%;max-width:none;max-height:none}
 .desktop-chrome{position:absolute;inset:0;pointer-events:none;z-index:0}
@@ -29,6 +30,7 @@
 .app-shell{--scroll-handle:#4F605E;--scroll-hover:#71847F;--scroll-pressed:#93AAA5}
 .app-shell[data-theme=tenebrismo]{--scroll-handle:#444D51;--scroll-hover:#A3ADB1;--scroll-pressed:#BCC9CD}
 .app-shell[data-theme=pentimento]{--scroll-handle:#5A555E;--scroll-hover:#81777F;--scroll-pressed:#BDA98E}
+.app-shell[data-theme=diafano]{--scroll-handle:var(--muted);--scroll-hover:var(--accent);--scroll-pressed:var(--focus)}
 .app-shell :is(.desktop-scroll,.desktop-workspace,.desktop-textarea,.desktop-table,.desktop-list,.home-scroll,.sidebar-scroll,.info-scroll,.notification-centre ul){scrollbar-width:thin;scrollbar-color:var(--scroll-handle) transparent}
 @supports selector(::-webkit-scrollbar){
  .app-shell :is(.desktop-scroll,.desktop-workspace,.desktop-textarea,.desktop-table,.desktop-list,.home-scroll,.sidebar-scroll,.info-scroll,.notification-centre ul){scrollbar-width:auto;scrollbar-color:auto}

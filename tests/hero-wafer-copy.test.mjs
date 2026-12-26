@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {homeMaterialMarkup} from '../native-home.js';
 
-test('Wafer uses the same full-window geometry for all 24 panel/theme/edition states',async()=>{
+test('Wafer uses the same full-window geometry in every panel, appearance and edition state',async()=>{
  const layouts=JSON.parse(await fs.readFile('content/home-layouts.json','utf8'));
  for(const key of Object.keys(layouts)){
   const closed=key.replace(/-(closed|navigation|information|both)$/,'-closed');

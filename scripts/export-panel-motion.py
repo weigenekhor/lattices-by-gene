@@ -22,6 +22,7 @@ output = args.output.resolve(); output.mkdir(parents=True, exist_ok=True)
 os.environ['QT_QPA_PLATFORM'] = 'offscreen'
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(source)); os.chdir(source)
+import application_code
 from PySide6.QtCore import Qt, QPoint
 from PySide6.QtGui import QFont, QFontDatabase, QImage, QRegion
 from PySide6.QtWidgets import QApplication, QWidget
@@ -66,7 +67,7 @@ for key, ref in references.items():
         original = rendered[identity]
         path.write_bytes(original.read_bytes())
     else:
-        appearance = {'imprimatura':'original', 'tenebrismo':'void', 'pentimento':'pentimento'}[theme]
+        appearance = {'diafano':'diafano', 'imprimatura':'original', 'tenebrismo':'void', 'pentimento':'pentimento'}[theme]
         app.setProperty('lattices_appearance', appearance)
         app.setProperty('lattices_pentimento', appearance == 'pentimento')
         app.setStyleSheet(application_stylesheet())

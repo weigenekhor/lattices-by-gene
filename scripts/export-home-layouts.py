@@ -4,7 +4,7 @@ from pathlib import Path
 os.environ['QT_QPA_PLATFORM']='offscreen';sys.dont_write_bytecode=True
 site=Path.cwd();source=Path(sys.argv[1]).resolve();sys.path.insert(0,str(source));os.chdir(source)
 # Use the lightweight package initializer so grouped source paths are registered.
-import widgets
+import application_code
 from PySide6.QtCore import Qt,QPoint
 from PySide6.QtGui import QFont,QFontDatabase,QImage,QPalette
 from PySide6.QtWidgets import QApplication,QWidget
@@ -16,7 +16,9 @@ app=QApplication([])
 for font in ('segoeui.ttf','seguisb.ttf','segoeuib.ttf','seguisym.ttf'):QFontDatabase.addApplicationFont('C:/Windows/Fonts/'+font)
 app.setFont(QFont('Segoe UI',9))
 out=site/'assets/native/layouts';out.mkdir(parents=True,exist_ok=True)
-refs={}
+reference_file=site/'content/home-layouts.json'
+only=os.environ.get('LATTICES_EXPORT_THEME')
+refs=json.loads(reference_file.read_text(encoding='utf-8')) if only else {}
 RENDER_DENSITY=4
 def save(widget,path):
  image=QImage(widget.width()*RENDER_DENSITY,widget.height()*RENDER_DENSITY,QImage.Format_RGBA8888);image.setDevicePixelRatio(RENDER_DENSITY);image.fill(Qt.transparent);widget.render(image)
@@ -24,7 +26,8 @@ def save(widget,path):
 def save_pixmap(pixmap,path):
  image=pixmap.toImage().convertToFormat(QImage.Format_RGBA8888)
  Image.frombytes('RGBA',(image.width(),image.height()),bytes(image.bits())).save(path,quality=96)
-for theme,appearance in (('imprimatura','original'),('tenebrismo','void'),('pentimento','pentimento')):
+for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tenebrismo','void'),('pentimento','pentimento')):
+ if only and theme!=only:continue
  app.setProperty('lattices_appearance',appearance)
  app.setProperty('lattices_pentimento',theme=='pentimento')
  app.setStyleSheet(application_stylesheet())
@@ -68,5 +71,5 @@ for theme,appearance in (('imprimatura','original'),('tenebrismo','void'),('pent
    save_pixmap(layer._field,out/f'{key}-field.webp')
    save_pixmap(layer._overlay,out/f'{key}-light.webp')
    home.hide();home.deleteLater();parent.deleteLater();app.processEvents()
-(site/'content/home-layouts.json').write_text(json.dumps(refs,indent=2)+'\n',encoding='utf-8')
-print('Exported 24 native home layouts and complete scrollable contents.')
+reference_file.write_text(json.dumps(refs,indent=2)+'\n',encoding='utf-8')
+print(f'Saved {len(refs)} native home layouts and complete scrollable contents.')

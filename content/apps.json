@@ -1,12 +1,12 @@
 {
   "schemaVersion": 6,
-  "source": "widgets/shell/home_widget.py",
+  "source": "application_code/main_window/home_widget.py",
   "defaultMode": "pentimento",
-  "defaultTheme": "tenebrismo",
+  "defaultTheme": "diafano",
   "modes": [
     {
       "id": "legacy",
-      "name": "Legacy",
+      "name": "Diafano",
       "range": "I–IV"
     },
     {
@@ -16,6 +16,10 @@
     }
   ],
   "themes": [
+    {
+      "id": "diafano",
+      "name": "Diafano"
+    },
     {
       "id": "imprimatura",
       "name": "Imprimatura"
@@ -102,8 +106,7 @@
         "gan-temp-diagnoser",
         "aix-dt-assistant",
         "lt-zone-assistant",
-        "gan-xml-assistant",
-        "lt-report-compiler"
+        "gan-xml-assistant"
       ]
     },
     {
@@ -230,6 +233,27 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo lot history, wafer deposition status and custom filters",
+          "sourceFilename": "diafano/altus_lotviewer.webp",
+          "base": "assets/screens/altus-lotviewer/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "ed27099537d875b726afa27f745a0e4a19605d37b347673950d187470ccb12b5",
+          "sourceSha256": "a32f4f5baefdd27e9edff056930985db4ec0c1a75a216f3cddb15e5523773cfe",
+          "sources": [
+            {
+              "src": "assets/screens/altus-lotviewer/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/altus-lotviewer/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/parser_tab.svg",
@@ -341,6 +365,27 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Built-in ANKO equipment schedule",
+          "sourceFilename": "diafano/altus_anko_viewer.webp",
+          "base": "assets/screens/altus-anko-viewer/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "8bc9e1087dd231252d890194aa3bbffa84d99def564b684ebb5864c90ab0a29b",
+          "sourceSha256": "2349299c836dd85aa838e18fde855895980cd8e1a6c49ce96e4fa7c035455d59",
+          "sources": [
+            {
+              "src": "assets/screens/altus-anko-viewer/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/altus-anko-viewer/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/altusanko_tab.svg",
@@ -452,6 +497,27 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo wafer counts by reactor and chamber",
+          "sourceFilename": "diafano/altus_wafercount.webp",
+          "base": "assets/screens/altus-wafercount/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "98592fb878a1142dff837ee128cbf2c8c500a7cf123d6005ed8a5ace360fb55b",
+          "sourceSha256": "1dfe9b125852d8ce607da793c0d2d1a707c983880b5c8e4acfe3c6d6dce8d911",
+          "sources": [
+            {
+              "src": "assets/screens/altus-wafercount/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/altus-wafercount/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/wafercount_tab.svg",
@@ -818,6 +884,90 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "TopoPro · enlarged 3D surface from the built-in 49-point demo",
+          "sourceFilename": "diafano/topotracer.webp",
+          "base": "assets/screens/topotracer/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "9af0ccd6a20c288a7ee82de64b89ac1f3fbf9ae840be4a7a44108208313ff82b",
+          "sourceSha256": "f6672e904228e8b7d389404e947f24b1bb4f3c72a06fd565436381a4b24972a3",
+          "sources": [
+            {
+              "src": "assets/screens/topotracer/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/topotracer/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "TopoPro · 2D filled map from the built-in 49-point demo",
+          "sourceFilename": "diafano/topotracer2.webp",
+          "base": "assets/screens/topotracer/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "e54be1acde20039991be9807d0473a676c56e7cf186e6b515c09fbe4b148d454",
+          "sourceSha256": "e34072721c64762b340b40ec786f72ae37a3ee048536444dea9341ecb5aeba19",
+          "sources": [
+            {
+              "src": "assets/screens/topotracer/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/topotracer/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Interpolated Plots (RBF) · 2D contours and 3D surface",
+          "sourceFilename": "diafano/topotracer3.webp",
+          "base": "assets/screens/topotracer/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "f93ec430f56e8c82ce0b4a8f9bdc33a93d5cd5b5c1f8726437e78401751bdc69",
+          "sourceSha256": "d0e6901f6d4bef48d82bf9a5cce8bbc6257d3790ebab695b3e660900e894bf10",
+          "sources": [
+            {
+              "src": "assets/screens/topotracer/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/topotracer/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Non-interpolated Plots · measured sites and contours",
+          "sourceFilename": "diafano/topotracer4.webp",
+          "base": "assets/screens/topotracer/diafano-4",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "09f4d4d413ebf9ebe4b526ca8ec35397b4b1a12052199acb0015b29cbbf16047",
+          "sourceSha256": "afb05ca74bd911abe54179356b9e7b993b217af8c53893bfd7762f4464462743",
+          "sources": [
+            {
+              "src": "assets/screens/topotracer/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/topotracer/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/topotracer_tab.svg",
@@ -1100,6 +1250,69 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Raw view of two loaded demo recipes with the reference marked",
+          "sourceFilename": "diafano/papyrus_reader.webp",
+          "base": "assets/screens/papyrus-reader/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "647e2df5768a7fd7294d98151ae2c53758604befa112486921e5c460155aca52",
+          "sourceSha256": "15908d17116bb34239e505e4b67351507ea9f84587afd919c5deaa5c87e1fdfd",
+          "sources": [
+            {
+              "src": "assets/screens/papyrus-reader/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/papyrus-reader/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Sequence Matcher highlights changed ramp and hold values",
+          "sourceFilename": "diafano/papyrus_reader2.webp",
+          "base": "assets/screens/papyrus-reader/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "93fa70853becf6ed227e79ba4f5643c87e1fc3c2fc5fcf701cc48a2bbc855b80",
+          "sourceSha256": "e4ab6e628b326eb2b006c07a1a392ac0d4d9d1332e07e503629b004ef83ef049",
+          "sources": [
+            {
+              "src": "assets/screens/papyrus-reader/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/papyrus-reader/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Ready to open files",
+          "sourceFilename": "diafano/papyrus_reader3.webp",
+          "base": "assets/screens/papyrus-reader/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "935faf8c34e43e9d165617167e29225679e961c1d51bbf3515a3ddf85f0c5106",
+          "sourceSha256": "73529585e5450ef7f36c1e4ffd15d5d6db267cddb1205cf41fc84d0a490d3d5f",
+          "sources": [
+            {
+              "src": "assets/screens/papyrus-reader/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/papyrus-reader/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/xml_tab.svg",
@@ -1211,6 +1424,27 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo SPC catalogue with search results for Workcenters A and B",
+          "sourceFilename": "diafano/spc_pathfinder.webp",
+          "base": "assets/screens/spc-pathfinder/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "0505d97db185ba9bd3c7755305733f8f8daa772826c3b66a2a79b977d893d960",
+          "sourceSha256": "58f5f0af40c428a36adee237505869f0c8301ddd591303ebf99ff0133d1c5707",
+          "sources": [
+            {
+              "src": "assets/screens/spc-pathfinder/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/spc-pathfinder/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/path_tab.svg",
@@ -1743,6 +1977,90 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Production Master and native validation of synthetic Plato workbooks",
+          "sourceFilename": "diafano/met_compiler.webp",
+          "base": "assets/screens/gan-met-compiler/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "3f20f5faa3712ed1533f53204e43b7425d9b290aa842b9ac27243ea6d59f961e",
+          "sourceSha256": "0e7f2f2ff012a3186ca2c40c9dd7b12c2a984c8a05346d1fd65d6ecf6072b096",
+          "sources": [
+            {
+              "src": "assets/screens/gan-met-compiler/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-met-compiler/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Parameter Studio’s ready-to-load state",
+          "sourceFilename": "diafano/met_compiler2.webp",
+          "base": "assets/screens/gan-met-compiler/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "21aa76529a585fb09e1699ab8b4fa8eaf0fed3f23203efc307083d3252ea59b3",
+          "sourceSha256": "6e63188948953d9a5877e960bfd8add17da9b2b74e2015604992a1a83422809d",
+          "sources": [
+            {
+              "src": "assets/screens/gan-met-compiler/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-met-compiler/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Parameter Studio with selected measurement statistics",
+          "sourceFilename": "diafano/met_compiler3.webp",
+          "base": "assets/screens/gan-met-compiler/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "d2b061992497d0bfc361d1efcd250813857b01c221b89fe978e6488cf1a089a3",
+          "sourceSha256": "1d0e5a69d0ea3fa86f35b45cc6a8142c525375feb71c47c27106ec5577562039",
+          "sources": [
+            {
+              "src": "assets/screens/gan-met-compiler/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-met-compiler/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Completed export of synthetic wafer parameter statistics",
+          "sourceFilename": "diafano/met_compiler4.webp",
+          "base": "assets/screens/gan-met-compiler/diafano-4",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "0fe2af9020e43b1d4224344f8b5740657ba0946640ce63bc6b67c33d9497a9ac",
+          "sourceSha256": "7823988b17f62e414daca89d65ea9d7f77effe115faafe9ddcb44d126986d90d",
+          "sources": [
+            {
+              "src": "assets/screens/gan-met-compiler/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-met-compiler/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/metro_tab.svg",
@@ -1939,6 +2257,48 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Diagnostic Summary from reactor observation scenario 1",
+          "sourceFilename": "diafano/aix_temp_diagnoser.webp",
+          "base": "assets/screens/gan-temp-diagnoser/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "5527e1fc22ce98c1278947c3f09067efae5a6fd2da36ca813cc9ff9ef6706644",
+          "sourceSha256": "272cf059e483d84784d01165b2f39fcb9e01889fad3d6b679c31ae9dc682a14a",
+          "sources": [
+            {
+              "src": "assets/screens/gan-temp-diagnoser/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-temp-diagnoser/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Diagnostic Summary from reactor observation scenario 4",
+          "sourceFilename": "diafano/aix_temp_diagnoser2.webp",
+          "base": "assets/screens/gan-temp-diagnoser/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "c920726801edf337304f76749307d3c9362acf4dedaca95ec2684f90bac813c8",
+          "sourceSha256": "a31f162e4468c784da28c8c9379d9e9aeceb3081df80632b1eff7a05dd77a8c3",
+          "sources": [
+            {
+              "src": "assets/screens/gan-temp-diagnoser/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-temp-diagnoser/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/pyra_tab.svg",
@@ -2135,6 +2495,48 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Weight mapping, demo baseplate assignment and Action Summary",
+          "sourceFilename": "diafano/aix_dt_assistant.webp",
+          "base": "assets/screens/aix-dt-assistant/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "db35dbd3c5b3aa0dfc84eafaec96920e356592a59ffc3e8f61c1ce2cd786bacb",
+          "sourceSha256": "6e8c8ecac45954dd0b7f632d8b222004d101a49ba02fc713adf3e324e71f4685",
+          "sources": [
+            {
+              "src": "assets/screens/aix-dt-assistant/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-dt-assistant/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Temperature mapping, demo baseplate assignment and Action Summary",
+          "sourceFilename": "diafano/aix_dt_assistant2.webp",
+          "base": "assets/screens/aix-dt-assistant/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "0e0df0d1d0e64d5380d84088a9f46ae681a1a831c7152dd4bf04a2ea05ab7a73",
+          "sourceSha256": "b1816b0be0438e19d0cd9461ec713a448e04b667b4b67e0378b86aee1de130eb",
+          "sources": [
+            {
+              "src": "assets/screens/aix-dt-assistant/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-dt-assistant/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/dt_tab.svg",
@@ -2247,6 +2649,69 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Inner and outer measurement zones on the wafer",
+          "sourceFilename": "diafano/lt_zone_assistant.webp",
+          "base": "assets/screens/lt-zone-assistant/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "aefc7e9490941ae33e4e4bb0b434e7d90194127a425d4fd2774202740611f96d",
+          "sourceSha256": "9394d8bd808c2c1d7f184543dafc464d83c3867e92d08914e72c93c069ed23f4",
+          "sources": [
+            {
+              "src": "assets/screens/lt-zone-assistant/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/lt-zone-assistant/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Adjusting the inner and outer zone boundaries",
+          "sourceFilename": "diafano/lt_zone_assistant2.webp",
+          "base": "assets/screens/lt-zone-assistant/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "c13b2c7d22a1447a40d39cf8c1e6fd85330b2078296eb692e14487dce1c8eb02",
+          "sourceSha256": "e398f38e77e400d63331fa91c17a76d2aefb3e724f4c0d9f5abec22571b6e68e",
+          "sources": [
+            {
+              "src": "assets/screens/lt-zone-assistant/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/lt-zone-assistant/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Moving the temperature measurement anchors across wafer pockets",
+          "sourceFilename": "diafano/lt_zone_assistant3.webp",
+          "base": "assets/screens/lt-zone-assistant/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "479485d378064f777c1cb762ad385632c5ad33d7d569e6919b300646cb62be8c",
+          "sourceSha256": "24d40bb6a7495c0a02960b4f93ef64cc466c844c26b36f7c8af0311c8824cd53",
+          "sources": [
+            {
+              "src": "assets/screens/lt-zone-assistant/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/lt-zone-assistant/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/laytec_tab.svg",
@@ -2613,6 +3078,90 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Loaded XML comparison and summary of recipe differences",
+          "sourceFilename": "diafano/aix_xml_assistant.webp",
+          "base": "assets/screens/gan-xml-assistant/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "4aed410a2963387dc447f45c0995ddefc9fadd2ccb41e1f2eeee6dc86d4c19c6",
+          "sourceSha256": "3f98378c60b0c5b0084903309939a15edcf51a080fa5543e87ff24db086af77e",
+          "sources": [
+            {
+              "src": "assets/screens/gan-xml-assistant/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Loaded XML comparison, Chamber Pressure",
+          "sourceFilename": "diafano/aix_xml_assistant2.webp",
+          "base": "assets/screens/gan-xml-assistant/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "7d9c1d770dfd8f572d64f23fa737a45baf6fdc81effaeb141e9e6e967073b252",
+          "sourceSha256": "1189516458a76a467cc73ed220116b14018ce7cc1691d1956a90afc7d1a1dd07",
+          "sources": [
+            {
+              "src": "assets/screens/gan-xml-assistant/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Loaded XML comparison, Precursor A",
+          "sourceFilename": "diafano/aix_xml_assistant3.webp",
+          "base": "assets/screens/gan-xml-assistant/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "7760cae52e81e2d72a26159b88c92c732a5d6b6d1803da82a9dfde05f7bc1d7e",
+          "sourceSha256": "958c00a0ed53e866ba01be7c0b315556b87790ee9a4eae6ebeb0a9321d00844a",
+          "sources": [
+            {
+              "src": "assets/screens/gan-xml-assistant/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Loaded XML comparison, Growth Temperature",
+          "sourceFilename": "diafano/aix_xml_assistant4.webp",
+          "base": "assets/screens/gan-xml-assistant/diafano-4",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "761952ef9ac3d71137ef65be7ef015d18ffd7fdb478a9b6fdf93e76abc067480",
+          "sourceSha256": "20fd05bd252d6e0decfca3685abd3f002a609d798a0db7c72735999152d2159e",
+          "sources": [
+            {
+              "src": "assets/screens/gan-xml-assistant/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/gan-xml-assistant/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/xmlll_tab.svg",
@@ -3060,6 +3609,111 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Equipment A demo results and SPC pass and fail statuses",
+          "sourceFilename": "diafano/magus_spc_epi.webp",
+          "base": "assets/screens/magus-spc-gan/diafano-1",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "d658904e7035306d9c2bcce740c04efd33518d5811ecaf95e6b84ed9d82f5beb",
+          "sourceSha256": "c06dabacc9132499659a43fa0ec59aac1fe9444279923e72938fef6314c8e34f",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo Channel 3 - Parameter C - Parameter C Chart, SPC mean and raw-reading charts",
+          "sourceFilename": "diafano/magus_spc_epi2.webp",
+          "base": "assets/screens/magus-spc-gan/diafano-2",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "88d0c2a8994951fec96165232fec1ca2a8a6dc91e1b06b869e82f8f0df91cd64",
+          "sourceSha256": "1daca0356ca7e0f0bf1afddd4ba14df5ef5b3fe313f1f045e8703bd9fa6a583b",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo Channel 1 - Parameter D - Parameter D Chart, SPC mean and raw-reading charts",
+          "sourceFilename": "diafano/magus_spc_epi3.webp",
+          "base": "assets/screens/magus-spc-gan/diafano-3",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "a38d967887bf56a5fafc3a728ef3b230a85411c1622bdef52162d4f8f63d8974",
+          "sourceSha256": "2dd93b6b3033a4d95eb1418c51da77e2a6a120e905885f91560d44ad4e7700d4",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo Channel 2 - Parameter E - Parameter E Chart, SPC mean and raw-reading charts",
+          "sourceFilename": "diafano/magus_spc_epi4.webp",
+          "base": "assets/screens/magus-spc-gan/diafano-4",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "43c3e9108a99fa7a0093a73c214f6d0d3ef31cd9ca802d0d99dbcfaf5b13a2d2",
+          "sourceSha256": "92af69fb347e555136a01b81c5856b533c76a28db7f4157d5da9dffd5aa1a498",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo Channel 3 - Parameter F - Parameter F Chart, SPC mean and raw-reading charts",
+          "sourceFilename": "diafano/magus_spc_epi5.webp",
+          "base": "assets/screens/magus-spc-gan/diafano-5",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "4ff55240b43a3798c067a140ef07e3236f52180244c7f7282409e382219066aa",
+          "sourceSha256": "5eed4f428668d3370f9aaea3dfe3412f21e4dde4d8afab275b958eff6dfaa316",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-gan/diafano-5/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/dnd_tab.svg",
@@ -3507,6 +4161,111 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Equipment A demo results and SPC pass and fail statuses",
+          "sourceFilename": "diafano/magus_spc_legacy.webp",
+          "base": "assets/screens/magus-spc-legacy/diafano-1",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "b5506a153f065ee6ded4bb094bf28f4696d0ebeb15faa211e6b640fc47acb98a",
+          "sourceSha256": "fc32257e989b05bd7a7cebe401a6377ef167755b91483781ed3839e0d9f3e109",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo Channel 3 - Parameter C - Parameter C Chart, SPC mean and raw-reading charts",
+          "sourceFilename": "diafano/magus_spc_legacy2.webp",
+          "base": "assets/screens/magus-spc-legacy/diafano-2",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "801f3a2359b2e737f4154bb02b145b20348ee86c4e6b5bbd1ccf836281e6c379",
+          "sourceSha256": "bdd6ef7e51a657f4da8a1d3f9c72d70e24b7a2302a62213ffa203bff0c63b661",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo Channel 1 - Parameter D - Parameter D Chart, SPC mean and raw-reading charts",
+          "sourceFilename": "diafano/magus_spc_legacy3.webp",
+          "base": "assets/screens/magus-spc-legacy/diafano-3",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "ede510dc11a262970118ee34209d757d8899a2cf36b2504791caba7cdc953742",
+          "sourceSha256": "65198c2e19b2346110a2ffd5943136c346c9c79a46478ef22a6095fccee624e1",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo Channel 2 - Parameter E - Parameter E Chart, SPC mean and raw-reading charts",
+          "sourceFilename": "diafano/magus_spc_legacy4.webp",
+          "base": "assets/screens/magus-spc-legacy/diafano-4",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "9971a8ff6b00c3d1b7e65234f897c1381783cb4db71d23f64411d59aa2c73211",
+          "sourceSha256": "c32c16db77ed5e64916ead6db8fc5c1bf37d2b85171c1179d6a2237f86be3eb7",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Demo Channel 3 - Parameter F - Parameter F Chart, SPC mean and raw-reading charts",
+          "sourceFilename": "diafano/magus_spc_legacy5.webp",
+          "base": "assets/screens/magus-spc-legacy/diafano-5",
+          "width": 1800,
+          "height": 1198,
+          "sha256": "5b6ff3cc205aa84b99f35a1ff36b86296474cc806344bf649eef14fdc2a71a46",
+          "sourceSha256": "0201836738e8182df0b81a213f8eadc10288f9cdd1bb6634b26327905a65ae70",
+          "sources": [
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/magus-spc-legacy/diafano-5/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/dnd2_tab.svg",
@@ -3618,6 +4377,69 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Family A demo with a generated equipment schedule and due-status badges",
+          "sourceFilename": "diafano/anko_helper.webp",
+          "base": "assets/screens/anko-helper/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "19b74d05346cd02ae161c8c408a18db57b5b3d7e96e432d9b0cf5caf3d125d21",
+          "sourceSha256": "a7c51c0b12c45b5b97235f7f4e442b6c2ecaded4311b36df4f6d97067455426e",
+          "sources": [
+            {
+              "src": "assets/screens/anko-helper/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/anko-helper/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Family A report with the individual equipment sections collapsed",
+          "sourceFilename": "diafano/anko_helper2.webp",
+          "base": "assets/screens/anko-helper/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "12b20c79c67fc385e6b541eba0ca7827910546f1cb526825ef081fad3451d250",
+          "sourceSha256": "6850f0d316b1853d08e4c0b333ea85f3b85ab3c8db680b00f0eb97549ff6fc9f",
+          "sources": [
+            {
+              "src": "assets/screens/anko-helper/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/anko-helper/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Family A equipment section with a detailed ANKO schedule",
+          "sourceFilename": "diafano/anko_helper3.webp",
+          "base": "assets/screens/anko-helper/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "b18396ae47047104276cb9452ae2b18d2406cda9191fd01c3bf34c59ce54d6ec",
+          "sourceSha256": "9a42609722bbbaafcce0d654f722a8ae12677828508a0baf0c5501def821fa59",
+          "sources": [
+            {
+              "src": "assets/screens/anko-helper/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/anko-helper/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/ankohelper_tab.svg",
@@ -3639,8 +4461,7 @@
       },
       "icon": "assets/native/icons/sap_tab.svg",
       "memberships": [
-        "monolith",
-        "planetfall"
+        "monolith"
       ],
       "emptyReferences": {
         "origin": "Empty/29.png",
@@ -3816,6 +4637,48 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Synthetic LayTec report compiled and exported to an Excel workbook",
+          "sourceFilename": "diafano/lt_report_compiler.webp",
+          "base": "assets/screens/lt-report-compiler/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "30a3156d64813f760a9c6c85dc17be9c5476968ba8b8ba49653a919151a94555",
+          "sourceSha256": "5080612d5249a1018e6a2abbeb2153bc7327bfc04d71064a14cce7f9f471d475",
+          "sources": [
+            {
+              "src": "assets/screens/lt-report-compiler/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Ready to select a LayTec analysis report and optional base workbook",
+          "sourceFilename": "diafano/lt_report_compiler2.webp",
+          "base": "assets/screens/lt-report-compiler/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "32edaeb597fda93c4ab277f6c2d5a0a9338340845142dc0530ae22fc44f47dc2",
+          "sourceSha256": "65c7450f505d2a887ac2c42e6fb1db2c160a798e511809c396ba4d40d44e9041",
+          "sources": [
+            {
+              "src": "assets/screens/lt-report-compiler/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/lt-report-compiler/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/sap_tab.svg",
@@ -4601,6 +5464,153 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Peak wavelength with specification limits",
+          "sourceFilename": "diafano/metria_spc7.webp",
+          "base": "assets/screens/metria-spc/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "63306fa5eee6807a8dee2abbb1acf01afb08e3dd33eb82aacbf8ded3be343bfc",
+          "sourceSha256": "4642c1a60cfa6730a5dbe1d0df4bc33ca15206f14768e2a70b021b005d96e4bb",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "200–300 nm particles in Single Reactor analysis",
+          "sourceFilename": "diafano/metria_spc.webp",
+          "base": "assets/screens/metria-spc/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "e095b87e8d5b0c2ee9da1f1056cde415c26aefa9449aa029382a04f02a71c5ac",
+          "sourceSha256": "ffc2ad2b269d160fed096261747d24af4ebe40a88b1bf5fbbc8e645c72dbdd29",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "200–300 nm particles for the second run type",
+          "sourceFilename": "diafano/metria_spc2.webp",
+          "base": "assets/screens/metria-spc/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "76db303feaca8add92f709528166b05e571133d82324477c569442316ad32d42",
+          "sourceSha256": "ba9a11841116a41bfa497fdef382ffa24234bebec138ba9f8a6a3e5cb7889609",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "300–500 nm particles for the first run type",
+          "sourceFilename": "diafano/metria_spc3.webp",
+          "base": "assets/screens/metria-spc/diafano-4",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "e889464380d82d4df6569e5f27e7fdcd51cb9a6af5a0c6baf0c9c5b594ef7014",
+          "sourceSha256": "18994f127feee16c3713d00bb3d44e1aad6aff0adf668ab16d9780eab61b81ff",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "300–500 nm particles for the second run type",
+          "sourceFilename": "diafano/metria_spc4.webp",
+          "base": "assets/screens/metria-spc/diafano-5",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "cd4059f8f3fd61d7726233c4c450d242244ab15f120e47247d0dbf52c7964616",
+          "sourceSha256": "e9412aa43fa03f33b051540e552ff5ac624945b599d30c28ebae9632489af77f",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/diafano-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/diafano-5/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "200–300 nm particles in Compare Run Types",
+          "sourceFilename": "diafano/metria_spc5.webp",
+          "base": "assets/screens/metria-spc/diafano-6",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "5927da79fd9befe4e6f518d266051710e224b9da64cb4a75c4fa3f6bc58afcd0",
+          "sourceSha256": "80be564bd6ae5ef9484d86c1fc6e59a3ff79c15fd6655bd851894cf2b25d38f7",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/diafano-6/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/diafano-6/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Metria SPC particle trends, with expanded analysis controls",
+          "sourceFilename": "diafano/metria_spc6.webp",
+          "base": "assets/screens/metria-spc/diafano-7",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "ec824856df195bc44860e88bc952cd219867daf745057004205c1166bf566048",
+          "sourceSha256": "b76fc9155c0e9ad534c4f96af2c75ddb456acd5a5da6c7c279a92c3a4a685cd3",
+          "sources": [
+            {
+              "src": "assets/screens/metria-spc/diafano-7/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/metria-spc/diafano-7/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/plessey_spc_tab.svg",
@@ -5296,7 +6306,136 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "FWHM trend by lot and wafer",
+          "sourceFilename": "diafano/aperture_spc.webp",
+          "base": "assets/screens/aperture-spc/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "a4a00a00c15a87c4da60b511bb8d7513902538d59ff5fc5f4c2616da01b1d533",
+          "sourceSha256": "30c9129838979714b3f47a9aff8c9e5da554989ba5de51fae04f33eac5e32bcc",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Peak wavelength trend by lot and wafer",
+          "sourceFilename": "diafano/aperture_spc2.webp",
+          "base": "assets/screens/aperture-spc/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "8a9c4c12a373ca641c418a8dded093274e7f11b885b84d7f6afb49083e0b2a3b",
+          "sourceSha256": "d2f143159cafb1498cdd2f6271cb9856212cb42e6a20cedcf2db7059da37c170",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Thickness trend by lot and wafer",
+          "sourceFilename": "diafano/aperture_spc3.webp",
+          "base": "assets/screens/aperture-spc/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "499a0dd5a190e0462c10a0b4062d0f36137a50ffb7f6dea5c7b144123e22afdc",
+          "sourceSha256": "23697bf634d53ac52c2b796dcf72cec1e15c869716f151d95ff475090adcb2e7",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Uniformity trend by lot and wafer",
+          "sourceFilename": "diafano/aperture_spc4.webp",
+          "base": "assets/screens/aperture-spc/diafano-4",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "a5247de7c5c0320366fbf9dd1493f5077beffb1ddd2e003e4a809088ec21eeb7",
+          "sourceSha256": "be5b587468d9b4a0d32159b9528822636e1ae99c8dee95c850cc298fc1641cc4",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "FWHM box plot by lot and wafer",
+          "sourceFilename": "diafano/aperture_spc5.webp",
+          "base": "assets/screens/aperture-spc/diafano-5",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "592c08eb993395a2b306163f4d1ab49008e606c2a556badb7f397c2d2997731b",
+          "sourceSha256": "e02c0aa86e49dd61c79d86231843f324120d02db9078e6152ef85c8585dd0f77",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/diafano-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/diafano-5/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Aperture SPC FWHM trend and expanded analysis controls",
+          "sourceFilename": "diafano/aperture_spc6.webp",
+          "base": "assets/screens/aperture-spc/diafano-6",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "75f2109ae303f47d27f825b530a62537a2032c73cb57c858c383490574c5177c",
+          "sourceSha256": "94deda26d0312a92009cfacc77c2820a95f0c74286d0c330e5909f8a5fc94ee1",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/diafano-6/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/diafano-6/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
         }
+      ],
+      "memberships": [
+        "moonstone"
       ]
     },
     {
@@ -6246,6 +7385,153 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Relationship between wafer thickness and wavelength",
+          "sourceFilename": "diafano/data_lens.webp",
+          "base": "assets/screens/data-lens/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "6d0e677653cb48904b2bab0d9a92a1e4b23ce87d85617c67677f9ac09afffa43",
+          "sourceSha256": "827180f78cff96973edf043494970b80cbf3a7641b7eb1568ba40c4a59a1a403",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Three rows of five circular wafer heatmaps · synthetic wavelength readings · per-wafer colour scales",
+          "sourceFilename": "diafano/data_lens2.webp",
+          "base": "assets/screens/data-lens/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "181055eb7c4c51304073d2839f8c111c50c543333f0b9194b0c81e40d8585b78",
+          "sourceSha256": "a1ea1b47443c7f2b09f42df95d5e418eccd47de50b89cff148fc804f46696c43",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Measurement distributions and histogram",
+          "sourceFilename": "diafano/data_lens3.webp",
+          "base": "assets/screens/data-lens/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "c992458564c3dbc02bfb638f621c883284057d5ed42f3c3c1974cc42b13fab69",
+          "sourceSha256": "105b7ebc213c58c213eeb7da19dd2683b432efe466600674fc74025ed89d9d5f",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Run comparison",
+          "sourceFilename": "diafano/data_lens4.webp",
+          "base": "assets/screens/data-lens/diafano-4",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "2cd09409d3d2b8982d4b0c71c67730735644fdf2dc71fae7d06c885a218fbfe0",
+          "sourceSha256": "2c8fa437c2453f643153c2cbd56cd03fa42a43bece5277d418abbe548d62b855",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Wafer profile by zone",
+          "sourceFilename": "diafano/data_lens5.webp",
+          "base": "assets/screens/data-lens/diafano-5",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "0b4a97d25faacea2b16fe1158b997b36348517dc1f63eb717a3bbed2b880713e",
+          "sourceSha256": "562e4ac880a345f052633f3703272905c931364b5588320afa88dc4808cb8583",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/diafano-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/diafano-5/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Normal distribution fits for wafer wavelength",
+          "sourceFilename": "diafano/data_lens6.webp",
+          "base": "assets/screens/data-lens/diafano-6",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "6398a0b397bce5e798c3d1cfbedb68c546da41f47b5bdf619ff776d94517067b",
+          "sourceSha256": "6b43a908d4b349ac7e838ff087f66ad069eabede7cfabe80223aa4a6ffb96b82",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/diafano-6/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/diafano-6/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Parameter relationship · synthetic wafer measurements and expanded controls",
+          "sourceFilename": "diafano/data_lens7.webp",
+          "base": "assets/screens/data-lens/diafano-7",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "9b616938ffbb6f415dfb5649a02885b75029c6578f41c3cd7b526216a943aea9",
+          "sourceSha256": "92e8d140434df1113de7da55a2f126757a2717d561de1594f5406bef50d990a3",
+          "sources": [
+            {
+              "src": "assets/screens/data-lens/diafano-7/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/data-lens/diafano-7/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
       ],
       "navigationIcon": "assets/native/navigation/datalens_tab.svg",
@@ -7025,7 +8311,136 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Reactor Overview · two synthetic reactors in processing and error states",
+          "sourceFilename": "diafano/telemetry.webp",
+          "base": "assets/screens/telemetry/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "7502ba32cc004c77f696c1ebb090f837e1e42462ea03172564c9a68663252cc3",
+          "sourceSha256": "49c70254bfb4b7baac1a17cc771b6f0f42f55b36d5d93b250001b47116fb65c3",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Reactor Overview · two-reactor State History and time breakdown",
+          "sourceFilename": "diafano/telemetry2.webp",
+          "base": "assets/screens/telemetry/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "8409b0dc73c6e82f0934e067ebded07e7d49057d4692fc3fd7d081733386af15",
+          "sourceSha256": "a04cd3e7e05b791b82c0087b1c5bb81fe545f3b8b60571ac89db54d36ee307ab",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Temperature · synthetic reactor cooling signals",
+          "sourceFilename": "diafano/telemetry3.webp",
+          "base": "assets/screens/telemetry/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "659cd33f6af1493042fdfcd679ff0df59393f391787403cec4c837f911fb0592",
+          "sourceSha256": "54ad3de9ab8754ddbd1712d65715e07d48b48b2e02eb3c084f2f95a499fd973a",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Flow · synthetic reactor cooling and process signals",
+          "sourceFilename": "diafano/telemetry4.webp",
+          "base": "assets/screens/telemetry/diafano-4",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "8787103ba73a896fc874593e4cce980e785dfa348cdd36cf7ffb17272983ea3c",
+          "sourceSha256": "7c4e5dde9adc38f48431d77bd0684b7273466bb8eb96c98906eb3d4c55df4cd7",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Pressure · synthetic reactor pressure and valve signals",
+          "sourceFilename": "diafano/telemetry5.webp",
+          "base": "assets/screens/telemetry/diafano-5",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "4837c103fdbbb892ce6ece4e6cad9e4cc5f6fde9b9cde0b0820e852a7f8e791a",
+          "sourceSha256": "38ad00fc7ccccbb066678e89545d2729e336a44fcfcd2b33739e998d4e264299",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/diafano-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/diafano-5/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Hygrometry · synthetic humidity and dew-point signals",
+          "sourceFilename": "diafano/telemetry6.webp",
+          "base": "assets/screens/telemetry/diafano-6",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "ec3e4bb01fea8fc11c455d43e727d4ae73a4258b6497e4e1a40b172530a60857",
+          "sourceSha256": "84e7c559def4b95e8504dee831c931e8ca0f5fc5bcb59159b241e1642aa7cdf0",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/diafano-6/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/diafano-6/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
         }
+      ],
+      "memberships": [
+        "moonstone"
       ]
     },
     {
@@ -8223,7 +9638,241 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Yield & Loss · wafer progress by reactor",
+          "sourceFilename": "diafano/manufacts2.webp",
+          "base": "assets/screens/manufacts/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "da690e6f43569aca3a8a545e472858925ffc8693edad75e95f95d670cd4500b0",
+          "sourceSha256": "1d3619d6b6fcaef702c3e1b0ef61449c0852cb159c4185e0c7bd5b6463fae77c",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Overview · checkpoint performance for 1,200 synthetic wafers",
+          "sourceFilename": "diafano/manufacts.webp",
+          "base": "assets/screens/manufacts/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "777c7bb7cd0ad8ab5c108917ea1bc3dfcfd565e431f9e3453705fd2db78cc004",
+          "sourceSha256": "44c3b4a32f7ff3f56a924a703f7204effe4c655419ac013e99a830f9d34a46ce",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Holds & Flow · duration, starts and recorded holds",
+          "sourceFilename": "diafano/manufacts3.webp",
+          "base": "assets/screens/manufacts/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "412cde32a24c192f4831fa03f7b5eb43f1b041d2288236c57d2d99ddc5b6715e",
+          "sourceSha256": "8c3b0922253af12ea2c379ef1d04b3847239390909b98822423ebffb5a556ac5",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Hold Board · current synthetic holds and recorded reasons",
+          "sourceFilename": "diafano/manufacts4.webp",
+          "base": "assets/screens/manufacts/diafano-4",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "e15576f41d4799f9f53f9c78c92816e1df1fd0f8d99e7f1cfb12844d749bcd15",
+          "sourceSha256": "2583da195e534183878920d6b8a043782a9e56feb4b1acd9c5d9a40b4c6f0027",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-4/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-4/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Current Distribution · synthetic material by last recorded step",
+          "sourceFilename": "diafano/manufacts5.webp",
+          "base": "assets/screens/manufacts/diafano-5",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "8478ca06e09ae2b9ec35724221787b8ce38b5db288a9a22d9607856cc46be4e1",
+          "sourceSha256": "86d4566a0aa4daf946e76db28c5966aae27ad14a18b8b996842ab0888862ab3c",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-5/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-5/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Lot Viewer · recorded process history for a synthetic lot",
+          "sourceFilename": "diafano/manufacts6.webp",
+          "base": "assets/screens/manufacts/diafano-6",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "d498cf6f362ac62fa42908ec48452c131b546f3253d1b76babe22ed311e00120",
+          "sourceSha256": "aa63a436dfe2050e5d98a3599d2e82c6b30b6e3cc90bf82da42da5796aaf2f3a",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-6/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-6/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Overview · Realized Yield on the Argento palette",
+          "sourceFilename": "diafano/manufacts7.webp",
+          "base": "assets/screens/manufacts/diafano-7",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "54ba80e38d8ed92665341cec176eddb1109889f5cd0db14a2052751d45cbcfb8",
+          "sourceSha256": "cb88b10ea46ecd8da4f78fff660968d98e65a569076e6ea6db673b4c6e31b785",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-7/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-7/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Weekly EPI Review · synthetic state history",
+          "sourceFilename": "diafano/manufacts8.webp",
+          "base": "assets/screens/manufacts/diafano-8",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "aa37166af5af10e7c79197aaf45e66a759e566c300ecf26c7cb8e6f1f07a424c",
+          "sourceSha256": "d69830cb740b2680b2cf6b58071c93f99997b43a984d61d435d6465b21ecece6",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-8/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-8/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Weekly EPI Review · synthetic reactor performance",
+          "sourceFilename": "diafano/manufacts9.webp",
+          "base": "assets/screens/manufacts/diafano-9",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "70aeaa00461b7d39f3d58ba0ea448e8dbb243bb8a2f8313114f0a8609e5ad439",
+          "sourceSha256": "b75e3ecc67e3d87a8617c1b410769143871bed65e7549bf1b41011750eb0c1a2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-9/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-9/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Enlarged wafer-progress chart",
+          "sourceFilename": "diafano/manufacts10.webp",
+          "base": "assets/screens/manufacts/diafano-10",
+          "width": 1350,
+          "height": 850,
+          "sha256": "4fc91d0fdf6eae9ed983c9533462ecf2bf9db128068c0fea9bf301b7c9d108b4",
+          "sourceSha256": "15b788e0e473c1793f47a61133b148f18aca130f23e3f96d7f8bb88ff44788d2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-10/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-10/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Holds & Flow · Stage Insights for the synthetic snapshot",
+          "sourceFilename": "diafano/manufacts11.webp",
+          "base": "assets/screens/manufacts/diafano-11",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "14b5d73d4e542e520c4e8a1dcdc9b32ccb639355d9e6ba795dcd9466f0e237ed",
+          "sourceSha256": "0fd5d41f604fb7ae47cec93972045caa04d06ac856457e1a2c10da8df10d3dac",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-11/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-11/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-native-v2"
         }
+      ],
+      "memberships": [
+        "moonstone"
       ]
     },
     {
@@ -8232,7 +9881,7 @@
       "purpose": "Inspect programmed trip risks, trace findings to the recipe, and estimate the time for each layer.",
       "featured": true,
       "name": "AIX Recipe Analyzer",
-      "description": "Review AIXTRON recipes before a run. Jump to flagged lines, estimate step durations, and compare drafts.",
+      "description": "Check Aixtron recipes for reactor trip risks, see how long each layer may take, and spot changes between drafts.",
       "metadata": {
         "version": "v1.0.0",
         "release": "2026-12-19",
@@ -8493,7 +10142,73 @@
               "width": 2560
             }
           ]
+        },
+        {
+          "theme": "diafano",
+          "caption": "Recipe review and trip-risk findings",
+          "sourceFilename": "diafano/aix_recipe_analyzer.webp",
+          "base": "assets/screens/aix-recipe-analyzer/diafano-1",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "13d662b76dbbf4d83f1561d678ef49b5370478e2d08f97ed3d5ed69a3da2b388",
+          "sourceSha256": "3e7970d155a133baae7f14ceb2a15e1a3f2038ad8f1cb750fdb237d5bdb0534c",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/diafano-1/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/diafano-1/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Layer-by-layer recipe duration",
+          "sourceFilename": "diafano/aix_recipe_analyzer2.webp",
+          "base": "assets/screens/aix-recipe-analyzer/diafano-2",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "4c5df965cde149ef8b75f076bcd4d16970704fe8fb9d383e0c162b23f849972a",
+          "sourceSha256": "22a782d60095358cdeffb49246276e528a2aefee021fe232e55536ad02cca27a",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/diafano-2/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/diafano-2/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Recipe draft comparison",
+          "sourceFilename": "diafano/aix_recipe_analyzer3.webp",
+          "base": "assets/screens/aix-recipe-analyzer/diafano-3",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "fdb5f32ca38328fa07aad630aee611ef81e8a0437c10562223e626ce15f96cde",
+          "sourceSha256": "31a35c70853fdf132c8d232abd81aec91b7593676979b9ba89933740ba10fdc5",
+          "sources": [
+            {
+              "src": "assets/screens/aix-recipe-analyzer/diafano-3/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aix-recipe-analyzer/diafano-3/1280.webp",
+              "width": 1280
+            }
+          ],
+          "encoding": "webp-lossless-public-aliases-v1"
         }
+      ],
+      "memberships": [
+        "moonstone"
       ]
     }
   ],

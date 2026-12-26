@@ -1,14 +1,14 @@
 export const model=JSON.parse(document.querySelector('#lattices-data').textContent);
 export const products=[...document.querySelectorAll('.app-shell')];
 // Mode and theme are independent controls. The desktop app can show either visual treatment in either mode.
-export const modes={legacy:{name:'Legacy',range:'I–IV'},pentimento:{name:'Pentimento',range:'V–VI'}};
+export const modes=Object.fromEntries((model.modes??[]).map(mode=>[mode.id,mode]));
 export const themes=Object.fromEntries(model.themes.map(theme=>[theme.id,theme.name]));
-// Every page load starts in Tenebrismo; appearance choices last for this visit.
+// The preview starts in the site's default appearance on each visit.
 // Desktop preference persistence is independent and unchanged.
 let storedMode=model.defaultMode;
 try{storedMode=localStorage.getItem('lattices-mode')||localStorage.getItem('lattices-edition')||storedMode;}catch{}
 if(!Object.hasOwn(modes,storedMode))storedMode=model.defaultMode;
-export const state={edition:storedMode,mode:storedMode,theme:'tenebrismo'};
+export const state={edition:storedMode,mode:storedMode,theme:model.defaultTheme};
 export function setEdition(edition){
  if(!Object.hasOwn(modes,edition)||edition===state.mode)return;
  Object.assign(state,{edition,mode:edition});

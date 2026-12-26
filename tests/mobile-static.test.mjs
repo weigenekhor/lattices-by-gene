@@ -5,12 +5,13 @@ import sharp from 'sharp';
 
 test('Mobile hero has the exact desktop aspect ratio at both source resolutions',async()=>{
  for(const width of [1229,2458]){
-  const meta=await sharp(`assets/hero/tenebrismo-${width}.webp`).metadata();
+  const meta=await sharp(`assets/hero/diafano-${width}.webp`).metadata();
   assert.equal(meta.width,width);assert.equal(meta.width/meta.height,1229/820);
  }
  const html=await fs.readFile('index.html','utf8');
  const block=html.match(/<div class="mobile-product">(.*?)<div class="product-rig">/s)?.[1];
  assert.ok(block);assert.match(block,/width="2458" height="1640"/);
+ assert.match(block,/assets\/hero\/diafano-1229\.webp/);
  assert.doesNotMatch(block,/<button|<a\s|onclick=/);
  assert.doesNotMatch(await fs.readFile('site.js','utf8'),/product-viewer/);
 });

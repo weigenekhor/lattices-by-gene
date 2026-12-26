@@ -1,6 +1,7 @@
 /* One opaque, ordered surface; the native image supplies the actual material.
    Keep these rules separate from the application navigation/Info styles. */
 .module-details{container-type:normal;background:#101213}
+.module-details[data-theme=diafano]{background:var(--surface)}
 .native-panel{position:absolute;inset:0;z-index:0;object-fit:fill}
 .native-panel-motion{z-index:1}
 .native-panel-text{z-index:2}

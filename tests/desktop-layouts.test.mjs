@@ -35,7 +35,7 @@ test('Every exported scroll area has one browser scroll owner and hides only its
   }
   for(const node of nodes)if(!railIds.has(node.id))assert.doesNotMatch(tagFor(node.id),/desktop-scroll-chrome/);
  }
- assert.equal(areas,180);assert.ok(rails>0);
+ assert.equal(areas,60*model.themes.length);assert.ok(rails>0);
  const css=await fs.readFile('desktop-workspace.css','utf8');
  assert.match(css,/\.desktop-scroll-chrome\{display:none\}/);
  assert.match(css,/\.desktop-scroll-viewport\{overflow:visible\}/);
@@ -84,7 +84,7 @@ test('Metria Plot and every painted button retain native rounded clipping',()=>{
     assert.ok(button.chrome);
     // Match the current native disabled frame, not the old enabled frame.
     assert.equal(button.enabled,false);
-    assert.equal(button.style['border-radius'],theme==='imprimatura'?'4px':'5px');
+    assert.equal(button.style['border-radius'],['imprimatura','diafano'].includes(theme)?'4px':'5px');
    }
   }
  }
@@ -94,7 +94,7 @@ test('Metria Plot and every painted button retain native rounded clipping',()=>{
 test('Metria empty-state Plot retains current native disabled paint in every theme and panel arrangement',()=>{
  // Native Windows captures: 2026-11-17. The previous oracle expected an
  // enabled 4px frame even though the current source disables Plot until loaded.
- const palettes={imprimatura:['#3d4a58','#717d84','4px'],tenebrismo:['#313941','#a3b6bf','5px'],pentimento:['#3e3848','#9690a1','5px']};
+ const palettes={diafano:['#ffffff','#a9b4be','4px'],imprimatura:['#3d4a58','#717d84','4px'],tenebrismo:['#313941','#a3b6bf','5px'],pentimento:['#3e3848','#9690a1','5px']};
  let count=0;
  for(const variants of Object.values(layouts['metria-spc'].states.initial))for(const [theme,variant] of Object.entries(variants)){
   const button=flatten(variant.tree).find(n=>n.name==='plesseySpcPrimary');
@@ -107,7 +107,7 @@ test('Metria empty-state Plot retains current native disabled paint in every the
   assert.doesNotMatch(button.chrome,/<image|<text/);
   assert.match(nodeMarkup(button),/desktop-chrome/);
  }
- assert.equal(count,12);
+ assert.equal(count,4*model.themes.length);
 });
 
 test('Scrollbar colours and geometry match the shared desktop theme rules',async()=>{
@@ -125,7 +125,8 @@ test('Expanded home pages reserve the native scrollbar without moving their cont
  const {homeMarkup}=await import('../native-home.js');
  const home=JSON.parse(await fs.readFile('content/home-layouts.json','utf8'));
  for(const[key,ref]of Object.entries(home)){
-  const right=ref.contentHeight>722?4:26;
+  // The current native Home reserves the same right inset in every appearance.
+  const right=26;
   assert.match(homeMarkup(model,home,key),new RegExp(`class="home-scroll" data-home-overflow="${ref.contentHeight>722}" style="right:${right}px"`));
   const contentWidth=ref.width-18-right-(ref.contentHeight>722?22:0);
   assert.equal(contentWidth,ref.contentWidth,key);
@@ -137,13 +138,13 @@ test('Home scrollbar visibility matches native Qt across editions and panel arra
  const home=JSON.parse(await fs.readFile('content/home-layouts.json','utf8'));
  let overflowing=0;
  for(const [key,ref]of Object.entries(home)){
-  const needed=key.includes('-legacy-')&&!key.endsWith('-closed')||key.endsWith('-pentimento-both');
+  const needed=key.includes('-legacy-')&&!key.endsWith('-closed');
   assert.equal(ref.contentHeight>ref.height-28,needed,key);
   assert.ok(homeMarkup(model,home,key).includes(`data-home-overflow="${needed}"`),key);
   if(needed)overflowing++;
   else for(const card of ref.cards)assert.ok(card.y+card.height<=ref.height-28,key);
  }
- assert.equal(overflowing,12);
+ assert.equal(overflowing,3*model.themes.length);
  const css=await fs.readFile('shell.css','utf8');
  assert.match(css,/\.home-scroll\{[^}]*overflow:hidden/);
  assert.match(css,/\.home-scroll\[data-home-overflow=true\]\{overflow-y:auto\}/);
@@ -176,7 +177,7 @@ test('Every registered app has source-provenanced layouts for all themes and sid
   assert.deepEqual(Object.keys(data.states),['initial']);
   assert.deepEqual(Object.keys(data.states.initial),['closed','navigation','information','both']);
   for(const [size,variants] of Object.entries(data.states.initial)){
-   assert.deepEqual(Object.keys(variants).sort(),['imprimatura','pentimento','tenebrismo']);
+   assert.deepEqual(Object.keys(variants).sort(),model.themes.map(theme=>theme.id).sort());
    for(const [theme,variant] of Object.entries(variants)){
     assert.equal(variant.availableWidth,{closed:1159,navigation:979,information:941,both:761}[size]);assert.ok(variant.width>=variant.availableWidth);assert.ok(variant.height>=700&&variant.height<=743);assert.equal(variant.tree.width,variant.width);assert.equal(variant.tree.height,variant.height);
     assert.deepEqual(variant.unsupported,[],`${app.id}/${size}/${theme}`);
@@ -194,6 +195,31 @@ test('Workspace markup retains measured widgets, text and coordinates without sc
   assert.equal([...html.matchAll(/data-native-id=/g)].length,nodes.length);
   for(const n of nodes){assert.ok(html.includes(`left:${n.x}px;top:${n.y}px;width:${n.width}px;height:${n.height}px`),`${id}/${n.id}`);}
   const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size,`${id} vector IDs`);
+ }
+});
+
+test('Diafano workspace surfaces contain no unresolved graphite fills',()=>{
+ for(const [id,data] of Object.entries(layouts))for(const [size,variants] of Object.entries(data.states.initial)){
+  for(const node of flatten(variants.diafano.tree))for(const key of ['background','background-color']){
+   const value=node.style[key]??'';
+   const hex=value.match(/^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i);
+   const rgb=value.match(/^rgba?\(\s*(\d+),\s*(\d+),\s*(\d+)/i);
+   const channels=hex?hex.slice(1).map(channel=>Number.parseInt(channel,16)):rgb?.slice(1).map(Number);
+   if(channels)assert.ok(Math.max(...channels)>=115,`${id}/${size}/${node.name||node.class}: ${key} ${value}`);
+  }
+ }
+});
+
+test('Diafano SPC Pathfinder keeps its native button captions in every drawer arrangement',()=>{
+ for(const [size,variants] of Object.entries(layouts['spc-pathfinder'].states.initial)){
+  const buttons=flatten(variants.diafano.tree).filter(node=>node.class==='PillButton');
+  assert.ok(buttons.length>0,size);
+  for(const button of buttons){
+   assert.ok(button.labels.length>0,size);
+   assert.ok(button.labels.every(label=>label.text.trim()&&label.width>0&&label.height>0),size);
+   assert.match(nodeMarkup(button),/desktop-button-caption/);
+   assert.match(nodeMarkup(button),/aria-label="\d+: Parameter /);
+  }
  }
 });
 
@@ -217,12 +243,12 @@ test('Starting layouts contain actual desktop prompts and no loaded engineering 
 
 test('Theme selection uses the matching native colours and drawer geometry without scaling controls',()=>{
  const data=layouts.topotracer;
- for(const theme of ['imprimatura','tenebrismo','pentimento'])for(const width of [1161,981,943,763]){
+ for(const {id:theme} of model.themes)for(const width of [1161,981,943,763]){
   const expected={1161:'closed',981:'navigation',943:'information',763:'both'}[width];
   assert.equal(layoutVariant(data,theme,width),data.states.initial[expected][theme]);
  }
- const colors=Object.values(data.states.initial.closed).map(v=>flatten(v.tree).find(n=>n.kind==='button').style.color);
- assert.equal(new Set(colors).size,3);
+ const colors=Object.values(data.states.initial.closed).map(v=>flatten(v.tree).find(n=>n.kind==='button').style.color.toLowerCase());
+ assert.equal(new Set(colors).size,model.themes.length);
 });
 
 test('Only the native layout renderer is connected to the product shell',async()=>{

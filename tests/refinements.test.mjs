@@ -25,7 +25,7 @@ test('Thinking timelines are bounded, visible, synchronized and honor reduced mo
  for(const t of tracks){assert.equal(t.options.duration,6000);assert.equal(t.playing,true);assert.equal(t.startTime,100);let last=-1;for(const f of t.frames){assert.ok(f.offset>=last&&f.offset<=1,t.selector);last=f.offset;}}
  for(const selector of ['.layer-5','.block-left','.sheet-9'])assert.ok(tracks.find(t=>t.selector===selector).frames.some(f=>f.transform&&f.transform!=='none'));
  assert.ok(tracks.every(t=>!/(signal|edge|link|check|retained-reference)/.test(t.selector)));
- assert.ok(tracks.find(t=>t.selector==='.sheet-9 .instrument-face').frames.some(f=>f.stroke==='#becbd6'));
+ assert.ok(tracks.find(t=>t.selector==='.sheet-9 .instrument-face').frames.some(f=>f.stroke==='var(--accent)'));
  for(const t of tracks){assert.deepEqual(t.frames[0].transform,t.frames.at(-1).transform);assert.equal(t.frames[0].stroke,t.frames.at(-1).stroke);}
  cycle.dataset.motion='paused';sync();assert.ok(tracks.every(t=>!t.playing));
  reduced.matches=true;change();assert.ok(tracks.every(t=>!t.playing&&t.currentTime===5900));

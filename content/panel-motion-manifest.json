@@ -335,22 +335,6 @@
     ],
     "preserved_discrete_or_static": true
   },
-  "imprimatura-pentimento-sap_tab": {
-    "frames": 112,
-    "duration_ms": 1792,
-    "frame_ms": 16,
-    "width": 668,
-    "height": 208,
-    "bytes": 127262,
-    "sha256": "180f9f1c75034fed27b26b2e52f7546de22682bc60dd189805e042eea916b182",
-    "baseline_phase_rmse": [
-      1.3844169491296001,
-      1.4423464604032774,
-      1.3818216736339575,
-      1.394629781370057
-    ],
-    "preserved_discrete_or_static": false
-  },
   "imprimatura-pentimento-metro_tab": {
     "frames": 112,
     "duration_ms": 1792,
@@ -766,22 +750,6 @@
       0.0
     ],
     "preserved_discrete_or_static": true
-  },
-  "tenebrismo-pentimento-sap_tab": {
-    "frames": 112,
-    "duration_ms": 1792,
-    "frame_ms": 16,
-    "width": 668,
-    "height": 208,
-    "bytes": 113072,
-    "sha256": "296d8667721ebb6859e6bdd6b0f5b3344c7f152aaf2ffcf4314a97d8286d1a4b",
-    "baseline_phase_rmse": [
-      1.1111522340322415,
-      1.1445778124877508,
-      1.2194955068491404,
-      1.123305796053033
-    ],
-    "preserved_discrete_or_static": false
   },
   "tenebrismo-pentimento-metro_tab": {
     "frames": 112,
@@ -1199,22 +1167,6 @@
     ],
     "preserved_discrete_or_static": true
   },
-  "pentimento-pentimento-sap_tab": {
-    "frames": 112,
-    "duration_ms": 1792,
-    "frame_ms": 16,
-    "width": 668,
-    "height": 208,
-    "bytes": 123780,
-    "sha256": "12e2cfbf1825670275aaf2de6583224194e8f1576dda526ec13626de83cc2769",
-    "baseline_phase_rmse": [
-      1.4039182713220237,
-      1.423490552866261,
-      1.4427936096098108,
-      1.3795397921049328
-    ],
-    "preserved_discrete_or_static": false
-  },
   "pentimento-pentimento-metro_tab": {
     "frames": 112,
     "duration_ms": 1792,
@@ -1363,5 +1315,313 @@
     "preserved_discrete_or_static": false,
     "baseline_phase_rmse": null,
     "coalesced_native_frames": true
+  },
+  "diafano-legacy-parser_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 980644,
+    "sha256": "774b82fb3c4c174bfcc87b577ff461e59092e8c4e36be92b846f4d539d99f4cc",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-altusanko_tab": {
+    "frames": 17,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 92256,
+    "sha256": "9435d7082e747ce4d088e9aec1410076f87a65e1ce771bda9cc386a00b113cfe",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-wafercount_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 1189220,
+    "sha256": "f05d4aa96d78a2ce13229b0b0cd650c53885ac61f47ed86248b20c802cba7b23",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-topotracer_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 1560332,
+    "sha256": "257456c7c77cff0483569b40dd9fef5dd7e9b4f71e87a430edac32711cda6201",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-xml_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 508578,
+    "sha256": "7fd0136424a672ceb4f1faf31cbbef201b049a18536b0c763d59c192fa6227c0",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-path_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 447404,
+    "sha256": "fef0ab65f9f2a95eec61468a2a47454816fafdaf94a760c326bbad37d5192f23",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-metro_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 655990,
+    "sha256": "cf9215eab1a116286cf314fddf22799ef37cdda92c075f7710136a1dbc32652d",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-pyra_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 1334988,
+    "sha256": "81fb6a815deb9af2a2aac8d6ce361e4cd22d14140240dd1d8a79e912f9caa50e",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-dt_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 950632,
+    "sha256": "be7e5b40ef9e058a2b38c5c775dc6a016b3570a4ddebd34186215aee660db699",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-laytec_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 841538,
+    "sha256": "c682db835c94d3a36b363c505fc50737031ece6a2143e8eb912f6bd02b44e899",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-xmlll_tab": {
+    "frames": 1,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 17860,
+    "sha256": "f7cc60ec702ed18c961dc78e4515a4117074bb5b1ef2ff7f686d97739b44142e",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-dnd_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 517362,
+    "sha256": "e539f01dbdaa34e807a6d99ff46dcef084333700d3122eaf1025e6fc1f97b6a0",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-dnd2_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 1013904,
+    "sha256": "4799a88ceffe87333980eb40e41d822610340ae7903bd46bfc750f00de54a5d5",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-ankohelper_tab": {
+    "frames": 10,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 71686,
+    "sha256": "777104204e244fd1d422809ff433b48a33d362ba5316f38f10b23705faaed2c3",
+    "baseline_phase_rmse": null
+  },
+  "diafano-legacy-sap_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 487738,
+    "sha256": "e9b017015d3afaa0d4b61649a30806c2d96cb855ac228e0833650bf27f402eca",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-topotracer_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 1560332,
+    "sha256": "257456c7c77cff0483569b40dd9fef5dd7e9b4f71e87a430edac32711cda6201",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-xml_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 508578,
+    "sha256": "7fd0136424a672ceb4f1faf31cbbef201b049a18536b0c763d59c192fa6227c0",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-pyra_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 1334990,
+    "sha256": "4f1c252361ea3e169d69ce15a174f1d17a7f539de4428abdd75af181cd45a2a7",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-dt_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 950632,
+    "sha256": "be7e5b40ef9e058a2b38c5c775dc6a016b3570a4ddebd34186215aee660db699",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-laytec_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 841538,
+    "sha256": "c682db835c94d3a36b363c505fc50737031ece6a2143e8eb912f6bd02b44e899",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-xmlll_tab": {
+    "frames": 1,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 17860,
+    "sha256": "f7cc60ec702ed18c961dc78e4515a4117074bb5b1ef2ff7f686d97739b44142e",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-metro_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 655990,
+    "sha256": "cf9215eab1a116286cf314fddf22799ef37cdda92c075f7710136a1dbc32652d",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-plessey_spc_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 1050428,
+    "sha256": "7b20cb4f67d0317fa8e37bac77c083137ace353b60fd294be05a46d780a33d3c",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-aperture_spc_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 825360,
+    "sha256": "408fb48e75ba30f1f39ed55d7391f0b4716f5c4c3c9272ee65fadbf7ef2203b0",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-datalens_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 864146,
+    "sha256": "4d7c07ad637340da73f73a292a4487a45b83d9e928db345ae35d14888e8a6e03",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-sentry_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 463816,
+    "sha256": "904247caf801797174dda77fda6b4f31c79cd099464842f7f2a7c382286d5908",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-manufacts_tab": {
+    "frames": 112,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 1433754,
+    "sha256": "027133fdadeb0eb5e41928fe38b820c13b9015c8ec0a015f1d84ae2f09f0bbbb",
+    "baseline_phase_rmse": null
+  },
+  "diafano-pentimento-aix_recipe_tab": {
+    "frames": 85,
+    "duration_ms": 1792,
+    "frame_ms": 16,
+    "native_appearance": "diafano",
+    "width": 668,
+    "height": 208,
+    "bytes": 411094,
+    "sha256": "fcba42213e4b87e273e84e9806a37bbe568d8c0633cc23fe23971f6b5fd6d890",
+    "baseline_phase_rmse": null
   }
 }

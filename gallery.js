@@ -1,4 +1,4 @@
-import {model,state,themedCaptures} from './state.js?v=20261017-tenebrismo-load';
+import {model,state,themedCaptures} from './state.js?v=20261223-diafano';
 
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const viewer=document.querySelector('#capture-viewer');
@@ -9,16 +9,21 @@ const INTERVAL=3600;
 const caption=c=>c.caption;
 const asset=(c,path)=>`${path}?v=${c.sha256.slice(0,12)}`;
 const fallback=c=>c.sources.find(source=>source.width===model.previewDisplayWidth)?.src??c.sources.at(-1)?.src??`${c.base}/full.webp`;
-const srcset=c=>c.sources.map(s=>`${asset(c,s.src)} ${s.width}w`).join(', ');
+const srcset=c=>{
+ const variants=c.sources.map(s=>`${asset(c,s.src)} ${s.width}w`);
+ if(c.theme==='diafano'&&c.sources.at(-1)?.width<c.width)
+  variants.push(`${asset(c,`${c.base}/full.webp`)} ${c.width}w`);
+ return variants.join(', ');
+};
 function makeImage(c,app,large=false){
  const img=new Image();img.alt=`${app.name} — ${c.caption}`;img.decoding='async';
  img.width=c.width;img.height=c.height;
- img.sizes=large?'90vw':'(max-width:760px) 94vw, (max-width:1300px) 46vw, 800px';
+ img.sizes=large?'90vw':`(max-width:760px) calc(100vw - 44px), (max-width:1100px) 88vw, ${app.standalone?'790px':'620px'}`;
  img.srcset=srcset(c);img.src=asset(c,fallback(c));
  return img;
 }
 function stopTimer(){clearTimeout(timer);timer=null;progressAnimation?.cancel();progressAnimation=null;if(central)central.element.dataset.autoplay='false';}
-function eligible(card){return card&&card.app.images.length>1&&card.visible&&!card.paused&&!card.hovered&&!card.focused&&!card.loading&&!document.hidden&&!viewer.open&&!reduced.matches;}
+function eligible(card){return card&&card.app.images.length>1&&card.visible&&!card.paused&&!card.hovered&&!card.focused&&!card.loading&&!card.pendingTheme&&!document.hidden&&!viewer.open&&!reduced.matches;}
 function schedule(){
  stopTimer();if(!eligible(central))return;
  const card=central;
@@ -62,7 +67,18 @@ async function changeSlide(card,index){
  const request=++card.request;
  card.loading=true;card.imageButton.setAttribute('aria-busy','true');card.element.querySelector('[data-lightbox]').disabled=true;
  const capture=card.app.images[next],image=makeImage(capture,card.app,card.element.classList.contains('gallery-feature'));
- try{await image.decode();}catch{if(request===card.request){card.loading=false;updateCaption(card);}return;}
+ try{await image.decode();}catch{
+  if(request!==card.request)return;
+  card.loading=false;
+  if(!card.pendingTheme){updateCaption(card);return;}
+  card.positions[card.theme]=next;
+  card.element.dataset.themeLoading='failed';
+  card.element.querySelector('[data-slide-caption]').textContent='Screenshot could not load. Select the image to retry.';
+  card.imageButton.disabled=false;
+  card.imageButton.setAttribute('aria-busy','false');
+  card.imageButton.setAttribute('aria-label',`Retry ${card.app.name} screenshot`);
+  return;
+ }
  if(request!==card.request)return;
  card.imageButton.querySelectorAll('img').forEach(img=>img.getAnimations().forEach(a=>a.cancel()));
  if(card.pendingTheme)card.imageButton.replaceChildren(image);else card.imageButton.append(image);
@@ -73,7 +89,15 @@ async function changeSlide(card,index){
  card.imageButton.querySelectorAll('img').forEach(img=>{if(img!==image)img.remove();});
  card.index=next;card.positions[card.theme]=next;card.loading=false;card.pendingTheme=false;updateCaption(card);
 }
-function manual(card,direction){if(card.loading||card.pendingTheme||card.app.images.length<2)return;stopTimer();central=card;changeSlide(card,card.index+direction).then(schedule);}
+function manual(card,direction){
+ if(card.loading)return;
+ if(card.pendingTheme){
+  if(card.element.dataset.themeLoading==='failed')changeSlide(card,card.positions[card.theme]).then(schedule);
+  return;
+ }
+ if(card.app.images.length<2)return;
+ stopTimer();central=card;changeSlide(card,card.index+direction).then(schedule);
+}
 function swipe(element,callback){
  let start=null;
  element.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')start={x:e.clientX,y:e.clientY};});
@@ -152,16 +176,19 @@ async function showViewerSlide(index){
  document.querySelector('#viewer-title').textContent=app.name;
  document.querySelector('#viewer-caption').textContent=caption(capture);
  document.querySelector('#viewer-count').textContent=`${num(viewerIndex+1)} / ${num(app.images.length)}`;
+ viewer.querySelectorAll('[data-viewer-prev],[data-viewer-next]').forEach(button=>button.disabled=app.images.length<2);
  const original=asset(capture,`${capture.base}/full.webp`);
  document.querySelector('#viewer-original').href=original;
- loading.hidden=false;
+ loading.textContent='Loading capture…';loading.hidden=false;
  const next=new Image();next.src=original;next.alt=`${app.name} — ${capture.caption}`;
- try{await next.decode();}catch{if(request===viewerRequest){loading.textContent='Capture could not load. Try the full-resolution link.';}return;}
+ try{await next.decode();}catch{if(request===viewerRequest){current.hidden=true;loading.textContent='Capture could not load. Try the full-resolution link.';}return;}
  if(request!==viewerRequest||!viewer.open)return;
- current.srcset='';current.src=next.src;current.alt=next.alt;current.width=capture.width;current.height=capture.height;
+ current.srcset='';current.src=next.src;current.alt=next.alt;current.width=capture.width;current.height=capture.height;current.hidden=false;
  loading.hidden=true;loading.textContent='Loading capture…';
- const nextCapture=app.images[(viewerIndex+1)%app.images.length];
- const preload=new Image();preload.src=asset(nextCapture,`${nextCapture.base}/full.webp`);
+ if(app.images.length>1){
+  const nextCapture=app.images[(viewerIndex+1)%app.images.length];
+  const preload=new Image();preload.src=asset(nextCapture,`${nextCapture.base}/full.webp`);
+ }
 }
 viewer.querySelector('[data-viewer-close]').addEventListener('click',()=>viewer.close());
 viewer.querySelector('[data-viewer-prev]').addEventListener('click',()=>showViewerSlide(viewerIndex-1));

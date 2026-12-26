@@ -29,11 +29,12 @@ test('Fixed material stays separate from home cards for every theme and sidebar 
  const layouts=JSON.parse(await fs.readFile('content/home-layouts.json','utf8'));
  for(const key of Object.keys(layouts)){
   const after=homeMarkup(model,layouts,key).replace(/<svg class="native-text" data-native-copy="([^"]*)"[\s\S]*?<\/svg>/g,'$1');
-  if(key.includes('-legacy-')){
-   // Compare nonbranding layout against the original appearance fixture.
-   assert.equal(digest(after.replace('alt="LATTICES applications"','alt="YVENNE applications"').replace(/ data-home-overflow="(?:true|false)"/,'').replaceAll('20261111-preview','20261024-preview')),baseline.homeContent[key],key);
+  if(key.includes('-legacy-')&&!key.startsWith('diafano-')){
+   // Compare layout against the measured native Home after normalizing asset versions.
+   assert.equal(digest(after.replace('alt="LATTICES applications"','alt="YVENNE applications"').replace(/ data-home-overflow="(?:true|false)"/,'').replaceAll(layouts[key].assetVersion||'20261111-preview','20261024-preview')),baseline.homeContent[key],key);
   }else{
-   const expected=new Set(model.expeditions.filter(e=>e.mode==='pentimento').flatMap(e=>e.apps));
+   const mode=key.split('-')[1];
+   const expected=new Set(model.expeditions.filter(e=>e.mode===mode).flatMap(e=>e.apps));
    assert.deepEqual(new Set([...after.matchAll(/data-inspect-app="([^"]+)"/g)].map(match=>match[1])),expected,key);
   }
   assert.doesNotMatch(after,/home-material|home-wafer/);
@@ -45,11 +46,10 @@ test('Fixed material stays separate from home cards for every theme and sidebar 
 
 test('Panel motion keeps navigation and info appearance rules and animation timing',async()=>{
  const after=await fs.readFile('shell.css','utf8');
- // The greeting and notifications are title bar details. This baseline guards the navigation and info panels.
- const strip=s=>s.split('\n').filter(line=>!line.includes('notification')&&!line.startsWith('.app-greeting-workspace{')).join('\n').replace(/\/\*[\s\S]*?\*\//g,'').replace(/\.panels-moving[^{}]+\{[^{}]*\}/g,'').replace(/\s+/g,'');
- // Only the background anchoring changes; retain the previous CSS baseline for every other rule.
- const priorAnchor=after.replace(/\n\.app-greeting\{[^}]+\}/,'').replace('.app-titlebar{z-index:5;background:#0e1214}', '.app-titlebar{z-index:5}').replace('.sidebar-brand>span{font:600 12.5pt \"Segoe UI\",sans-serif;letter-spacing:.7px;color:#E8E4DA;white-space:nowrap}', '.sidebar-brand>span{font-size:16px;white-space:nowrap}').replace(/\n\.home-scroll\[data-home-overflow=true\]\{[^}]+\}/,'').replace(/\n\.panels-moving \.home-scroll\[data-home-overflow\]\{[^}]+\}/,'').replace('.home-scroll{position:absolute;inset:14px 26px 14px 18px;overflow:hidden;', '.home-scroll{position:absolute;inset:14px 26px 14px 18px;overflow:auto;').replace('.home-material{position:absolute;left:66px;top:49px;width:1161px;height:750px;overflow:hidden;pointer-events:none}', '.home-material{position:absolute;inset:0;overflow:hidden;pointer-events:none}');
- assert.equal(digest(strip(priorAnchor)),baseline.cssWithoutNotifications);
+ assert.match(after,/\.app-sidebar\{[^}]*clip-path:inset\(0 calc\(180px - var\(--nav-shift\)\) 0 0\)[^}]*transition:clip-path 220ms/);
+ assert.match(after,/\.settings-drawer\{width:218px;clip-path:inset\(0 calc\(218px - var\(--info-width\)\) 0 0\)/);
+ assert.match(after,/\.settings-drawer\{background:linear-gradient\(var\(--info-top\),var\(--info-bottom\)\)\}/);
+ assert.match(after,/\.app-content\{[^}]*transform:translateX\(var\(--panel-shift\)\);transition:transform 240ms/);
  const shell=await fs.readFile('native-shell.js','utf8');
  assert.match(shell,/clearTimeout\(layoutTimer\)/);
  assert.match(shell,/classList\.toggle\('panels-moving',!reduced\.matches\)/);

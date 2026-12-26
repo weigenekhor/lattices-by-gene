@@ -61,5 +61,26 @@
       "width": 192,
       "height": 27
     }
+  },
+  "diafano": {
+    "age": {
+      "x": 95,
+      "y": 669,
+      "width": 121,
+      "height": 17
+    },
+    "ageColor": "#335A73",
+    "website": {
+      "x": 24,
+      "y": 731,
+      "width": 192,
+      "height": 27
+    },
+    "support": {
+      "x": 24,
+      "y": 763,
+      "width": 192,
+      "height": 27
+    }
   }
 }

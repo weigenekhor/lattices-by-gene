@@ -15,13 +15,13 @@ export function animateThinking(cycle){
  const travel={back:'translate(0px,-14px)',left:'translate(-16px,8px)',right:'translate(16px,8px)',front:'translate(0px,16px)'};
  ['back','left','right','front'].forEach((name,i)=>{
   track(`.block-${name}`,[[0,{transform:'none'}],[350,{transform:'none'}],[1450,{transform:travel[name]}],[2100+i*220,{transform:travel[name]}],[3000+i*220,{transform:'none'}],[duration,{transform:'none'}]]);
-  track(`.block-${name} .instrument-face`,[[0,{fill:'#101317',stroke:'#88919c'}],[2100+i*220,{fill:'#101317',stroke:'#88919c'}],[2750+i*220,{fill:'#1b232b',stroke:'#becbd6'}],[3800+i*220,{fill:'#101317',stroke:'#88919c'}],[duration,{fill:'#101317',stroke:'#88919c'}]]);
+  track(`.block-${name} .instrument-face`,[[0,{fill:'var(--raised)',stroke:'var(--edge)'}],[2100+i*220,{fill:'var(--raised)',stroke:'var(--edge)'}],[2750+i*220,{fill:'var(--selection)',stroke:'var(--accent)'}],[3800+i*220,{fill:'var(--raised)',stroke:'var(--edge)'}],[duration,{fill:'var(--raised)',stroke:'var(--edge)'}]]);
  });
  // Refinement: a review advances through the existing planes, one at a time.
  for(let i=0;i<10;i++){
   const start=450+i*320;
   track(`.sheet-${i}`,[[0,{transform:'none'}],[start,{transform:'none'}],[start+350,{transform:'translateY(-16px)'}],[start+650,{transform:'translateY(-16px)'}],[start+1000,{transform:'none'}],[duration,{transform:'none'}]]);
-  track(`.sheet-${i} .instrument-face`,[[0,{fill:'#101317',stroke:'#88919c'}],[start,{fill:'#101317',stroke:'#88919c'}],[start+350,{fill:'#1b232b',stroke:'#becbd6'}],[start+1000,{fill:'#101317',stroke:'#88919c'}],[duration,{fill:'#101317',stroke:'#88919c'}]]);
+  track(`.sheet-${i} .instrument-face`,[[0,{fill:'var(--raised)',stroke:'var(--edge)'}],[start,{fill:'var(--raised)',stroke:'var(--edge)'}],[start+350,{fill:'var(--selection)',stroke:'var(--accent)'}],[start+1000,{fill:'var(--raised)',stroke:'var(--edge)'}],[duration,{fill:'var(--raised)',stroke:'var(--edge)'}]]);
  }
  function sync(){
   const run=cycle.dataset.motion==='running'&&cycle.dataset.revealed==='true'&&!reduced.matches;

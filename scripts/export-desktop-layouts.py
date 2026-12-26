@@ -3,7 +3,7 @@
 Uses the existing offline harness: no samples, equipment, preferences or desktop
 source files are changed. Custom painted diagrams remain inline vector geometry.
 """
-import os, sys, json, re, types, hashlib
+import os, sys, json, re, types, hashlib, runpy
 from functools import lru_cache
 from pathlib import Path
 from unittest.mock import patch
@@ -11,7 +11,8 @@ os.environ['PYTHONDONTWRITEBYTECODE']='1'
 sys.dont_write_bytecode=True
 SITE=Path(__file__).resolve().parents[1]
 ROOT=Path(sys.argv[1]).resolve()
-HARNESS=Path(os.environ['LATTICES_CAPTURE_HARNESS']).resolve()
+HARNESS=os.environ.get('LATTICES_CAPTURE_HARNESS')
+ONLY_THEME=os.environ.get('LATTICES_EXPORT_THEME')
 OUT=Path(os.environ.get('LATTICES_LAYOUT_OUTPUT',SITE/'content/desktop-layouts'))
 OUT.mkdir(parents=True,exist_ok=True)
 from PySide6.QtWidgets import (QWidget,QLabel,QAbstractButton,QCheckBox,QRadioButton,QComboBox,QLineEdit,QTextEdit,QPlainTextEdit,QAbstractSpinBox,QSlider,QScrollBar,QSplitterHandle,QProgressBar,QTabBar,QTableView,QListWidget,QScrollArea,QAbstractScrollArea,QFrame,QGroupBox,QApplication,QStyle,QStyleOptionButton,QStyleOptionComboBox,QStyleOptionFrame)
@@ -118,12 +119,54 @@ def styling(w,kind):
         if w.margin():result['padding']=f'{w.margin()}px'
     return result
 
-def vector(w):
+def finish_diafano_tree(node):
+    """Resolve legacy QSS declarations that leak into the serialized HTML."""
+    from widgets.edition_theme import DIAFANO, _COLORS, _parse_color, diafano_color
+    from widgets.theme_renderers import contrast_ratio, diafano_readable_ink
+    from PySide6.QtGui import QColor
+
+    style=node['style']
+    surface=QColor(DIAFANO['surface'])
+    for key in ('background','background-color'):
+        value=style.get(key,'transparent')
+        if not re.fullmatch(r'(?:#[\da-fA-F]{6}|rgba?\([^()]+\))',value):continue
+        fill=_parse_color(value)
+        if not fill.isValid() or not fill.alpha():continue
+        # Qt applies a palette to the real widget, even if the extracted rule
+        # still names an older graphite fill. Resolve that declaration before
+        # it goes to the browser, retaining native artwork and alpha.
+        if fill.valueF()<.45:
+            fill=diafano_color(fill,'background')
+            style[key]=color(fill)
+        if fill.alpha()==255:surface=fill
+    def border_color(match):
+        edge=_parse_color(match[0])
+        if not edge.isValid() or edge.valueF()>=.37:return match[0]
+        return color(diafano_color(edge,'border'))
+    for key,value in style.items():
+        if key=='border' or key in ('border-color','border-top','border-bottom','border-left','border-right'):
+            style[key]=_COLORS.sub(border_color,value)
+    ink=_parse_color(style['color'])
+    if ink.isValid() and ink.alpha() and contrast_ratio(ink,surface)<4.5:
+        if ink.hsvSaturationF()<.20 or not node['enabled']:
+            ink=diafano_color(ink,'text',not node['enabled'])
+        style['color']=color(diafano_readable_ink(ink,surface))
+    for child in node.get('children',()):
+        finish_diafano_tree(child)
+    for label in node.get('labels',()):
+        finish_diafano_tree(label)
+
+def vector(w, button_frame=False):
     """Retain only native vector paint operations; embedded raster is forbidden."""
     data=QByteArray();buf=QBuffer(data);buf.open(QIODevice.WriteOnly)
     svg=QSvgGenerator();svg.setOutputDevice(buf);svg.setSize(w.size());svg.setViewBox(w.rect())
     painter=QPainter(svg)
-    try:w.render(painter,QPoint(),QRegion(),QWidget.DrawWindowBackground)
+    try:
+        if button_frame:
+            option=QStyleOptionButton();w.initStyleOption(option)
+            w.style().drawControl(QStyle.CE_PushButton,option,painter,w)
+        else:
+            QWidget.render(w,painter,QPoint(),QRegion(),QWidget.DrawWindowBackground)
     finally:painter.end();buf.close()
     text=bytes(data).decode('utf-8')
     if '<image' in text:return None
@@ -174,6 +217,10 @@ def export_tree(root):
         node={'id':str(count[0]),'class':type(w).__name__,'name':w.objectName(),'x':w.x() if w is not root else 0,'y':w.y() if w is not root else 0,'width':w.width(),'height':w.height(),'enabled':w.isEnabled(),'kind':'box'}
         if isinstance(w,QLabel):
             node.update(kind='label',text=w.text(),rich=w.textFormat()==Qt.RichText or bool(re.search(r'<(?:p|b|span|br|html|div)\b',w.text())))
+            parent=w.parentWidget()
+            if parent and parent.parentWidget() and parent.parentWidget().objectName()=='SectionFrame':
+                if parent.parentWidget().layout().indexOf(parent)==0:
+                    node['width']=parent.width()-w.x()
             if not w.text() and not w.pixmap().isNull():
                 parent=w.parentWidget()
                 # MET validation marks are small SVG-derived status icons.
@@ -190,6 +237,16 @@ def export_tree(root):
             node.update(kind='check',radio=isinstance(w,QRadioButton),text=caption(w.text()),checked=w.isChecked())
         elif isinstance(w,QAbstractButton):
             node.update(kind='button',text=caption(w.text()),checked=w.isChecked(),checkable=w.isCheckable(),tip=w.toolTip(),accessible=w.accessibleName())
+            if type(w).__name__=='PillButton':
+                labels=[]
+                for label in w.findChildren(QLabel):
+                    if not label.isVisibleTo(w) or not label.text():continue
+                    point=label.mapTo(w,QPoint())
+                    labels.append(dict(kind='label',text=label.text(),style=styling(label,'label'),
+                                       enabled=label.isEnabled(),x=point.x(),y=point.y(),
+                                       width=label.width(),height=label.height()))
+                node['labels']=labels
+                node['accessible']=' · '.join(label['text'] for label in labels)
             if not w.icon().isNull():node['icon']=icon_vector(w)
             elif isinstance(w,QToolButton) and w.arrowType()!=Qt.NoArrow:node['icon']=arrow_vector(w)
         elif isinstance(w,QComboBox):node.update(kind='select',options=[w.itemText(i) for i in range(w.count())],value=w.currentIndex(),text=w.currentText())
@@ -217,7 +274,7 @@ def export_tree(root):
                 try:
                     w.setIcon(QIcon())
                     if arrow!=Qt.NoArrow:w.setArrowType(Qt.NoArrow)
-                    paint=vector(w)
+                    paint=vector(w,button_frame=w.property('role')=='recipeClear')
                 finally:
                     w.setIcon(icon)
                     if arrow!=Qt.NoArrow:w.setArrowType(arrow)
@@ -246,7 +303,7 @@ def export_tree(root):
         # Custom-painted native geometry is retained as SVG paths, not imagery.
         children=[c for c in w.children() if isinstance(c,QWidget) and not c.isWindow()]
         custom=type(w).__module__.startswith('widgets.') and 'paintEvent' in type(w).__dict__ and not isinstance(w,(QLabel,QAbstractButton,QComboBox,QAbstractScrollArea))
-        if custom:
+        if custom and node['kind']!='vector':
             shape=vector(w)
             if shape:
                 if children:node['chrome']=shape
@@ -261,8 +318,21 @@ def export_tree(root):
 
 def run(window,app,root,out):
     from PySide6.QtTest import QTest
+    hero_path=os.environ.get('LATTICES_HERO_OUTPUT')
+    if hero_path:
+        from PySide6.QtGui import QPixmap
+        window._set_legacy_mode(False,persist=False)
+        window.titleRightInfo._name_poll.stop()
+        window.titleRightInfo._name=''
+        window.titleRightInfo.refresh()
+        QTest.qWait(350)
+        image=QPixmap(2458,1640)
+        image.setDevicePixelRatio(2)
+        image.fill(Qt.transparent)
+        window.render(image)
+        if not image.save(hero_path):raise RuntimeError('Could not save the native Home capture')
     catalog=json.loads((SITE/'content/apps.json').read_text(encoding='utf-8'))
-    keys=set(sys.argv[3:])
+    keys=set(sys.argv[3:] if HARNESS else sys.argv[2:])
     for item in catalog['apps']:
         key=item['sourceKey']
         if keys and key not in keys:continue
@@ -284,21 +354,30 @@ def run(window,app,root,out):
         if key=='pyra_tab':
             # This bundled master defines the application's observation controls;
             # loading its vocabulary is normal startup, not loading an example.
-            target.load_excel_from_path(str(ROOT/'widgets/Resources/Pyra Master.xlsx'))
-            target.case_combo.setCurrentIndex(-1);app.processEvents()
+            master=ROOT/'widgets/Resources/Pyra Master.xlsx'
+            if master.exists():
+                target.load_excel_from_path(str(master))
+                target.case_combo.setCurrentIndex(-1);app.processEvents()
         sizes={}
         for size,delta in [('closed',0),('navigation',180),('information',218),('both',398)]:
             window.setFixedSize(1229-delta,820);QTest.qWait(80);app.processEvents()
             variants={}
-            for appearance,theme in [('original','imprimatura'),('void','tenebrismo'),('pentimento','pentimento')]:
+            for appearance,theme in [('diafano','diafano'),('original','imprimatura'),('void','tenebrismo'),('pentimento','pentimento')]:
+                if ONLY_THEME and theme!=ONLY_THEME:continue
                 window._set_global_appearance(appearance,persist=False);QTest.qWait(80);app.processEvents()
+                for _ in range(60):
+                    if target.isVisibleTo(window) and target.width()>=1159-delta and target.height()>=700:break
+                    QTest.qWait(50)
+                else:
+                    raise RuntimeError(f'Native workspace did not settle: {item["id"]}/{size}/{theme}')
                 tree,unsupported=export_tree(target)
+                if theme=='diafano':finish_diafano_tree(tree)
                 if os.environ.get('LATTICES_BUTTON_EVIDENCE') and size=='closed':
                     evidence=Path(os.environ['LATTICES_BUTTON_EVIDENCE']);evidence.mkdir(parents=True,exist_ok=True)
                     for button in target.findChildren(QAbstractButton):
                         if button.objectName() in ('plesseySpcPrimary','compile') and button.isVisibleTo(target):
                             button.grab().save(str(evidence/f'{item["id"]}-{theme}-{button.objectName()}.png'))
-                variants[theme]={'availableWidth':1159-delta,'width':target.width(),'height':target.height(),'tree':tree,'unsupported':unsupported}
+                variants[theme]={'availableWidth':1159-delta,'width':tree['width'],'height':tree['height'],'tree':tree,'unsupported':unsupported}
             sizes[size]=variants
         import inspect
         source=Path(inspect.getfile(type(target)))
@@ -308,16 +387,62 @@ def run(window,app,root,out):
             encoded=encoded.replace('"GAN4"','"RX-A"').replace('"GAN3"','"RX-B"')
         # Preserve the website's existing editorial punctuation in live copy.
         for before,after in [('Choose runs, wafers or measurement ranges', 'Choose runs, wafers, or measurement ranges'), ('Plot appearance, fits, axes and linked views', 'Plot appearance, fits, axes, and linked views'), ('Files, sessions and workspace', 'Files, sessions, and workspace'), ('Choose the search period, drives and folders.', 'Choose the search period, drives, and folders.'), ('Global calculation defaults, SPC detection rules and data source', 'Global calculation defaults, SPC detection rules, and data source'), ('reset chart exploration and plot again', 'reset chart exploration, and plot again')]:encoded=encoded.replace(before,after)
-        (OUT/(item['id']+'.json')).write_text(encoded,encoding='utf-8')
+        destination=OUT/(item['id']+'.json')
+        if ONLY_THEME and destination.exists():
+            existing=json.loads(destination.read_text(encoding='utf-8'))
+            current=json.loads(encoded)
+            layout=current['states']['initial']
+            for size,variants in existing['states']['initial'].items():
+                variants.update(layout[size])
+            existing.setdefault('appearanceSourceSHA256',{})[ONLY_THEME]=current['sourceSHA256']
+            encoded=json.dumps(existing,ensure_ascii=False,separators=(',',':'))
+        destination.write_text(encoded,encoding='utf-8')
         print('LAYOUT',item['id'],sum(len(v['unsupported']) for variants in sizes.values() for v in variants.values()),flush=True)
         window.setFixedSize(1229,820)
     print('LAYOUT EXPORT COMPLETE',flush=True)
     # Qt WebEngine teardown can crash after all files are safely written. End
     # only this isolated export process without invoking desktop cleanup hooks.
-    import ctypes
-    ctypes.windll.kernel32.TerminateProcess(ctypes.windll.kernel32.GetCurrentProcess(),0)
+    os._exit(0)
 
-module=types.ModuleType('scenes');module.run=run;sys.modules['scenes']=module
-sys.path.insert(0,str(HARNESS))
-runtime=(HARNESS/'capture_native.py').read_text(encoding='utf-8').replace('window.setFixedSize(1536,1024)','window.setFixedSize(1229,820)')
-exec(compile(runtime,str(HARNESS/'capture_native.py'),'exec'))
+if HARNESS:
+    harness=Path(HARNESS).resolve()
+    module=types.ModuleType('scenes');module.run=run;sys.modules['scenes']=module
+    sys.path.insert(0,str(harness))
+    runtime=(harness/'capture_native.py').read_text(encoding='utf-8').replace('window.setFixedSize(1536,1024)','window.setFixedSize(1229,820)')
+    exec(compile(runtime,str(harness/'capture_native.py'),'exec'))
+else:
+    import traceback
+    sys.path.insert(0,str(ROOT))
+    os.chdir(ROOT)
+    import application_code, developer_tools
+    from tools.release_runtime_audit_20261031 import isolated
+    from PySide6.QtTest import QTest
+    loop=QApplication.exec
+    def export_when_ready(app):
+        def export():
+            try:
+                window=next(w for w in app.topLevelWidgets() if hasattr(w,'stacked_widget'))
+                for _ in range(200):
+                    if window._init_done:break
+                    QTest.qWait(50)
+                if not window._init_done:raise RuntimeError('The native shell did not finish startup')
+                window.showNormal()
+                window.setFixedSize(1229,820)
+                window._set_global_appearance('diafano',persist=False)
+                run(window,app,ROOT,OUT)
+            except Exception:
+                traceback.print_exc()
+                app.exit(1)
+        QTimer.singleShot(0,export)
+        return loop()
+    with isolated() as (profile, stack):
+        os.environ['LATTICES_MANUFACTS_MODE']='offline'
+        os.environ['LATTICES_SETTINGS_DIRECTORY']=str(profile/'suite')
+        from widgets.lattices_preferences import lattices_settings
+        preferences=lattices_settings()
+        preferences.setValue('suite/appearance','diafano')
+        preferences.sync()
+        stack.enter_context(patch('widgets.sentry.diagnostic_service.DiagnosticService.tick',lambda self:None))
+        stack.enter_context(patch('widgets.sentry.drive_log.existing_windows_roots',return_value=[]))
+        stack.enter_context(patch.object(QApplication,'exec',export_when_ready))
+        runpy.run_path(str(ROOT/'Lattices.py'),run_name='__main__')

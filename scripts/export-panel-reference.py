@@ -1,15 +1,16 @@
 """Render current desktop panels and glyphs without opening processing apps."""
-import os,sys,json
+import hashlib,os,sys,json
 from pathlib import Path
 os.environ['QT_QPA_PLATFORM']='offscreen';sys.dont_write_bytecode=True
 site=Path.cwd();source=Path(sys.argv[1]).resolve();sys.path.insert(0,str(source));os.chdir(source)
 # Use the lightweight package initializer so grouped source paths are registered.
-import widgets
+import application_code
 from PySide6.QtCore import Qt,QPoint,QSize
 from PySide6.QtGui import QFont,QFontDatabase,QImage,QRegion,QFontInfo,QPalette
 from PySide6.QtWidgets import QApplication,QWidget,QVBoxLayout,QLabel
 from PySide6.QtSvg import QSvgRenderer
 from PIL import Image
+from widgets import home_widget
 from widgets.home_widget import HomeWidget,TITLES
 from widgets.application_info_panel import ApplicationInfoPanel,info_panel_colors
 from widgets.edition_theme import application_stylesheet,edition_name
@@ -21,8 +22,26 @@ app=QApplication([])
 for font in ('segoeui.ttf','seguisb.ttf','segoeuib.ttf','seguisym.ttf'):QFontDatabase.addApplicationFont('C:/Windows/Fonts/'+font)
 app.setFont(QFont('Segoe UI',9))
 out=site/'assets/native/panels';out.mkdir(parents=True,exist_ok=True)
-refs={};info_refs={}
-descriptions={app['sourceKey']:app['description'] for app in json.loads((site/'content/apps.json').read_text(encoding='utf-8'))['apps']}
+reference_file=site/'content/panel-reference.json'
+info_file=site/'content/info-reference.json'
+only=os.environ.get('LATTICES_EXPORT_THEME')
+refs=json.loads(reference_file.read_text(encoding='utf-8')) if only else {}
+info_refs=json.loads(info_file.read_text(encoding='utf-8')) if only else {}
+catalog=json.loads((site/'content/apps.json').read_text(encoding='utf-8'))['apps']
+descriptions={app['sourceKey']:app['description'] for app in catalog}
+public_previews={}
+for item in catalog:
+    preview=home_widget.PREVIEW_IMAGES[item['sourceKey']]
+    public_previews[preview]=[(str(site/capture['base']/'full.webp'),Path(capture['sourceFilename']).name)
+                             for capture in item['images'] if capture['theme']=='diafano']
+native_sequence=home_widget.discover_preview_sequence
+def preview_sequence(preview, appearance=None):
+    if (appearance or home_widget.current_appearance())=='diafano':
+        # Use the same reviewed capture as the public gallery.
+        frames=public_previews.get(preview,[])
+        return frames,frames[0][1] if frames else preview
+    return native_sequence(preview,appearance)
+home_widget.discover_preview_sequence=preview_sequence
 def raster(widget):
     for child in [widget,*widget.findChildren(QWidget)]:child.setAttribute(Qt.WA_UnderMouse,False)
     image=QImage(widget.width()*2,widget.height()*2,QImage.Format_RGBA8888)
@@ -34,7 +53,7 @@ def bounds(widget,host):
     return dict(x=point.x(),y=point.y(),width=widget.width(),height=widget.height())
 
 navigation=site/'assets/native/navigation';navigation.mkdir(exist_ok=True)
-for key,title in {**TITLES,'application-info':'Application Info','home':'Home','menu':'Hide'}.items():
+for key,title in ({} if only else {**TITLES,'application-info':'Application Info','home':'Home','menu':'Hide'}).items():
     body=GLYPHS[title]
     renderer=QSvgRenderer(('<svg xmlns="http://www.w3.org/2000/svg"><g id="glyph">'+body+'</g></svg>').encode())
     box=renderer.boundsOnElement('glyph');scale=GLYPH_EXTENT/max(box.width(),box.height());center=box.center()
@@ -42,10 +61,11 @@ for key,title in {**TITLES,'application-info':'Application Info','home':'Home','
          f'<g transform="translate(12 12) scale({scale}) translate({-center.x()} {-center.y()})" fill="none" stroke="currentColor" stroke-width="{STROKE_WIDTH/scale}" stroke-linecap="round" stroke-linejoin="round">'+body+'</g></svg>')
     (navigation/f'{key}.svg').write_text(svg,encoding='utf-8')
 
-for theme,appearance in (('imprimatura','original'),('tenebrismo','void'),('pentimento','pentimento')):
+for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tenebrismo','void'),('pentimento','pentimento')):
+    if only and theme!=only:continue
     app.setProperty('lattices_appearance',appearance);app.setProperty('lattices_pentimento',appearance=='pentimento')
     app.setStyleSheet(application_stylesheet())
-    appearance_icon(appearance).pixmap(QSize(128,128)).save(str(navigation/f'{theme}-suture.png'))
+    appearance_icon(appearance, theme=='diafano').pixmap(QSize(128,128)).save(str(navigation/f'{theme}-suture.png'))
     host=QWidget();host.setProperty('latticesEdition',edition_name());host.resize(240,820);layout=QVBoxLayout(host);layout.setContentsMargins(0,0,0,0);layout.setSpacing(0)
     colors=info_panel_colors(appearance=='pentimento')
     header=QLabel('Application Info',host);header.setFixedHeight(44)
@@ -94,6 +114,19 @@ for theme,appearance in (('imprimatura','original'),('tenebrismo','void'),('pent
             panel.hide()
         home.hide();home.deleteLater();parent.deleteLater();app.processEvents()
     host.deleteLater();app.processEvents()
-(site/'content/panel-reference.json').write_text(json.dumps(refs,indent=2)+'\n',encoding='utf-8')
-(site/'content/info-reference.json').write_text(json.dumps(info_refs,indent=2)+'\n',encoding='utf-8')
-print(f'Exported {len(refs)} native panels and all three Application Info drawers.',flush=True)
+reference_file.write_text(json.dumps(refs,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+info_file.write_text(json.dumps(info_refs,indent=2)+'\n',encoding='utf-8')
+if not only or only=='diafano':
+    motion_file=site/'content/panel-motion-manifest.json'
+    manifest=json.loads(motion_file.read_text(encoding='utf-8'))
+    for key in refs:
+        if not key.startswith('diafano-'):continue
+        path=out/f'{key}-motion.webp'
+        data=path.read_bytes()
+        with Image.open(path) as movie:
+            manifest[key]=dict(frames=movie.n_frames,duration_ms=1792,frame_ms=16,
+                               native_appearance='diafano',width=movie.width,height=movie.height,
+                               bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),
+                               baseline_phase_rmse=None)
+    motion_file.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
+print(f'Saved {len(refs)} native panels and {len(info_refs)} Application Info drawers.',flush=True)

@@ -1,9 +1,9 @@
-import {desktopWorkspace} from './desktop-workspace.js?v=202612-refresh';
-import {model,state,themes,setEdition,setTheme} from './state.js?v=20261017-tenebrismo-load';
+import {desktopWorkspace} from './desktop-workspace.js?v=20261223-diafano';
+import {model,state,modes,themes,setEdition,setTheme} from './state.js?v=20261223-diafano';
 import {appearanceMenu} from './appearance-menu.js';
 import {maintainApplicationAge} from './application-age.js?v=20261213-previews';
 import {notificationCentre} from './notification-centre.js?v=20261111-native-type';
-import {homeMarkup,homeMaterialMarkup,panelPosition} from './native-home.js?v=20261119-aligned-titles';
+import {homeMarkup,homeMaterialMarkup,panelPosition} from './native-home.js?v=20261223-diafano';
 import {createPanelCache} from './panel-cache.js';
 import {createPanelMovies} from './panel-movies.js?v=20261025-fluid-movies';
 import {layoutPanelText} from './panel-presentation.js?v=20261111-edge-zoom';
@@ -25,7 +25,7 @@ drawer.querySelector('[data-close-info]').addEventListener('click',()=>{info=fal
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const coarse=matchMedia('(hover: none), (pointer: coarse), (max-width:1100px)');
 const appFor=id=>model.apps.find(app=>app.id===id);
-const cache=createPanelCache(async key=>{const image=new Image();image.className='native-panel';image.alt='';image.src=`assets/native/panels/${key}.webp?v=20261114-previews`;await image.decode();return image;});
+const cache=createPanelCache(async key=>{const image=new Image();image.className='native-panel';image.alt='';image.src=`assets/native/panels/${key}.webp?v=${panels[key].assetVersion||'20261114-previews'}`;await image.decode();return image;});
 details.querySelector('.native-panel-motion').remove();
 const movies=createPanelMovies({
  allowed:()=>!reduced.matches&&!document.hidden,
@@ -124,19 +124,20 @@ const infoTints={
 function updateInfoTint(){
  const key=appFor(workspaces.active)?.sourceKey || 'home_tab';
  const tints=infoTints[key] || infoTints.home_tab;
- drawer.style.setProperty('--info-shade',state.theme==='tenebrismo'?'#BCC9CD':tints[state.theme==='pentimento'?1:0]);
+ if(state.theme==='diafano')drawer.style.removeProperty('--info-shade');
+ else drawer.style.setProperty('--info-shade',state.theme==='tenebrismo'?'#BCC9CD':tints[state.theme==='pentimento'?1:0]);
 }
 function applyEdition(){
  if(controller.mode!==state.mode)workspaces.close();
  closeDetails();movies.clear();lastWarmed='';controller.theme=state.theme;controller.mode=state.mode;
- const modeName=state.mode==='legacy'?'Legacy':'Pentimento',themeName=themes[state.theme];
- shell.dataset.theme=state.theme;shell.dataset.mode=state.mode;updateInfoTint();
- shell.setAttribute('aria-label',`${modeName}, ${themeName} theme, LATTICES application`);
+ const {name:modeName,range}=modes[state.mode],themeName=themes[state.theme];
+ shell.dataset.theme=state.theme;shell.dataset.mode=state.mode;details.dataset.theme=state.theme;updateInfoTint();
+ shell.setAttribute('aria-label',`${modeName} edition, ${themeName} theme, LATTICES application`);
  stateBox.dataset.edition=state.mode;
- stateBox.querySelector('[data-mode-label]').innerHTML=nativeText(modeName,{width:state.mode==='legacy'?50:84,height:24,size:11,weight:500,letterSpacing:.66,family:'Geist'});
- shell.querySelector('[data-mode-range]').innerHTML=nativeText(state.mode==='legacy'?'I–IV':'V–VI',{width:42,height:23,size:11,weight:600,align:'center'});
+ stateBox.querySelector('[data-mode-label]').innerHTML=nativeText(modeName,{width:state.mode==='legacy'?50:84,height:24,size:11,weight:500,letterSpacing:.66,family:'Segoe UI'});
+ shell.querySelector('[data-mode-range]').innerHTML=nativeText(range,{width:42,height:23,size:11,weight:600,align:'center'});
  shell.querySelector('[data-mode-name]').innerHTML=nativeText(modeName,{width:65,height:30,size:11,weight:600,align:'center'});
- shell.querySelector('[data-cycle-mode]').setAttribute('aria-label',`Switch to ${state.mode==='legacy'?'Pentimento':'Legacy'} mode`);
+ shell.querySelector('[data-cycle-mode]').setAttribute('aria-label',`Switch to ${modes[state.mode==='legacy'?'pentimento':'legacy'].name} edition`);
 
  shell.querySelectorAll('[data-theme-choice]').forEach(button=>button.setAttribute('aria-checked',String(button.dataset.themeChoice===state.theme)));
  shell.querySelector('[data-toggle-theme]').setAttribute('aria-label',`Global appearance: ${themeName}`);

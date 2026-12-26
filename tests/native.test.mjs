@@ -33,11 +33,16 @@ test('All explicitly mapped captures decode, preserve composition and have no mi
   for(const capture of app.images){
    assert.ok(!names.has(capture.sourceFilename),capture.sourceFilename);
    names.add(capture.sourceFilename);
-   assert.match(capture.sourceFilename,/^(original|void|pentimento)\/[a-z0-9_]+\.webp$/);
+   assert.match(capture.sourceFilename,/^(diafano|original|void|pentimento)\/[a-z0-9_]+\.webp$/);
    assert.ok(!/empty|homepage/i.test(capture.sourceFilename));
    assert.match(capture.sha256,/^[a-f0-9]{64}$/);
-   assert.ok(capture.width>=3072&&capture.height>=2048,`High-resolution capture: ${capture.sourceFilename}`);
-   assert.ok(Math.abs(capture.width/capture.height-1.5)<.005,`Full-window framing: ${capture.sourceFilename}`);
+   if(capture.theme==='diafano'){
+    assert.match(capture.sourceSha256,/^[a-f0-9]{64}$/);
+    assert.ok(capture.width>=1200&&capture.height>=750,`Native display capture: ${capture.sourceFilename}`);
+   }else{
+    assert.ok(capture.width>=3072&&capture.height>=2048,`High-resolution capture: ${capture.sourceFilename}`);
+    assert.ok(Math.abs(capture.width/capture.height-1.5)<.005,`Full-window framing: ${capture.sourceFilename}`);
+   }
    assert.equal(createHash('sha256').update(await fs.readFile(`${capture.base}/full.webp`)).digest('hex'),capture.sha256,`HD master identity: ${capture.sourceFilename}`);
    for(const {src,width} of [...capture.sources,{src:`${capture.base}/full.webp`,width:capture.width}]){
     const meta=await sharp(src).metadata();
@@ -72,7 +77,7 @@ test('Built page links resolve under a Pages subpath as well as the custom domai
  assert.deepEqual([width,height],[1200,630]);
  assert.match(html,/property="og:image:width" content="1200"/);
  assert.match(html,/property="og:image:height" content="630"/);
- assert.match(html,/property="og:image:alt" content="Lattices logo and wordmark beside the Pentimento Home window"/);
+ assert.match(html,/property="og:image:alt" content="Lattices logo and wordmark beside the Diafano Home window"/);
  assert.doesNotMatch(html.match(/<head>[\s\S]*?<\/head>/)[0],/engineering applications/i);
  assert.doesNotMatch(html,/C:[\\/]|<canvas|<iframe|experience\.js|image-viewer\.js|three years|I built|WebGL/i);
  assert.match(html,/Built against inefficiency\./);
@@ -94,10 +99,10 @@ test('Mode and theme switch independently; captures follow theme and blocked sto
   assert.equal(vm.runInContext('state.mode',context),mode,'Theme must preserve mode');
   assert.ok(vm.runInContext('model.apps.every(app=>themedCaptures(app).length>0&&themedCaptures(app).every(c=>c.theme===state.theme))',context));
  }
- assert.equal(events.length,4);
+ assert.equal(events.length,5);
  const count=events.length;vm.runInContext("setEdition('pentimento');setTheme('pentimento')",context);assert.equal(events.length,count);
  assert.equal(html.split('class="product-state"').length-1,1);
- assert.match(html,/data-theme="tenebrismo" data-mode="pentimento"/);
+ assert.match(html,/data-theme="diafano" data-mode="pentimento"/);
 });
 
 test('Native panel cache coalesces first decode, reuses ready imagery and evicts old entries',async()=>{
@@ -142,7 +147,7 @@ test('Autoplay pauses for visibility, interaction, loading, modal and reduced mo
 
 test('Every native panel geometry keeps its source cards accessible and aligned',async()=>{
  const references=JSON.parse(await fs.readFile('content/home-layouts.json','utf8'));
- assert.equal(Object.keys(references).length,24);
+ assert.equal(Object.keys(references).length,model.themes.length*model.modes.length*4);
  for(const [key,ref] of Object.entries(references)){
   const [,mode]=key.split('-');
   const expected=model.expeditions.filter(e=>e.mode===mode).flatMap(e=>e.apps).map(id=>model.apps.find(a=>a.id===id).sourceKey);
@@ -175,7 +180,10 @@ test('Native details assets match all available tools and retain readable, bound
    const motion=await sharp(`assets/native/panels/${key}-motion.webp`,{animated:true}).metadata();
    const motionManifest=JSON.parse(await fs.readFile('content/panel-motion-manifest.json','utf8'));
    assert.equal(motion.pages||1,motionManifest[key].frames);
-   if(!motionManifest[key].preserved_discrete_or_static&&!motionManifest[key].coalesced_native_frames){
+   if(motionManifest[key].native_appearance){
+    assert.ok((motion.pages||1)<=112);
+    assert.ok(!motion.delay||motion.delay.every(time=>time%16===0));
+   }else if(!motionManifest[key].preserved_discrete_or_static&&!motionManifest[key].coalesced_native_frames){
     assert.equal(motion.pages,112);assert.ok(motion.delay.every(delay=>delay===16));
    }
    if(motion.delay)assert.equal(motion.delay.reduce((sum,time)=>sum+time,0),1792);
@@ -235,7 +243,7 @@ test('Thinking graphics use one coordinated motion controller and native windows
 test('Requested gallery emphasis, exact supporting copy and theme-free captions survive the build',()=>{
  assert.deepEqual(model.apps.filter(app=>app.featured).map(app=>app.id),['topotracer','gan-met-compiler','gan-temp-diagnoser','aix-dt-assistant','metria-spc','data-lens','manufacts','aix-recipe-analyzer']);
  const analyzer=model.apps.find(app=>app.id==='aix-recipe-analyzer');
- for(const capture of analyzer.images) {
+ for(const capture of analyzer.images.filter(capture=>capture.theme!=='diafano')) {
   assert.deepEqual([capture.width,capture.height],[3075,2050],capture.base);
  }
  assert.match(html,/A coherent system of tools for analysis, diagnosis, automation, and engineering workflows\./);
@@ -243,21 +251,27 @@ test('Requested gallery emphasis, exact supporting copy and theme-free captions 
  assert.doesNotMatch(html,/data-shell=|app-workspace|shellPath/);
 });
 
-test('All 21 apps have complete, separate sequences for all three appearances',()=>{
+test('All 21 apps have a Diafano sequence and preserve their three original sequences',()=>{
  assert.equal(model.apps.length,21);
- assert.deepEqual(model.themes.map(t=>t.name),['Imprimatura','Tenebrismo','Pentimento']);
- assert.equal(model.defaultTheme,'tenebrismo');
+ assert.deepEqual(model.themes.map(t=>t.name),['Diafano','Imprimatura','Tenebrismo','Pentimento']);
+ assert.equal(model.defaultTheme,'diafano');
  assert.equal(model.previewDisplayWidth,1920);
- assert.equal(model.apps.reduce((n,a)=>n+a.images.length,0),279);
+ assert.equal(model.apps.flatMap(a=>a.images).filter(image=>image.theme!=='diafano').length,279);
+ assert.equal(model.apps.flatMap(a=>a.images).filter(image=>image.theme==='diafano').length,81);
+ assert.equal(model.apps.find(a=>a.id==='lt-zone-assistant').images.filter(image=>image.theme==='diafano').length,3);
+ assert.equal(model.apps.find(a=>a.id==='anko-helper').images.filter(image=>image.theme==='diafano').length,3);
+ assert.deepEqual(model.apps.find(a=>a.id==='lt-report-compiler').memberships,['monolith']);
+ const previousThemes=model.themes.filter(theme=>theme.id!=='diafano');
  const expeditionSixCounts=new Map([
   ['gan-met-compiler',6], ['metria-spc',9], ['aperture-spc',8],
   ['data-lens',11], ['telemetry',9], ['manufacts',14], ['aix-recipe-analyzer',3],
  ]);
  for(const app of model.apps){
-  const counts=model.themes.map(t=>app.images.filter(image=>image.theme===t.id).length);
+  assert.ok(app.images.some(image=>image.theme==='diafano'),app.name);
+  const counts=previousThemes.map(t=>app.images.filter(image=>image.theme===t.id).length);
   assert.ok(counts[0]>0,app.name);assert.ok(counts.every(n=>n===counts[0]),app.name);
   if(expeditionSixCounts.has(app.id)) assert.equal(counts[0],expeditionSixCounts.get(app.id),app.name);
-  const captions=model.themes.map(({id})=>app.images.filter(image=>image.theme===id).map(image=>image.caption));
+  const captions=previousThemes.map(({id})=>app.images.filter(image=>image.theme===id).map(image=>image.caption));
   for(const captionSequence of captions.slice(1)) assert.deepEqual(captionSequence,captions[0],app.name);
   for(const {id} of model.themes){
    const captures=app.images.filter(image=>image.theme===id);
@@ -272,7 +286,7 @@ test('All 21 apps have complete, separate sequences for all three appearances',(
  ];
  for(const [id,views] of reportGalleries){
   const app=model.apps.find(candidate=>candidate.id===id);
-  for(const theme of model.themes){
+  for(const theme of previousThemes){
    const captures=app.images.filter(image=>image.theme===theme.id);
    views.forEach((view,index)=>{
     assert.ok(captures[index+2].caption.endsWith(view+' (demonstration data)'),view);
@@ -281,7 +295,7 @@ test('All 21 apps have complete, separate sequences for all three appearances',(
  }
  for(const id of ['metria-spc','aperture-spc','data-lens','telemetry','manufacts']){
   const app=model.apps.find(candidate=>candidate.id===id);
-  for(const theme of model.themes){
+  for(const theme of previousThemes){
    const captures=app.images.filter(image=>image.theme===theme.id);
    const moonstone=captures.findIndex(image=>image.caption.endsWith('(Moonstone)'));
    assert.ok(moonstone>=0,id);
@@ -293,17 +307,27 @@ test('All 21 apps have complete, separate sequences for all three appearances',(
  assert.match(html,/id="app-manufacts"/);
 });
 
-test('Every new page load starts in Tenebrismo regardless of old saved appearance',async()=>{
+test('Every new page load starts in Diafano regardless of old saved appearance',async()=>{
  const source=(await fs.readFile('state.js','utf8')).replaceAll('export ','');
  for(const stored of ['origin','original','void','pentimento','imprimatura','tenebrismo','invalid','constructor',null]){
   const values={'lattices-theme':stored,'lattices-mode':'legacy'};
   const context={JSON,CustomEvent:class{constructor(name,options){this.detail=options.detail;}},localStorage:{getItem:key=>values[key],setItem:(key,value)=>values[key]=value},document:{querySelector:()=>({textContent:JSON.stringify(model)}),querySelectorAll:()=>[],dispatchEvent(){}}};
   vm.createContext(context);vm.runInContext(source,context);
-  assert.equal(vm.runInContext('state.theme',context),'tenebrismo',stored);
+  assert.equal(vm.runInContext('state.theme',context),'diafano',stored);
   assert.equal(vm.runInContext('state.mode',context),'legacy');
   vm.runInContext("setTheme('pentimento')",context);assert.equal(vm.runInContext('state.theme',context),'pentimento');assert.equal(values['lattices-theme'],stored);
-  const reload={...context};vm.createContext(reload);vm.runInContext(source,reload);assert.equal(vm.runInContext('state.theme',reload),'tenebrismo');
+  const reload={...context};vm.createContext(reload);vm.runInContext(source,reload);assert.equal(vm.runInContext('state.theme',reload),'diafano');
  }
+});
+
+test('GNX shares the gallery without requiring Lattices edition controls',async()=>{
+ const dashboard=await fs.readFile('gnx/index.html','utf8');
+ const data=dashboard.match(/<script type="application\/json" id="lattices-data">([^<]+)<\/script>/)?.[1];
+ assert.ok(data);
+ const context=vm.createContext({document:{querySelector:()=>({textContent:data}),querySelectorAll:()=>[]}});
+ vm.runInContext((await fs.readFile('state.js','utf8')).replaceAll('export ',''),context);
+ assert.equal(vm.runInContext('state.theme',context),JSON.parse(data).defaultTheme);
+ assert.ok(vm.runInContext('themedCaptures(model.apps[0]).length',context)>1);
 });
 
 test('Age uses local calendar anniversaries, leap years and years/months only',async()=>{
@@ -359,18 +383,19 @@ test('Appearance menu stays open after click, supports arrows/Escape, and closes
  const listeners={};const choices=[];let focused;
  const node=()=>({hidden:true,attrs:{},handlers:{},setAttribute(k,v){this.attrs[k]=v;},getAttribute(k){return this.attrs[k];},addEventListener(k,v){this.handlers[k]=v;},focus(){focused=this;document.activeElement=this;}});
  const trigger=node(),menu=node(),items=model.themes.map(t=>Object.assign(node(),{dataset:{themeChoice:t.id},closest:()=>items.find(i=>i.dataset.themeChoice===t.id)}));
- items[1].attrs['aria-checked']='true';menu.querySelectorAll=()=>items;
+ items[0].attrs['aria-checked']='true';menu.querySelectorAll=()=>items;
  const shell=Object.assign(node(),{querySelector:selector=>selector==='[data-toggle-theme]'?trigger:menu});
  const prior=globalThis.document;
  globalThis.document={addEventListener:(name,fn)=>listeners[name]=fn};
  try{
   appearanceMenu(shell,value=>choices.push(value));
-  trigger.handlers.click();assert.equal(menu.hidden,false);assert.equal(focused,items[1]);assert.equal(trigger.attrs['aria-expanded'],'true');
+  trigger.handlers.click();assert.equal(menu.hidden,false);assert.equal(focused,items[0]);assert.equal(trigger.attrs['aria-expanded'],'true');
   const key=value=>menu.handlers.keydown({key:value,preventDefault(){},stopPropagation(){}});
-  key('ArrowDown');assert.equal(focused,items[2]);key('ArrowDown');assert.equal(focused,items[0]);
-  key('End');assert.equal(focused,items[2]);key('Home');assert.equal(focused,items[0]);
+  key('ArrowDown');assert.equal(focused,items[1]);key('ArrowUp');assert.equal(focused,items[0]);
+  key('End');assert.equal(focused,items.at(-1));key('ArrowDown');assert.equal(focused,items[0]);
+  key('End');key('Home');assert.equal(focused,items[0]);
   key('Escape');assert.equal(menu.hidden,true);assert.equal(focused,trigger);
-  trigger.handlers.click();menu.handlers.click({target:items[0]});assert.deepEqual(choices,['imprimatura']);assert.equal(menu.hidden,true);
+  trigger.handlers.click();menu.handlers.click({target:items[1]});assert.deepEqual(choices,['imprimatura']);assert.equal(menu.hidden,true);
   trigger.handlers.click();listeners.pointerdown({target:{closest:()=>null}});assert.equal(menu.hidden,true);
   trigger.handlers.click();key('Tab');assert.equal(menu.hidden,true);
  }finally{globalThis.document=prior;}

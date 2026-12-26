@@ -73,6 +73,14 @@ test('Every mapped movie has audited bytes, retained dimensions and matching nat
   assert.equal(createHash('sha256').update(bytes).digest('hex'),entry.sha256,key);
   assert.equal(bytes.length,entry.bytes);assert.equal(entry.width,refs[key].motion.width*2);
   assert.equal(entry.height,refs[key].motion.height*2);
+  if(entry.native_appearance==='diafano'){
+   const motion=await sharp(bytes,{animated:true}).metadata();
+   assert.equal(motion.pages||1,entry.frames);
+   assert.equal(entry.baseline_phase_rmse,null);
+   assert.equal(entry.duration_ms,1792);
+   assert.ok(!motion.delay||motion.delay.every(time=>time%entry.frame_ms===0));
+   continue;
+  }
   if(entry.coalesced_native_frames){
    assert.ok(key.endsWith('-aix_recipe_tab'));
    assert.equal(entry.baseline_phase_rmse,null);
@@ -93,5 +101,5 @@ test('Every mapped movie has audited bytes, retained dimensions and matching nat
   if(entry.preserved_discrete_or_static){preserved++;assert.ok(entry.baseline_phase_rmse.every(value=>value===0));}
   else{dense++;assert.equal(entry.frames,112);assert.equal(entry.frame_ms,16);}
  }
- assert.equal(dense,72);assert.equal(preserved,12);
+ assert.equal(dense,69);assert.equal(preserved,12);
 });

@@ -44,7 +44,10 @@ export function nodeMarkup(node,prefix='desktop'){
  const inactive=' aria-disabled="true" tabindex="-1"';
  switch(node.kind){
   case 'label':return `<div ${attrs}><span class="desktop-label-content">${node.rich?rich(node.text):label}</span></div>`;
-  case 'button':return `<button type="button" ${attrs}${inactive} aria-label="${escape(node.text||node.accessible||node.tip)}">${chrome}${icon}<span class="desktop-button-label">${label}</span></button>`;
+  case 'button':{
+   const captions=node.labels?.map(item=>`<span class="desktop-button-label desktop-button-caption" style="${escape(css(item))}">${escape(item.text)}</span>`).join('');
+   return `<button type="button" ${attrs}${inactive} aria-label="${escape(node.text||node.accessible||node.tip)}">${chrome}${icon}${captions??`<span class="desktop-button-label">${label}</span>`}</button>`;
+  }
   case 'select':return `<div ${attrs} role="combobox" aria-expanded="false" aria-disabled="true" aria-label="${escape(node.text)}">${chrome}<span${nativeText}>${label}</span>${chrome?'':'<i class="desktop-chevron" aria-hidden="true"></i>'}</div>`;
   case 'check':return `<label ${attrs}>${chrome}${chrome?'':`<input type="${node.radio?'radio':'checkbox'}" ${node.checked?'checked':''} disabled>`}<span${nativeText}>${label}</span></label>`;
   case 'input':return `<input ${attrs} value="${label}" placeholder="${escape(node.placeholder)}" readonly tabindex="-1" aria-label="${escape(node.placeholder||node.name||'Desktop input')}">`;
@@ -86,7 +89,7 @@ export function desktopWorkspace(shell,model){
   const variants=Object.values(cache.get(active).states.initial).map(size=>size[theme]).filter(v=>v!==lastVariant);
   function next(deadline){
    warmHandle=null;
-   if(warmScope!==scope||!active||active+'-'+(shell.dataset.theme||'tenebrismo')!==scope)return;
+   if(warmScope!==scope||!active||active+'-'+(shell.dataset.theme||model.defaultTheme)!==scope)return;
    if(deadline.timeRemaining()>=8&&!shell.classList?.contains('panels-moving'))views.get(scope,variants.shift());
    if(variants.length)warmHandle=requestIdleCallback(next);
   }
@@ -94,7 +97,7 @@ export function desktopWorkspace(shell,model){
  }
  function draw(){
   if(!active||!cache.has(active))return;
-  const theme=shell.dataset.theme||'tenebrismo',variant=layoutVariant(cache.get(active),theme,parent.clientWidth);
+  const theme=shell.dataset.theme||model.defaultTheme,variant=layoutVariant(cache.get(active),theme,parent.clientWidth);
   if(lastVariant===variant)return;
   lastVariant=variant;container.replaceChildren(views.get(active+'-'+theme,variant));
   container.setAttribute('aria-label',model.apps.find(a=>a.id===active).name+' — desktop layout');
@@ -110,7 +113,7 @@ export function desktopWorkspace(shell,model){
   container.hidden=false;container.innerHTML='';shell.querySelector('.app-home').classList.add('workspace-open');shell.querySelector('[data-home]').removeAttribute('aria-current');
   shell.querySelectorAll('[data-locate-app]').forEach(b=>{if(b.dataset.locateApp===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(!cache.has(id)){
-   try{const response=await fetch(`content/desktop-layouts/${id}.json?v=202612-refresh`);if(!response.ok)throw Error('Layout unavailable');cache.set(id,await response.json());}
+   try{const response=await fetch(`content/desktop-layouts/${id}.json?v=20261223-diafano`);if(!response.ok)throw Error('Layout unavailable');cache.set(id,await response.json());}
    catch{if(active===id&&request===token){const status=document.createElement('p');status.className='desktop-load-error';status.textContent='The desktop layout could not load. Select the application again to retry.';container.append(status);}return;}
   }
   if(active===id&&request===token)draw();
