@@ -2,6 +2,9 @@
 .product-stage{width:min(calc(100% - 2*var(--gutter)),1240px);margin-inline:auto;position:relative;container-type:inline-size;container-name:product;isolation:isolate}
 .product-environment{position:absolute;left:50%;top:0;width:calc(100vw - clamp(32px,6vw,140px));max-width:none;height:calc(100% + 96px);z-index:0;pointer-events:none;transform:translateX(-50%);border:0;border-radius:0;background:radial-gradient(ellipse 54% 64% at 50% 65%,#cadbe6aa 0%,#e0e4e888 52%,transparent 90%);box-shadow:none;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 68%,rgba(0,0,0,.9) 80%,rgba(0,0,0,.58) 90%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 68%,rgba(0,0,0,.9) 80%,rgba(0,0,0,.58) 90%,transparent 100%)}
 .product-environment i{position:absolute;inset:0;background:linear-gradient(180deg,var(--surface) 0%,transparent 24%)}
+@media (width>1100px) and (hover:hover) and (pointer:fine){
+ .lattices-site .product-environment{width:calc((100vw - clamp(32px,6vw,140px)) / var(--page-zoom,1))}
+}
 .product-environment:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 48% 30% at 50% 86%,#687a861f,transparent 76%)}
 .product-environment .origin-atmosphere{display:none}
 .product-duet{position:relative;z-index:1;isolation:isolate;user-select:none;width:100%;margin-top:28px;perspective:2200px;transform:translate3d(var(--hero-shift-x,0px),var(--hero-shift-y,0px),0) rotateX(var(--hero-rotate-x,0deg)) rotateY(var(--hero-rotate-y,0deg));transition:none}
@@ -34,6 +37,9 @@
 .app-status>span:first-child{transform:translateX(var(--panel-shift));transition:transform 240ms cubic-bezier(.215,.61,.355,1)}
 .module-details{position:fixed;z-index:40;width:372px;height:565px;border-radius:14px;overflow:hidden;box-shadow:var(--popup-shadow);color:var(--text);font:13px "Segoe UI",sans-serif;isolation:isolate}.module-details-scroll{height:100%;overflow:auto;scrollbar-width:none;overscroll-behavior:contain}.module-details-body{position:relative;width:100%;height:565px}.native-panel{width:100%;height:100%;max-width:none}.native-panel-motion{border-radius:12px;position:absolute;max-width:none;pointer-events:none}.module-details [data-close-details]{position:absolute;right:8px;top:8px;display:grid;place-items:center;width:28px;height:28px;padding:0;background:#17151cee;border:1px solid #81746988;border-radius:5px;color:#e5e8ec;opacity:0;transition:opacity 120ms}.module-details:hover [data-close-details],.module-details:focus-within [data-close-details]{opacity:1}
 .home-material{position:absolute;left:66px;top:49px;width:1161px;height:750px;overflow:hidden;pointer-events:none}
+.home-epi{position:absolute;right:22px;bottom:6px;width:145px;height:139px;pointer-events:none}
+.app-home:has(.home-scroll[data-home-overflow=true])+.home-epi{right:32px}
+.app-home.workspace-open+.home-epi{display:none}
 .home-wafer{position:absolute;max-width:none;opacity:.94;animation:native-wafer-rotation 120s linear infinite paused}
 .product-duet[data-wafer-dragging] .home-wafer{animation-play-state:paused}.product-duet[data-wafer-dragging] .home-scroll{cursor:grabbing}
 .home-light{opacity:calc(.85 + var(--presence)*.15);position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none}

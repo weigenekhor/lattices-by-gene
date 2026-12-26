@@ -1,5 +1,5 @@
-# Mobile hero assets
+# Native hero assets
 
-The mobile hero shows the full LATTICES Home preview in Diafano appearance and Pentimento edition, with both drawers closed. The 2458 × 1640 asset is the high-density capture of the browser preview rendered from the native Home layers. The 1229 × 820 asset is its half-resolution version. Both use WebP quality 94.
+The mobile hero is a Windows Qt capture of the current LATTICES Home in Diafano appearance and Pentimento edition, with both drawers closed. It was captured at 125% workstation scaling with a 2458 × 1640 raster. The 1229 × 820 file is its half-resolution version. Both use WebP quality 96.
 
-These images serve the mobile and tablet hero. The interactive desktop hero uses the same native Home layers with live text. When updating the stills, capture the entire browser preview window at its 1229 × 820 logical size.
+The interactive desktop hero keeps live text and the existing native Home layers. Its Epi stills are transparent captures of the desktop Home widget in Diafano and the dark appearance. Capture from an isolated profile at a 1229 × 820 logical window size when refreshing these assets.
