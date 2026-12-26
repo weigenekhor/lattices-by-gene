@@ -1281,40 +1281,37 @@
     "preserved_discrete_or_static": false
   },
   "imprimatura-pentimento-aix_recipe_tab": {
-    "frames": 86,
-    "duration_ms": 1792,
-    "frame_ms": null,
+    "frames": 109,
+    "duration_ms": 2128,
+    "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 390434,
-    "sha256": "6f5d573e02827d2962a18c2d72bd93b2dd02e082cf350f6049963cea0958c41b",
-    "preserved_discrete_or_static": false,
-    "baseline_phase_rmse": null,
-    "coalesced_native_frames": true
+    "bytes": 147330,
+    "sha256": "7205f800d4ebc99485b302d9336b5197e418590c257417171d0d27e726d5adf0",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-aix_recipe_tab": {
-    "frames": 86,
-    "duration_ms": 1792,
-    "frame_ms": null,
+    "frames": 107,
+    "duration_ms": 2128,
+    "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 381340,
-    "sha256": "8892bdb1613b46c15bdb19423e658286acf295232163b440fc40e612186825d5",
-    "preserved_discrete_or_static": false,
-    "baseline_phase_rmse": null,
-    "coalesced_native_frames": true
+    "bytes": 136670,
+    "sha256": "322d5938251dfdbe40585cc856787524f47bc774e55e1a70e1985ce5aeb1dea9",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-aix_recipe_tab": {
-    "frames": 86,
-    "duration_ms": 1792,
-    "frame_ms": null,
+    "frames": 108,
+    "duration_ms": 2128,
+    "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 393208,
-    "sha256": "2be65adb190c4821cfb71224a210a6055a842d87c3513aec213efe6a93b120e4",
-    "preserved_discrete_or_static": false,
-    "baseline_phase_rmse": null,
-    "coalesced_native_frames": true
+    "bytes": 147894,
+    "sha256": "be0059f355c3117ffd6cfd6d32ea21171f7c018ab8f4430f042d0ac5a6c6ce90",
+    "baseline_phase_rmse": null
   },
   "diafano-legacy-parser_tab": {
     "frames": 112,
@@ -1614,14 +1611,14 @@
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-aix_recipe_tab": {
-    "frames": 85,
-    "duration_ms": 1792,
+    "frames": 105,
+    "duration_ms": 2128,
     "frame_ms": 16,
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 411094,
-    "sha256": "fcba42213e4b87e273e84e9806a37bbe568d8c0633cc23fe23971f6b5fd6d890",
+    "bytes": 159068,
+    "sha256": "7482b23f5a0b13bba64e6b4210dd7bb719d573cc7000c85db6af279ec05e19ec",
     "baseline_phase_rmse": null
   }
 }

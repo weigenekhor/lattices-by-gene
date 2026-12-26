@@ -56,7 +56,7 @@ test('Failure can retry; reduced motion and hidden documents never attach a movi
 test('Hero keeps geometry, low-motion fallback, visibility cleanup and current asset URL',async()=>{
  const source=await fs.readFile('native-shell.js','utf8');
  assert.match(source,/allowed:\(\)=>!reduced.matches&&!document.hidden/);
- assert.match(source,/motion.webp\?v=20261025-fluid-movies/);
+ assert.match(source,/motion\.webp\?v=\$\{panels\[key\]\.motionVersion\|\|'20261025-fluid-movies'\}/);
  assert.match(source,/movies.show\(key,\{left:`\$\{ref.motion.x\/372\*100\}%`/);
  assert.match(source,/if\(document.hidden\)\{closeDetails\(\);movies.clear\(\);\}/);
  assert.match(source,/reduced.addEventListener\('change',\(\)=>\{closeDetails\(\);movies.clear\(\);\}\)/);
@@ -73,22 +73,24 @@ test('Every mapped movie has audited bytes, retained dimensions and matching nat
   assert.equal(createHash('sha256').update(bytes).digest('hex'),entry.sha256,key);
   assert.equal(bytes.length,entry.bytes);assert.equal(entry.width,refs[key].motion.width*2);
   assert.equal(entry.height,refs[key].motion.height*2);
+  if(key.endsWith('-aix_recipe_tab')){
+   assert.equal(refs[key].motionVersion,entry.sha256.slice(0,12));
+   assert.equal(entry.baseline_phase_rmse,null);
+   assert.equal(entry.frame_ms,16);
+   assert.equal(entry.duration_ms,2128);
+   const motion=await sharp(bytes,{animated:true}).metadata();
+   assert.equal(motion.pages,entry.frames);
+   assert.ok(motion.pages>1&&motion.pages<=entry.duration_ms/entry.frame_ms);
+   assert.ok(motion.delay.every(time=>time>0&&time%entry.frame_ms===0));
+   assert.equal(motion.delay.reduce((sum,time)=>sum+time,0),entry.duration_ms);
+   continue;
+  }
   if(entry.native_appearance==='diafano'){
    const motion=await sharp(bytes,{animated:true}).metadata();
    assert.equal(motion.pages||1,entry.frames);
    assert.equal(entry.baseline_phase_rmse,null);
    assert.equal(entry.duration_ms,1792);
    assert.ok(!motion.delay||motion.delay.every(time=>time%entry.frame_ms===0));
-   continue;
-  }
-  if(entry.coalesced_native_frames){
-   assert.ok(key.endsWith('-aix_recipe_tab'));
-   assert.equal(entry.baseline_phase_rmse,null);
-   const motion=await sharp(bytes,{animated:true}).metadata();
-   assert.equal(motion.pages,entry.frames);
-   assert.ok(motion.pages>1&&motion.pages<112);
-   assert.ok(motion.delay.every(time=>time%16===0));
-   assert.equal(motion.delay.reduce((sum,time)=>sum+time,0),1792);
    continue;
   }
   if(key.endsWith('-manufacts_tab')){

@@ -1,11 +1,12 @@
-"""Sample the unchanged desktop motion painter more densely; export only movies.
+"""Export desktop hover motion and the Recipe Analyzer's matching still.
 
 Usage: python scripts/export-panel-motion.py <desktop-source> <output-folder>
-Optional --key limits a preflight to one panel. Desktop source stays read-only.
+Repeat --key to limit the export to specific panels. Desktop source stays read-only.
 """
 import argparse
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import sys
@@ -14,7 +15,7 @@ import time
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('source', type=Path)
 parser.add_argument('output', type=Path)
-parser.add_argument('--key')
+parser.add_argument('--key', action='append')
 args = parser.parse_args()
 site = Path(__file__).resolve().parents[1]
 source = args.source.resolve()
@@ -28,7 +29,7 @@ from PySide6.QtGui import QFont, QFontDatabase, QImage, QRegion
 from PySide6.QtWidgets import QApplication, QWidget
 from PIL import Image
 import numpy as np
-from widgets.home_widget import ModuleMotionStrip
+from widgets.home_widget import HOVER_PANEL_TICK_MS, ModuleMotionStrip
 from widgets.edition_theme import application_stylesheet
 exec((site/'scripts/desktop-export-style.py').read_text(), globals())
 
@@ -37,6 +38,8 @@ for font in ('segoeui.ttf', 'seguisb.ttf', 'segoeuib.ttf', 'seguisym.ttf'):
     QFontDatabase.addApplicationFont('C:/Windows/Fonts/'+font)
 app.setFont(QFont('Segoe UI', 9))
 references = json.loads((site/'content/panel-reference.json').read_text())
+if args.key and (unknown := set(args.key) - references.keys()):
+    parser.error(f"Unknown panel keys: {', '.join(sorted(unknown))}")
 manifest = {}; rendered = {}
 def phase_frames(image):
     if image.n_frames == 1:
@@ -50,43 +53,69 @@ def phase_frames(image):
     return frames
 
 for key, ref in references.items():
-    if args.key and key != args.key:
+    if args.key and key not in args.key:
         continue
     theme, mode, tab = key.split('-', 2)
+    appearance = {'diafano':'diafano', 'imprimatura':'original', 'tenebrismo':'void', 'pentimento':'pentimento'}[theme]
     shape = ref['motion']
     identity = (theme, tab, shape['width'], shape['height'])
     path = output/(key+'-motion.webp')
     baseline = site/'assets/native/panels'/(key+'-motion.webp')
     old = Image.open(baseline)
+    recipe = tab == 'aix_recipe_tab'
     # Discrete status changes and static schematics are intentional. Preserve
     # their exact encoded bytes/timing instead of inventing in-between states.
-    preserved = old.n_frames < 32
+    preserved = old.n_frames < 32 and not recipe
     if preserved:
         path.write_bytes(baseline.read_bytes())
     elif identity in rendered:
         original = rendered[identity]
         path.write_bytes(original.read_bytes())
     else:
-        appearance = {'diafano':'diafano', 'imprimatura':'original', 'tenebrismo':'void', 'pentimento':'pentimento'}[theme]
         app.setProperty('lattices_appearance', appearance)
         app.setProperty('lattices_pentimento', appearance == 'pentimento')
         app.setStyleSheet(application_stylesheet())
         motion = ModuleMotionStrip(); motion.setPaused(True); motion.set_module(tab)
         motion.resize(shape['width'], shape['height']); motion.ensurePolished()
+        frame_count, frame_ms = 112, 16
+        if recipe:
+            motion._tick()
+            frame_count = math.ceil(1 / motion._phase)
+            frame_ms = HOVER_PANEL_TICK_MS
+            motion._phase = 0.0
         frames = []; started = time.perf_counter()
-        for index in range(112):
-            motion._phase = index/112
+        for index in range(frame_count):
+            if not recipe:
+                motion._phase = index/frame_count
             image = QImage(motion.width()*2, motion.height()*2, QImage.Format_RGBA8888)
             image.setDevicePixelRatio(2); image.fill(Qt.transparent)
             motion.render(image, QPoint(), QRegion(), QWidget.DrawChildren)
             frames.append(Image.frombytes('RGBA', (image.width(), image.height()), bytes(image.bits())))
-        # 112 x 16 ms preserves the existing 1792 ms loop exactly at 62.5 fps.
-        frames[0].save(path, save_all=True, append_images=frames[1:], duration=16,
+            if recipe:
+                motion._tick()
+        frames[0].save(path, save_all=True, append_images=frames[1:], duration=frame_ms,
                        loop=0, quality=88, method=4)
         motion.close(); motion.deleteLater()
         rendered[identity] = path
         print(key, 'seconds', round(time.perf_counter()-started, 2), 'bytes', path.stat().st_size, flush=True)
     new = Image.open(path)
+    if recipe:
+        # Replace only the strip, keeping the panel, text, and preview artwork.
+        with Image.open(site/'assets/native/panels'/f'{key}.webp') as source_panel:
+            panel = source_panel.convert('RGBA')
+        panel.alpha_composite(new.convert('RGBA'), (2*shape['x'], 2*shape['y']))
+        panel.save(output/f'{key}.webp', lossless=True, method=6)
+        delays = []
+        for index in range(new.n_frames):
+            new.seek(index)
+            new.load()
+            delays.append(new.info['duration'])
+        manifest[key] = dict(frames=new.n_frames, duration_ms=sum(delays),
+                             frame_ms=HOVER_PANEL_TICK_MS, native_appearance=appearance,
+                             width=new.width, height=new.height, bytes=path.stat().st_size,
+                             sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+                             baseline_phase_rmse=None)
+        continue
     differences = []
     for a, b in zip(phase_frames(old), phase_frames(new)):
         differences.append(float(np.sqrt(np.mean((a-b)**2))))

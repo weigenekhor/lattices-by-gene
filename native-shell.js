@@ -35,7 +35,7 @@ const movies=createPanelMovies({
   const image=new Image();image.className='native-panel-motion';image.alt='';
   image.decoding='async';image.hidden=true;
   const cancel=()=>image.removeAttribute('src');signal.addEventListener('abort',cancel,{once:true});
-  image.src=`assets/native/panels/${key}-motion.webp?v=20261025-fluid-movies`;
+  image.src=`assets/native/panels/${key}-motion.webp?v=${panels[key].motionVersion||'20261025-fluid-movies'}`;
   try{await image.decode();return image;}catch(error){cancel();throw error;}
   finally{signal.removeEventListener('abort',cancel);}
  },
