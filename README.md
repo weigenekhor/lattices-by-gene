@@ -6,7 +6,7 @@ The canonical site is https://latticesbygene.com/ with GNX Dashboard at /gnx/. G
 
 The desktop registry at C:/Users/Gene/Desktop/Lattices/application_code/main_window/home_widget.py governs application names, icons, controls and layout. The website model is content/apps.json. It contains 360 gallery captures from 21 applications, including 81 Diafano captures. The seven Expedition VI galleries include additional workflow views.
 
-Both pages use the Diafano palette and Segoe UI from the desktop application. The LATTICES hero starts in Pentimento edition and Diafano appearance. Its edition and appearance controls remain independent and apply to the embedded product and capture gallery.
+Both pages use the Diafano palette and Segoe UI from the desktop application. The LATTICES hero starts in Pentimento edition and Diafano appearance. Its edition and appearance controls remain independent. The Applications gallery has an appearance selector on both desktop and mobile.
 
 Home navigation, application selection, information drawers, edition and appearance controls work in the browser. Application workspaces display exported native layouts with empty inputs and tables. Processing buttons represent their native controls. The screenshot gallery provides populated application captures.
 
@@ -31,7 +31,7 @@ The preview server listens at http://127.0.0.1:8001/. Normal website builds use 
 - native-home.js and native-shell.js render the home and shell.
 - desktop-workspace.js renders measured application controls from content/desktop-layouts/.
 - content/home-layouts.json, content/panel-reference.json and content/info-reference.json contain native reference geometry.
-- content/capture-source-manifest.json records capture provenance. assets/screens/ contains the approved public captures and responsive derivatives. The legacy full-window masters are at least 3072 × 2048. Diafano captures retain their verified native display or capture-master dimensions. The browser prefers a responsive WebP up to 1920 px when available, and the lightbox opens the full-resolution public capture.
+- content/capture-source-manifest.json records capture provenance. assets/screens/ contains the approved public captures and responsive derivatives. The legacy full-window masters are at least 3072 × 2048. Diafano captures retain their verified native display or capture-master dimensions. The browser selects an image for the display size and pixel density, and the lightbox opens the full-resolution public capture. The three dark-theme Data Lens wafer grid captures are 3312 × 2204.
 - assets/native/ contains native home and information-panel artwork. assets/hero/ contains the mobile hero.
 
 Optional native exports require Windows, Segoe UI, PySide6 and the current desktop source. Pass the desktop source path to scripts/export-home-layouts.py, scripts/export-panel-reference.py or scripts/export-desktop-layouts.py. Set LATTICES_EXPORT_THEME=diafano to refresh just that appearance. The workspace exporter uses a disposable desktop profile. The Diafano hover panels source their capture frames from the reviewed website gallery.

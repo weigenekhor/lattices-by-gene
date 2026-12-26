@@ -55,6 +55,21 @@ test('All explicitly mapped captures decode, preserve composition and have no mi
  assert.equal(names.size,model.apps.reduce((count,app)=>count+app.images.length,0));
 });
 
+test('The gallery offers every appearance and three dark HD Data Lens wafer grids',()=>{
+ const picker=html.match(/<select data-gallery-theme>([\s\S]*?)<\/select>/)?.[1];
+ assert.ok(picker);
+ assert.deepEqual([...picker.matchAll(/<option value="([^"]+)"( selected)?>([^<]+)<\/option>/g)]
+  .map(([,id,selected,name])=>({id,name,selected:Boolean(selected)})),
+  model.themes.map(({id,name})=>({id,name,selected:id==='diafano'})));
+ const app=model.apps.find(app=>app.id==='data-lens');
+ for(const {id} of model.themes.filter(theme=>theme.id!=='diafano')){
+  const capture=app.images.filter(capture=>capture.theme===id)[1];
+  assert.equal(capture.caption,'Three rows of five wafer heatmaps with per-wafer colour scales');
+  assert.deepEqual([capture.width,capture.height],[3312,2204]);
+  assert.deepEqual(capture.sources.map(source=>source.width),[768,1280,1920,2560]);
+ }
+});
+
 test('Built page links resolve under a Pages subpath as well as the custom domain',async()=>{
  const ids=new Set([...html.matchAll(/\bid="([^" ]+)"/g)].map(m=>m[1]));
  const urls=new Set([...html.matchAll(/(?:src|href)="([^"<>]+)"/g)].map(m=>m[1]));

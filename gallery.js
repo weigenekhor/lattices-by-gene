@@ -1,9 +1,11 @@
-import {model,state,themedCaptures} from './state.js?v=20261223-diafano';
+import {model,state,setTheme,themedCaptures} from './state.js?v=20261223-diafano';
 
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const viewer=document.querySelector('#capture-viewer');
 const num=n=>String(n).padStart(2,'0');
 const cards=[];
+const galleryPicker=document.querySelector('[data-gallery-theme]');
+let galleryTheme=model.defaultTheme;
 let central=null,timer=null,progressAnimation=null,selectionFrame=0,viewerCard=null,viewerIndex=0,viewerRequest=0,returnFocus=null;
 const INTERVAL=3600;
 const caption=c=>c.caption;
@@ -11,7 +13,7 @@ const asset=(c,path)=>`${path}?v=${c.sha256.slice(0,12)}`;
 const fallback=c=>c.sources.find(source=>source.width===model.previewDisplayWidth)?.src??c.sources.at(-1)?.src??`${c.base}/full.webp`;
 const srcset=c=>{
  const variants=c.sources.map(s=>`${asset(c,s.src)} ${s.width}w`);
- if(c.theme==='diafano'&&c.sources.at(-1)?.width<c.width)
+ if(c.sources.at(-1)?.width<c.width)
   variants.push(`${asset(c,`${c.base}/full.webp`)} ${c.width}w`);
  return variants.join(', ');
 };
@@ -141,7 +143,10 @@ for(const element of document.querySelectorAll('[data-gallery-app]')){
  swipe(card.imageButton,direction=>manual(card,direction));
  observer.observe(element);
 }
-function editionChanged(){
+function themeChanged(){
+ if(galleryPicker)galleryPicker.value=state.theme;
+ if(galleryTheme===state.theme)return;
+ galleryTheme=state.theme;
  stopTimer();
  for(const card of cards){
   card.request++;card.theme=state.theme;card.app.images=themedCaptures(card.original);card.index=-1;card.loading=false;card.pendingTheme=true;
@@ -152,8 +157,12 @@ function editionChanged(){
  }
  if(viewer.open)showViewerSlide(0);
 }
-document.addEventListener('experience-change',editionChanged);
-if(state.theme!==model.defaultTheme)editionChanged();
+if(galleryPicker){
+ galleryPicker.closest('label').hidden=false;
+ galleryPicker.addEventListener('change',()=>setTheme(galleryPicker.value));
+}
+document.addEventListener('experience-change',themeChanged);
+themeChanged();
 window.addEventListener('scroll',requestSelection,{passive:true});
 window.addEventListener('resize',requestSelection,{passive:true});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stopTimer();else{requestSelection();schedule();}});
