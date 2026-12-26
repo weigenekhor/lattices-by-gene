@@ -160,6 +160,50 @@ test('Autoplay pauses for visibility, interaction, loading, modal and reduced mo
  context.reduced.matches=true;assert.equal(eligible(),false);
 });
 
+test('Closing the viewer restores gallery focus after the selected frame has rendered',async()=>{
+ const source=await fs.readFile('gallery.js','utf8');
+ const body={},other={},card={};
+ const document={body,activeElement:body,documentElement:{style:{overflow:'hidden'}},querySelector(){
+  return {removeAttribute(){}};
+ }};
+ let close,ready,scheduled=0;
+ const trigger={disabled:false,focus(){if(!this.disabled)document.activeElement=this;}};
+ const viewer={open:false,addEventListener(_,listener){close=listener;}};
+ const changeSlide=(owner,index)=>{
+  assert.equal(owner,card);
+  assert.equal(index,1);
+  trigger.disabled=true;
+  return new Promise(resolve=>{ready=()=>{trigger.disabled=false;resolve();};});
+ };
+ const context=vm.createContext({document,viewer,changeSlide,card,trigger,schedule(){scheduled++;}});
+ vm.runInContext('let viewerRequest=0,viewerCard=card,viewerIndex=1,returnFocus=trigger;',context);
+ vm.runInContext(source.slice(source.indexOf("viewer.addEventListener('close'"),source.indexOf("window.addEventListener('pagehide'")),context);
+ const pending=close();
+ assert.equal(document.activeElement,body);
+ assert.equal(document.documentElement.style.overflow,'');
+ ready();
+ await pending;
+ assert.equal(document.activeElement,trigger);
+ assert.equal(scheduled,1);
+
+ vm.runInContext('viewerCard=card;returnFocus=trigger;',context);
+ document.activeElement=body;
+ const moved=close();
+ document.activeElement=other;
+ ready();
+ await moved;
+ assert.equal(document.activeElement,other);
+
+ vm.runInContext('viewerCard=card;returnFocus=trigger;',context);
+ document.activeElement=body;
+ const replaced=close();
+ vm.runInContext('viewerRequest++;viewer.open=true;',context);
+ ready();
+ await replaced;
+ assert.equal(document.activeElement,body);
+ assert.equal(scheduled,2);
+});
+
 test('Every native panel geometry keeps its source cards accessible and aligned',async()=>{
  const references=JSON.parse(await fs.readFile('content/home-layouts.json','utf8'));
  assert.equal(Object.keys(references).length,model.themes.length*model.modes.length*4);
