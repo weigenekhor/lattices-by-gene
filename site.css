@@ -79,34 +79,23 @@ html.js:not(.native-ready) .product-rig{opacity:0!important}
  border-radius:5px;padding:8px 12px;background:var(--raised);color:var(--accent);font-size:13px;
 }
 
-/* The site's refinement study and the desktop wafer frame the closing credit. */
+/* A custom machined relief frames the credit and leaves the center clear. */
 .authorship{position:relative;width:100%;max-width:none;margin-inline:0;overflow:hidden;isolation:isolate;padding:clamp(112px,15vh,180px) var(--gutter);min-height:0;background:var(--panel)}
 .author-ghost{
  position:absolute;z-index:0;inset:0;display:grid;place-items:center;pointer-events:none;
  mask-image:linear-gradient(90deg,transparent,#000 6%,#000 96%,transparent)
 }
 .author-ghost-window{
- position:relative;width:min(100%,1800px);height:100%;
+ position:relative;width:100%;height:100%;
  transform:translate3d(var(--ghost-x,0px),calc(var(--ghost-y,0px) + var(--ghost-rise,0px)),0)
 }
-.author-ghost-window>img{position:absolute;display:block;max-width:none;pointer-events:none;user-select:none}
-.author-ghost-planes{
- position:absolute;left:clamp(-210px,-11vw,-96px);top:51%;width:clamp(490px,44vw,750px);
- transform:translateY(-50%) rotate(-9deg);opacity:.9;
- mask-image:linear-gradient(90deg,#000 48%,#000a 68%,transparent 96%)
-}
-.author-ghost-planes svg{display:block;width:100%;height:auto;overflow:visible}
-.author-ghost-planes .instrument-face{
- fill:color-mix(in srgb,var(--surface) 66%,var(--chrome));
- stroke:color-mix(in srgb,var(--edge) 37%,var(--panel))
-}
-.author-ghost-planes .sheet-return{
- fill:color-mix(in srgb,var(--selection) 46%,var(--frame));
- stroke:color-mix(in srgb,var(--edge) 37%,var(--panel))
-}
-.author-ghost-wafer{
- top:50%;right:clamp(-285px,-13vw,-95px);width:clamp(450px,47vw,870px);height:auto;
- opacity:.82;transform:translateY(-50%) rotate(-14deg)
+.author-relief{
+ --artwork:url("assets/brand/author-relief.webp");
+ position:absolute;inset:50% -12px auto;aspect-ratio:3 / 1;transform:translateY(-50%);
+ background:var(--artwork) center / cover no-repeat;opacity:.86;
+ mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent),
+  linear-gradient(90deg,#000 15%,transparent 41%,transparent 59%,#000 85%);
+ mask-composite:intersect
 }
 .author-ghost-veil{
  position:absolute;inset:0;
@@ -114,26 +103,16 @@ html.js:not(.native-ready) .product-rig{opacity:0!important}
   radial-gradient(ellipse 44% 61% at 50% 50%,var(--panel) 21%,color-mix(in srgb,var(--panel) 92%,transparent) 52%,transparent 98%),
   linear-gradient(var(--panel),transparent 19%,transparent 82%,var(--panel))
 }
-.author-activation{
- position:absolute;width:11%;height:1px;opacity:0;
- background:linear-gradient(90deg,transparent,var(--accent),transparent)
-}
-.author-activation-1{left:10%;top:31%;--author-signal-delay:260ms}
-.author-activation-2{right:10%;top:62%;--author-signal-delay:500ms}
-@media(prefers-reduced-motion:no-preference) and (min-width:761px){
- .authorship:has(.author-credit[data-revealed="true"]) .author-activation{
-  animation:author-card-signal 1.5s var(--ease) var(--author-signal-delay) both
- }
-}
-@keyframes author-card-signal{
- 0%,100%{opacity:0;transform:translateX(-6px) scaleX(.5)}
- 38%,55%{opacity:.26;transform:translateX(4px) scaleX(1)}
-}
 .author-credit{position:relative;z-index:1}.author-identity{gap:12px}.author-divider{color:var(--border-hover);font-size:13px}.author-domain{font-size:14px;color:var(--muted);line-height:1.5}.author-links a,.author-links a:first-child{width:132px;min-width:132px;padding-inline:14px;gap:20px}.ending{position:relative;z-index:1}
 @media(max-width:760px){
  .authorship{padding-block:92px}
- .author-ghost-planes{left:-168px;top:27%;width:330px;opacity:.6}
- .author-ghost-wafer{top:62%;right:-172px;width:365px;opacity:.76}
+ .author-relief{inset:0;aspect-ratio:auto;transform:none;background:none;mask-image:none;opacity:.67}
+ .author-relief::before,.author-relief::after{
+  content:"";position:absolute;width:50%;height:53%;
+  background:var(--artwork) no-repeat;background-size:auto 100%
+ }
+ .author-relief::before{top:0;left:0;background-position:left center;mask-image:linear-gradient(110deg,#000,transparent 77%)}
+ .author-relief::after{right:0;bottom:0;background-position:right center;mask-image:linear-gradient(288deg,#000,transparent 77%)}
  .author-ghost-veil{
   background:
    radial-gradient(ellipse 76% 45% at 50% 46%,var(--panel) 33%,color-mix(in srgb,var(--panel) 85%,transparent) 66%,transparent 100%),
