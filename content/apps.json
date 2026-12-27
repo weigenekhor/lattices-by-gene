@@ -561,9 +561,9 @@
           "theme": "imprimatura",
           "caption": "TopoPro interactive 3D wafer surface and measurement scale",
           "base": "assets/screens/topotracer/imprimatura-1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "ac77d6fed0db899abf594068c1e497dd447da9c15583718b82b696996d24ea9e",
+          "sha256": "f82be1587632626d5b7c6f6fddf042cfb016dff6fc663de55f7c02bd26402de2",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -582,17 +582,16 @@
               "src": "assets/screens/topotracer/imprimatura-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "ac77d6fed0db899abf594068c1e497dd447da9c15583718b82b696996d24ea9e"
+          ]
         },
         {
           "sourceFilename": "original/topotracer2.webp",
           "theme": "imprimatura",
           "caption": "Interpolated contour and surface",
           "base": "assets/screens/topotracer/imprimatura-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "d73337f877988a8b7bd35f9b9ce9ddb5c9da358447a9e1f76d563f5ad75f791c",
+          "sha256": "181a8b7ab52d9fc60f22fcbdb30431f4de6d2d3c7a13dcbc3d38943496180acb",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -618,9 +617,9 @@
           "theme": "imprimatura",
           "caption": "Measured points and contours",
           "base": "assets/screens/topotracer/imprimatura-3",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "4cd15d22c6e5a911defd4f24ab44f4edf2f8ee3a76e9cb3226a38f7b707cc28e",
+          "sha256": "9503f5833723b6b464736429f720212c725d0e7358237f593c78ccd55b94132c",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -646,10 +645,9 @@
           "theme": "imprimatura",
           "caption": "Measurement entry and plot guidance",
           "base": "assets/screens/topotracer/imprimatura-4",
-          "sourceSha256": "e092a1b8b9ffb61d382b95f1cb914dff72f6d415495af7af24f91e16d6828a04",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "e092a1b8b9ffb61d382b95f1cb914dff72f6d415495af7af24f91e16d6828a04",
+          "sha256": "367a0c283a1951d1aaac5f1e55cbcb79fe30bf08e71407d0d38e03070f7101f1",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -675,9 +673,9 @@
           "theme": "tenebrismo",
           "caption": "TopoPro interactive 3D wafer surface and measurement scale",
           "base": "assets/screens/topotracer/tenebrismo-1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "a011bc984a9b51b5f1d4a2e9532e50f700ccb9af34253444299aa901b528d6e2",
+          "sha256": "a8a96ca7862e4c958b2c34c3b439e5d82ecc7f75790f3d6a75ca540dee6a32ea",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -696,17 +694,16 @@
               "src": "assets/screens/topotracer/tenebrismo-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "a011bc984a9b51b5f1d4a2e9532e50f700ccb9af34253444299aa901b528d6e2"
+          ]
         },
         {
           "sourceFilename": "void/topotracer2.webp",
           "theme": "tenebrismo",
           "caption": "Interpolated contour and surface",
           "base": "assets/screens/topotracer/tenebrismo-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "8a352969277490041cc4e70ad76bacb2b1bee6a7e8455cb24e1c4af8d507fbc0",
+          "sha256": "038f9c35545f051ea86c0b34ac79630602ea2e3e92e9fdd498c8f7ad4bfd7179",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -732,9 +729,9 @@
           "theme": "tenebrismo",
           "caption": "Measured points and contours",
           "base": "assets/screens/topotracer/tenebrismo-3",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "a04ea5214d91857751003259d3c1b36f7e9995806818a9a1ab10a97eb604ba31",
+          "sha256": "89d1bd20931a4b85b92df16a99001b211e5e236e0dd844d2b6e2b932f7203af2",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -760,9 +757,9 @@
           "theme": "tenebrismo",
           "caption": "Measurement entry and plot guidance",
           "base": "assets/screens/topotracer/tenebrismo-4",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "7f43bcf959340648047931a8ce086df78896757e73852b84ffb66e4fcdf9487c",
+          "sha256": "574a0055e5c83af5d10e908899beab87cdf8e3f4d546ed374301060f4de1f90f",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -781,17 +778,16 @@
               "src": "assets/screens/topotracer/tenebrismo-4/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "7f43bcf959340648047931a8ce086df78896757e73852b84ffb66e4fcdf9487c"
+          ]
         },
         {
           "sourceFilename": "pentimento/topotracer.webp",
           "theme": "pentimento",
           "caption": "TopoPro interactive 3D wafer surface and measurement scale",
           "base": "assets/screens/topotracer/pentimento-1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "3b127367f1ee06d55dda0ab7a08a7174d0ee110b7147b6cbb26844f4a3a4b2d9",
+          "sha256": "0d318ab915a714f30dfc8a94d74d39cf7f3154f0d6695f10fc881c82c51e9755",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -810,17 +806,16 @@
               "src": "assets/screens/topotracer/pentimento-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "3b127367f1ee06d55dda0ab7a08a7174d0ee110b7147b6cbb26844f4a3a4b2d9"
+          ]
         },
         {
           "sourceFilename": "pentimento/topotracer2.webp",
           "theme": "pentimento",
           "caption": "Interpolated contour and surface",
           "base": "assets/screens/topotracer/pentimento-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "f6dceb0d50b972102f11b48c00614a42f51bb065a91bfc7c5bef644f103c39e9",
+          "sha256": "9dccdf26dd0f8b0fae663e38c050bc85f93ef02242ff627e5c5e5e14a4709a1b",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -846,9 +841,9 @@
           "theme": "pentimento",
           "caption": "Measured points and contours",
           "base": "assets/screens/topotracer/pentimento-3",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "31d4a504b6f002044be7a01b519eb7191379bc1b1deb191cc7282b45fc842f96",
+          "sha256": "f5bea4c29a396fedd0f8bd36f0b87e14577e414fe9d96c92f63df996f6f2f6c5",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -874,10 +869,9 @@
           "theme": "pentimento",
           "caption": "Measurement entry and plot guidance",
           "base": "assets/screens/topotracer/pentimento-4",
-          "sourceSha256": "3bd8a6ce8fbff954e789a8cf8645977c4c0c96632f9f837b988c5e98327f0b01",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "3bd8a6ce8fbff954e789a8cf8645977c4c0c96632f9f837b988c5e98327f0b01",
+          "sha256": "75c6161ebacf9843e910447d7a0447ac9f3c982caa0421873e058b9cd801c96d",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -905,8 +899,8 @@
           "base": "assets/screens/topotracer/diafano-1",
           "width": 1550,
           "height": 1031,
-          "sha256": "9af0ccd6a20c288a7ee82de64b89ac1f3fbf9ae840be4a7a44108208313ff82b",
-          "sourceSha256": "f6672e904228e8b7d389404e947f24b1bb4f3c72a06fd565436381a4b24972a3",
+          "sha256": "6c9e2c2fed48a39a3f2906b66177be1c1b458b2f8beda78d9307fb17f48d2553",
+          "sourceSha256": "6c9e2c2fed48a39a3f2906b66177be1c1b458b2f8beda78d9307fb17f48d2553",
           "sources": [
             {
               "src": "assets/screens/topotracer/diafano-1/768.webp",
@@ -926,8 +920,8 @@
           "base": "assets/screens/topotracer/diafano-2",
           "width": 1550,
           "height": 1031,
-          "sha256": "e54be1acde20039991be9807d0473a676c56e7cf186e6b515c09fbe4b148d454",
-          "sourceSha256": "e34072721c64762b340b40ec786f72ae37a3ee048536444dea9341ecb5aeba19",
+          "sha256": "ff7a7ca6bdc0c700ad1b6e97fac29a0180313ec3308999bd8e2de61c919f7186",
+          "sourceSha256": "ff7a7ca6bdc0c700ad1b6e97fac29a0180313ec3308999bd8e2de61c919f7186",
           "sources": [
             {
               "src": "assets/screens/topotracer/diafano-2/768.webp",
@@ -947,8 +941,8 @@
           "base": "assets/screens/topotracer/diafano-3",
           "width": 1550,
           "height": 1031,
-          "sha256": "f93ec430f56e8c82ce0b4a8f9bdc33a93d5cd5b5c1f8726437e78401751bdc69",
-          "sourceSha256": "d0e6901f6d4bef48d82bf9a5cce8bbc6257d3790ebab695b3e660900e894bf10",
+          "sha256": "5640b0e49caab0bfb258085fd74f2e67b8aad7452608c0980ec72fe6a76a2b50",
+          "sourceSha256": "5640b0e49caab0bfb258085fd74f2e67b8aad7452608c0980ec72fe6a76a2b50",
           "sources": [
             {
               "src": "assets/screens/topotracer/diafano-3/768.webp",
@@ -968,8 +962,8 @@
           "base": "assets/screens/topotracer/diafano-4",
           "width": 1550,
           "height": 1031,
-          "sha256": "09f4d4d413ebf9ebe4b526ca8ec35397b4b1a12052199acb0015b29cbbf16047",
-          "sourceSha256": "afb05ca74bd911abe54179356b9e7b993b217af8c53893bfd7762f4464462743",
+          "sha256": "ca0f1b526a23d873b302c39cf0e59eb5fbf563071ed7b4c2257c665d30760f7b",
+          "sourceSha256": "ca0f1b526a23d873b302c39cf0e59eb5fbf563071ed7b4c2257c665d30760f7b",
           "sources": [
             {
               "src": "assets/screens/topotracer/diafano-4/768.webp",
@@ -2133,9 +2127,9 @@
           "theme": "imprimatura",
           "caption": "Temperature drift diagnosis",
           "base": "assets/screens/gan-temp-diagnoser/imprimatura-1",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "3dd1fb30e2fbf174db691cb2f437acd4b4849d650dc273c5c145634a17f9fe6b",
+          "sha256": "8f3c7611414f8bab411b3710bffd6623ee283bd74bb295c6c84e5e2d63bbe258",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2161,9 +2155,9 @@
           "theme": "imprimatura",
           "caption": "Alternative temperature drift case",
           "base": "assets/screens/gan-temp-diagnoser/imprimatura-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "ef35a44534cbbc28b6501bb00cf485604edc7982cde616570eefaeee4d084a5e",
+          "sha256": "a3fe05b68f3a1b00cd35b7df8e42920370142ab67cfa9c5ff47ce79a6304cb56",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2189,9 +2183,9 @@
           "theme": "tenebrismo",
           "caption": "Temperature drift diagnosis",
           "base": "assets/screens/gan-temp-diagnoser/tenebrismo-1",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "9c4c96e6eee4d62337b2dd3eafafff32ee3add124ff3643195518bb755fc231d",
+          "sha256": "7a80862e2bd1741eac6ab74cf06aa816242d3898b3fc5307c3b2ec9607340099",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2217,9 +2211,9 @@
           "theme": "tenebrismo",
           "caption": "Alternative temperature drift case",
           "base": "assets/screens/gan-temp-diagnoser/tenebrismo-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "ca3596c2a817953f5a2dc7857f73be5e3745c75d393754c77998d78158c4776a",
+          "sha256": "bbae45caed9b8562ed8edfcfa229c0026aa6f89da185538f336af0cee3c39c2f",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2245,9 +2239,9 @@
           "theme": "pentimento",
           "caption": "Temperature drift diagnosis",
           "base": "assets/screens/gan-temp-diagnoser/pentimento-1",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "0821e6275e80ab4613585364bc130af96d13587dc04b0fa602b5f63b61aa261c",
+          "sha256": "dea564366a6aa5486fa2502f912951a1349d7b6c1942a60d5206f07480f274af",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2273,9 +2267,9 @@
           "theme": "pentimento",
           "caption": "Alternative temperature drift case",
           "base": "assets/screens/gan-temp-diagnoser/pentimento-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "9d8603f00198799a0f2ffa9ee16fcd45ea3c79497460bed733989f6dba310df8",
+          "sha256": "8653eb4f7edfd26777763056c5693b780dc3b4106330f4a956ce5e1309e24c1e",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2303,8 +2297,8 @@
           "base": "assets/screens/gan-temp-diagnoser/diafano-1",
           "width": 1550,
           "height": 1031,
-          "sha256": "5527e1fc22ce98c1278947c3f09067efae5a6fd2da36ca813cc9ff9ef6706644",
-          "sourceSha256": "272cf059e483d84784d01165b2f39fcb9e01889fad3d6b679c31ae9dc682a14a",
+          "sha256": "81cf58980c8e8485cd4fea5c63998e3f99b5801e8042e099a6a5ff3144b4f780",
+          "sourceSha256": "81cf58980c8e8485cd4fea5c63998e3f99b5801e8042e099a6a5ff3144b4f780",
           "sources": [
             {
               "src": "assets/screens/gan-temp-diagnoser/diafano-1/768.webp",
@@ -2324,8 +2318,8 @@
           "base": "assets/screens/gan-temp-diagnoser/diafano-2",
           "width": 1550,
           "height": 1031,
-          "sha256": "c920726801edf337304f76749307d3c9362acf4dedaca95ec2684f90bac813c8",
-          "sourceSha256": "a31f162e4468c784da28c8c9379d9e9aeceb3081df80632b1eff7a05dd77a8c3",
+          "sha256": "9f47ecdd0726b6a21af7df3d681f160cd82aaf77fd45541a1b3f606cb409e0ea",
+          "sourceSha256": "9f47ecdd0726b6a21af7df3d681f160cd82aaf77fd45541a1b3f606cb409e0ea",
           "sources": [
             {
               "src": "assets/screens/gan-temp-diagnoser/diafano-2/768.webp",
@@ -2371,9 +2365,9 @@
           "theme": "imprimatura",
           "caption": "Weight-based assignment",
           "base": "assets/screens/aix-dt-assistant/imprimatura-1",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "9eb7e1992d030f6207322f1eacf21c86eb5482cb6d739db5643e7f738e2062c8",
+          "sha256": "939ed3b08bbe4ffa9cf6c6ed9085a90336d3d218ba30aaa7c51cfebdcfbf6837",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2399,9 +2393,9 @@
           "theme": "imprimatura",
           "caption": "Temperature-based assignment",
           "base": "assets/screens/aix-dt-assistant/imprimatura-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "0f3745597f8d349aa3fe83d236bff9b734ff8e0b5aaf03ec2197317fea38bd95",
+          "sha256": "46ff170c966ac8f394429e7af491d6dbff2c737dec7cd0eabdcd2401181fa0da",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2427,9 +2421,9 @@
           "theme": "tenebrismo",
           "caption": "Weight-based assignment",
           "base": "assets/screens/aix-dt-assistant/tenebrismo-1",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "6be46155e268bf51644fa61f87b8df2b6ff930333e4b1f7aa5ac9fda2b539719",
+          "sha256": "a78356089e1f32dc529aebb3f366a58ccae4d8bce99789e843d8ae44014d2aa8",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2455,9 +2449,9 @@
           "theme": "tenebrismo",
           "caption": "Temperature-based assignment",
           "base": "assets/screens/aix-dt-assistant/tenebrismo-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "25536c624539f8736b77690971bd314cde03e34eaac4626c85e09821310cd96d",
+          "sha256": "ef4632fe4787dc60504bfe1dabde518cdff76cec6744c6a567f79b87adc6f184",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2483,9 +2477,9 @@
           "theme": "pentimento",
           "caption": "Weight-based assignment",
           "base": "assets/screens/aix-dt-assistant/pentimento-1",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "455e9a719e0f6045304e93ceae54b828dba812b04a8e1bd80a85e5c76b313225",
+          "sha256": "38c03cb781fcba7d935250201d4d84817e6260847be03c8c5f5e0bd1f8081c03",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2511,9 +2505,9 @@
           "theme": "pentimento",
           "caption": "Temperature-based assignment",
           "base": "assets/screens/aix-dt-assistant/pentimento-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "cf98a861df674371fe08f01291d045553808c6fb96cc393d98bd6ac4176656ed",
+          "sha256": "85eed364a46dec97b9aa3d42149131117058a6a53ebae1e608ab9481ee77687e",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -2541,8 +2535,8 @@
           "base": "assets/screens/aix-dt-assistant/diafano-1",
           "width": 1550,
           "height": 1031,
-          "sha256": "db35dbd3c5b3aa0dfc84eafaec96920e356592a59ffc3e8f61c1ce2cd786bacb",
-          "sourceSha256": "6e8c8ecac45954dd0b7f632d8b222004d101a49ba02fc713adf3e324e71f4685",
+          "sha256": "15b366d9fca4bf0f7453d262fc3901d6cfe116ecc782292feeb3acddc6642d99",
+          "sourceSha256": "15b366d9fca4bf0f7453d262fc3901d6cfe116ecc782292feeb3acddc6642d99",
           "sources": [
             {
               "src": "assets/screens/aix-dt-assistant/diafano-1/768.webp",
@@ -2562,8 +2556,8 @@
           "base": "assets/screens/aix-dt-assistant/diafano-2",
           "width": 1550,
           "height": 1031,
-          "sha256": "0e0df0d1d0e64d5380d84088a9f46ae681a1a831c7152dd4bf04a2ea05ab7a73",
-          "sourceSha256": "b1816b0be0438e19d0cd9461ec713a448e04b667b4b67e0378b86aee1de130eb",
+          "sha256": "ab77490da983e4a928581d4ec09ebe7501325e3f5e18172eb243489507689287",
+          "sourceSha256": "ab77490da983e4a928581d4ec09ebe7501325e3f5e18172eb243489507689287",
           "sources": [
             {
               "src": "assets/screens/aix-dt-assistant/diafano-2/768.webp",
@@ -4779,9 +4773,9 @@
           "theme": "imprimatura",
           "caption": "Run-to-run trends (Moonstone)",
           "base": "assets/screens/metria-spc/imprimatura-1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "c89fc95d6d06de70a58d4cab52213f9761d4695eb899d701b94df7ba362ae0ac",
+          "sha256": "2a28faa6c5bb59495c16fdbfd0f9d535ff0423e5dbd746d6b0a9758afaaa785a",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4800,17 +4794,16 @@
               "src": "assets/screens/metria-spc/imprimatura-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "c89fc95d6d06de70a58d4cab52213f9761d4695eb899d701b94df7ba362ae0ac"
+          ]
         },
         {
           "sourceFilename": "original/metria_spc4.webp",
           "theme": "imprimatura",
           "caption": "Run-to-run trends (Nocturne)",
           "base": "assets/screens/metria-spc/imprimatura-4",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "4724894a94e63985423cdbd973e7e1eb8743d1fc0a11b23d9d80762762ab86ff",
+          "sha256": "621288e24d4f53c313a2da8ba70f73f1519b1e2beaf9e91fe278a80aca5b0b6e",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4829,8 +4822,7 @@
               "src": "assets/screens/metria-spc/imprimatura-4/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "4724894a94e63985423cdbd973e7e1eb8743d1fc0a11b23d9d80762762ab86ff"
+          ]
         },
         {
           "sourceFilename": "original/metria_spc5.webp",
@@ -4893,9 +4885,9 @@
           "theme": "imprimatura",
           "caption": "Equipment comparison",
           "base": "assets/screens/metria-spc/imprimatura-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "ff60e69f1d2250d9f677c389685f315bb6025631b0c622661f1e8681c2d27a65",
+          "sha256": "f36d6cb7777d3270a1379b481862333ff6527d41ea7a00b5c7f7d2aba6f419f1",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4921,9 +4913,9 @@
           "theme": "imprimatura",
           "caption": "Run-type comparison",
           "base": "assets/screens/metria-spc/imprimatura-3",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "1c721a29897a9d99ded4e9ee70484495a25e4b5db69f64db769fa0c70bf860be",
+          "sha256": "627b875622200932b1acea0d0afa9415e9b04f74314d0bf93ec30a58acae0058",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4949,9 +4941,9 @@
           "theme": "imprimatura",
           "caption": "Additional run-to-run metrology trends",
           "base": "assets/screens/metria-spc/imprimatura-7",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "89f3fb41359ac906c86c642cea6bdd5e6201dd0921bfd183d84a4e9025d9d4f1",
+          "sha256": "d632ac874a1e04b23cee383757d812976c168f6ead492ac52a6cbc701fb65803",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4977,9 +4969,9 @@
           "theme": "imprimatura",
           "caption": "Compare reactors with the analysis ribbon open",
           "base": "assets/screens/metria-spc/imprimatura-8",
-          "width": 3780,
-          "height": 2520,
-          "sha256": "6f6e3007ed157eba90b0a5da4f947f137a726a40215143e006e8c2a918b81bbe",
+          "width": 3080,
+          "height": 2050,
+          "sha256": "8d5f87eef569b939821828baf70019cf59e5ea4560a883c3e56dbd5ad77241a8",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5005,11 +4997,10 @@
           "theme": "imprimatura",
           "caption": "Loading measurement workbooks",
           "base": "assets/screens/metria-spc/imprimatura-9",
-          "sourceSha256": "df5cd63e29bfc2ce617efbb9962bc8f8650f40b7ca74714fd39d2aa11886c69f",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "5275fd682f1f185594f1e9131422c80cb201f1d237ebdd0ba05ac09e9066cd6e",
-          "encoding": "webp-lossless-public-aliases-v1",
+          "sha256": "28646ccd34bfa83c852fe508949bda0ff74557bd5b70be7b16385575772f4297",
+          "encoding": "webp-lossless-native-v2",
           "sources": [
             {
               "src": "assets/screens/metria-spc/imprimatura-9/768.webp",
@@ -5034,9 +5025,9 @@
           "theme": "tenebrismo",
           "caption": "Run-to-run trends (Moonstone)",
           "base": "assets/screens/metria-spc/tenebrismo-1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "13840df56495dcc4ebd519566459af546c6f544bdaae34de5b0e01efb8aff0dd",
+          "sha256": "f599c15cebf85f6610f8eed313bc73772cc3c31061a56a1b8d3d677d6e308a90",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5055,17 +5046,16 @@
               "src": "assets/screens/metria-spc/tenebrismo-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "13840df56495dcc4ebd519566459af546c6f544bdaae34de5b0e01efb8aff0dd"
+          ]
         },
         {
           "sourceFilename": "void/metria_spc4.webp",
           "theme": "tenebrismo",
           "caption": "Run-to-run trends (Nocturne)",
           "base": "assets/screens/metria-spc/tenebrismo-4",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "bc7595a9047508036c143e3fa3800d304ad0a1a4e36b84ed0cbb6bd9f2b1057c",
+          "sha256": "ad95f0613829a6abb6b2490dc704a9befe4c08d7c51b7298d9a1b25a9ee00036",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5084,8 +5074,7 @@
               "src": "assets/screens/metria-spc/tenebrismo-4/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "bc7595a9047508036c143e3fa3800d304ad0a1a4e36b84ed0cbb6bd9f2b1057c"
+          ]
         },
         {
           "sourceFilename": "void/metria_spc5.webp",
@@ -5148,9 +5137,9 @@
           "theme": "tenebrismo",
           "caption": "Equipment comparison",
           "base": "assets/screens/metria-spc/tenebrismo-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "133eac8207bab58cc0e15620f10223758bcee29e7903470bfb685fca649c3ff1",
+          "sha256": "61ce10b08fc1229d32954a77ea19133cf7675153b783b19ae03b87f1d4d40fc7",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5176,9 +5165,9 @@
           "theme": "tenebrismo",
           "caption": "Run-type comparison",
           "base": "assets/screens/metria-spc/tenebrismo-3",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "63d05b257dbeaa306d969959d7adc29423e4aa5ad15c0bf9be744c25f79aa5e0",
+          "sha256": "1498f5952b47aeda5ee6b1634c5169034eed835247b9c9054f6071eebf0aea15",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5204,9 +5193,9 @@
           "theme": "tenebrismo",
           "caption": "Additional run-to-run metrology trends",
           "base": "assets/screens/metria-spc/tenebrismo-7",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "a108ae921c43c52ec2349e0a5e873256e05275626daaea923844508e491cf759",
+          "sha256": "d1e7cbd1965c2bd030bef9eb8402938fb8a2765ceb39d7c8c2a15392bb16e514",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5232,9 +5221,9 @@
           "theme": "tenebrismo",
           "caption": "Compare reactors with the analysis ribbon open",
           "base": "assets/screens/metria-spc/tenebrismo-8",
-          "width": 3780,
-          "height": 2520,
-          "sha256": "bdac1286356f6e08f7d543c7c2da94729418c7edb91b7831f7b431765b8c2066",
+          "width": 3080,
+          "height": 2050,
+          "sha256": "8822218e9d14638d2b62a4b338e5fd92bf896b2fd83747e89ba2181f1b3e54c5",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5260,10 +5249,10 @@
           "theme": "tenebrismo",
           "caption": "Loading measurement workbooks",
           "base": "assets/screens/metria-spc/tenebrismo-9",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "d9017cc1f3e7da83c5ee39cb308f5031615dccb4204eec17e4bf079f27469a54",
-          "encoding": "webp-lossless-public-aliases-v1",
+          "sha256": "1411c8ad7f953b04d6bae6364718306d4a18e9ec44062dbf796bf2da9a6e145c",
+          "encoding": "webp-lossless-native-v2",
           "sources": [
             {
               "src": "assets/screens/metria-spc/tenebrismo-9/768.webp",
@@ -5281,17 +5270,16 @@
               "src": "assets/screens/metria-spc/tenebrismo-9/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "c6bc80ca28b8faeb1bfd5770bc4f04fe5b26aa3f380a0ad507858933862d5f43"
+          ]
         },
         {
           "sourceFilename": "pentimento/metria_spc.webp",
           "theme": "pentimento",
           "caption": "Run-to-run trends (Moonstone)",
           "base": "assets/screens/metria-spc/pentimento-1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "c4b494cf422bdc2a1498f39207bd362455a585326b5749777b08c80e93f5ee5d",
+          "sha256": "ef11bd4f92ab3fb87fcbbd29f0ee5fc99f2b72bd2b72614be7bb0ded80e95efd",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5310,17 +5298,16 @@
               "src": "assets/screens/metria-spc/pentimento-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "c4b494cf422bdc2a1498f39207bd362455a585326b5749777b08c80e93f5ee5d"
+          ]
         },
         {
           "sourceFilename": "pentimento/metria_spc4.webp",
           "theme": "pentimento",
           "caption": "Run-to-run trends (Nocturne)",
           "base": "assets/screens/metria-spc/pentimento-4",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "485e830c3fd9917e3b032a21a60cb5dbfa0d4ec5cd9a76d53f9e51bb15669949",
+          "sha256": "4bb311cbe0f0e09d35eb2e4165bd4c9ec18dc739f88b8e8eee18b8e7864f82a4",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5339,8 +5326,7 @@
               "src": "assets/screens/metria-spc/pentimento-4/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "485e830c3fd9917e3b032a21a60cb5dbfa0d4ec5cd9a76d53f9e51bb15669949"
+          ]
         },
         {
           "sourceFilename": "pentimento/metria_spc5.webp",
@@ -5403,9 +5389,9 @@
           "theme": "pentimento",
           "caption": "Equipment comparison",
           "base": "assets/screens/metria-spc/pentimento-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "770fbefa218fae71c5097efe9e466f6d2aa70827d075d09bcb502d107d4983ae",
+          "sha256": "8760e3ff13fe5a3b93637c71ace2a9181dba17f7d4f7dc8fdae80689a7b23247",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5431,9 +5417,9 @@
           "theme": "pentimento",
           "caption": "Run-type comparison",
           "base": "assets/screens/metria-spc/pentimento-3",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "b620e2bfb59a7bfe3fc9213b77e9f42e165786507b73294ae41d630543f27d87",
+          "sha256": "c68c2116a8966c52047492479209276bf87cf15932f670f1caf742861153e745",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5459,9 +5445,9 @@
           "theme": "pentimento",
           "caption": "Additional run-to-run metrology trends",
           "base": "assets/screens/metria-spc/pentimento-7",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "7cd2c9031be6ffe9143c727f7738b5e221c44037ed00f76ac3872a1cd01373de",
+          "sha256": "d8df6e3f24c224d8d6b0633c5a30b8e6a4b7f562bcd20eb6be655ad4de0c8155",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5487,9 +5473,9 @@
           "theme": "pentimento",
           "caption": "Compare reactors with the analysis ribbon open",
           "base": "assets/screens/metria-spc/pentimento-8",
-          "width": 3780,
-          "height": 2520,
-          "sha256": "75a909f1d53b86c36e338d1fe094d8324e97662a4127e0c4857f04b980b41181",
+          "width": 3080,
+          "height": 2050,
+          "sha256": "41f3960f0df8dc8f8d095cf045dc1884312d169c0ae9983be7f96512e949e6c6",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5515,11 +5501,10 @@
           "theme": "pentimento",
           "caption": "Loading measurement workbooks",
           "base": "assets/screens/metria-spc/pentimento-9",
-          "sourceSha256": "f95269fe7df60f3adf8bd572f0787725ef6691aa57c595cc1e7820e99241829d",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "dddbf865c2869d4af9bfe6f751bad3d198289897d7e39e843af26010d62dae3d",
-          "encoding": "webp-lossless-public-aliases-v1",
+          "sha256": "0ee0c7d7fc0346cafe3ef843bfb1c16f4fc2ea88a3098e2952ad81dd29477fe8",
+          "encoding": "webp-lossless-native-v2",
           "sources": [
             {
               "src": "assets/screens/metria-spc/pentimento-9/768.webp",
@@ -5546,8 +5531,8 @@
           "base": "assets/screens/metria-spc/diafano-1",
           "width": 1550,
           "height": 1031,
-          "sha256": "63306fa5eee6807a8dee2abbb1acf01afb08e3dd33eb82aacbf8ded3be343bfc",
-          "sourceSha256": "4642c1a60cfa6730a5dbe1d0df4bc33ca15206f14768e2a70b021b005d96e4bb",
+          "sha256": "72d53d15eaf430dbf46966d01d01b996da306134cd224c97bfaafed188814196",
+          "sourceSha256": "72d53d15eaf430dbf46966d01d01b996da306134cd224c97bfaafed188814196",
           "sources": [
             {
               "src": "assets/screens/metria-spc/diafano-1/768.webp",
@@ -5567,8 +5552,8 @@
           "base": "assets/screens/metria-spc/diafano-2",
           "width": 1550,
           "height": 1031,
-          "sha256": "e095b87e8d5b0c2ee9da1f1056cde415c26aefa9449aa029382a04f02a71c5ac",
-          "sourceSha256": "ffc2ad2b269d160fed096261747d24af4ebe40a88b1bf5fbbc8e645c72dbdd29",
+          "sha256": "7209549a065489cf1362813c7589f54b399d02f0573db8247b5942d5d6f5b56e",
+          "sourceSha256": "7209549a065489cf1362813c7589f54b399d02f0573db8247b5942d5d6f5b56e",
           "sources": [
             {
               "src": "assets/screens/metria-spc/diafano-2/768.webp",
@@ -5588,8 +5573,8 @@
           "base": "assets/screens/metria-spc/diafano-3",
           "width": 1550,
           "height": 1031,
-          "sha256": "76db303feaca8add92f709528166b05e571133d82324477c569442316ad32d42",
-          "sourceSha256": "ba9a11841116a41bfa497fdef382ffa24234bebec138ba9f8a6a3e5cb7889609",
+          "sha256": "64185eddf5d1130881f94cc545f73c6d4f98db9f83769be4704a617926f281f0",
+          "sourceSha256": "64185eddf5d1130881f94cc545f73c6d4f98db9f83769be4704a617926f281f0",
           "sources": [
             {
               "src": "assets/screens/metria-spc/diafano-3/768.webp",
@@ -5609,8 +5594,8 @@
           "base": "assets/screens/metria-spc/diafano-4",
           "width": 1550,
           "height": 1031,
-          "sha256": "e889464380d82d4df6569e5f27e7fdcd51cb9a6af5a0c6baf0c9c5b594ef7014",
-          "sourceSha256": "18994f127feee16c3713d00bb3d44e1aad6aff0adf668ab16d9780eab61b81ff",
+          "sha256": "68fd1262e42418c1ab15c0eea63b0a2449fbc1c3603bd55f70b96db6f407fca6",
+          "sourceSha256": "68fd1262e42418c1ab15c0eea63b0a2449fbc1c3603bd55f70b96db6f407fca6",
           "sources": [
             {
               "src": "assets/screens/metria-spc/diafano-4/768.webp",
@@ -5630,8 +5615,8 @@
           "base": "assets/screens/metria-spc/diafano-5",
           "width": 1550,
           "height": 1031,
-          "sha256": "cd4059f8f3fd61d7726233c4c450d242244ab15f120e47247d0dbf52c7964616",
-          "sourceSha256": "e9412aa43fa03f33b051540e552ff5ac624945b599d30c28ebae9632489af77f",
+          "sha256": "4d2ac2993740557600b78bb42a4330d6818cb5c25d00c6d9280dae232bdb6af7",
+          "sourceSha256": "4d2ac2993740557600b78bb42a4330d6818cb5c25d00c6d9280dae232bdb6af7",
           "sources": [
             {
               "src": "assets/screens/metria-spc/diafano-5/768.webp",
@@ -5651,8 +5636,8 @@
           "base": "assets/screens/metria-spc/diafano-6",
           "width": 1550,
           "height": 1031,
-          "sha256": "5927da79fd9befe4e6f518d266051710e224b9da64cb4a75c4fa3f6bc58afcd0",
-          "sourceSha256": "80be564bd6ae5ef9484d86c1fc6e59a3ff79c15fd6655bd851894cf2b25d38f7",
+          "sha256": "393179bb8a7bd21f963d7dbb4b7437336f011f18c99fd8f02727397ae194bf0c",
+          "sourceSha256": "393179bb8a7bd21f963d7dbb4b7437336f011f18c99fd8f02727397ae194bf0c",
           "sources": [
             {
               "src": "assets/screens/metria-spc/diafano-6/768.webp",
@@ -5672,8 +5657,8 @@
           "base": "assets/screens/metria-spc/diafano-7",
           "width": 1550,
           "height": 1031,
-          "sha256": "ec824856df195bc44860e88bc952cd219867daf745057004205c1166bf566048",
-          "sourceSha256": "b76fc9155c0e9ad534c4f96af2c75ddb456acd5a5da6c7c279a92c3a4a685cd3",
+          "sha256": "7397883931bbdfcd84a0b1563e42eeca89f3d6f44da03931a0046cbe623453a7",
+          "sourceSha256": "7397883931bbdfcd84a0b1563e42eeca89f3d6f44da03931a0046cbe623453a7",
           "sources": [
             {
               "src": "assets/screens/metria-spc/diafano-7/768.webp",
@@ -5713,10 +5698,10 @@
           "theme": "imprimatura",
           "caption": "Metrology trends (Moonstone)",
           "base": "assets/screens/aperture-spc/imprimatura-1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "10f89a9a88b4bbf34fa822cc0581e3c70bc6dbbb0b3c568295e4e2ce10ea2760",
-          "encoding": "webp-lossless-public-aliases-v1",
+          "sha256": "8c340dbe80304c3fbcce12997c56ebe0751e2c374ddb97ff22d4d9b8d765f2ef",
+          "encoding": "webp-lossless-native-v2",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/imprimatura-1/768.webp",
@@ -5734,18 +5719,17 @@
               "src": "assets/screens/aperture-spc/imprimatura-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "47eae63cc9db1b5088c7571ca6276a90ec9db2ccf89e5e56e8672bbf4e520daf"
+          ]
         },
         {
           "sourceFilename": "original/aperture_spc5.webp",
           "theme": "imprimatura",
           "caption": "Metrology trends (Nocturne)",
           "base": "assets/screens/aperture-spc/imprimatura-5",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "01cf40825ab172c306f9a9e939b63da54d9f6fa6b46725c3a288fd51258f4567",
-          "encoding": "webp-lossless-public-aliases-v1",
+          "sha256": "1d6549d2fe7d3c9dd48d9a80984e5467943d469e81e06f1c7bf8e4bb1d0b4883",
+          "encoding": "webp-lossless-native-v2",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/imprimatura-5/768.webp",
@@ -5763,17 +5747,16 @@
               "src": "assets/screens/aperture-spc/imprimatura-5/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "53984139817019d3c3699b315980e720b4d368e1d9d6dd12383d8ce71e963e75"
+          ]
         },
         {
           "sourceFilename": "original/aperture_spc2.webp",
           "theme": "imprimatura",
           "caption": "Peak wavelength by measurement date",
           "base": "assets/screens/aperture-spc/imprimatura-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "d9623d89a0b5b32fc86230c756148fc13bf96885efb1a53d2681790817557534",
+          "sha256": "2f170f16b9f7d5aa865b9f74c42371d2a29b3ecb7266423e55cd10c75576c272",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5799,9 +5782,9 @@
           "theme": "imprimatura",
           "caption": "Measurement distributions",
           "base": "assets/screens/aperture-spc/imprimatura-3",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "33b7e7999f0a56362478838ec21ff7fe8d7c6a4406340e16841aed2a0ae86e9e",
+          "sha256": "0e9f198991dada6b01c0651919606b2258bb3fc679aa2c23b653b8711171abdc",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5827,9 +5810,9 @@
           "theme": "imprimatura",
           "caption": "Lot-by-lot box plots",
           "base": "assets/screens/aperture-spc/imprimatura-4",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "ac086f9440651cbafb154398c7030c83cffd488ad38ad26de5c229be99536f33",
+          "sha256": "87616b8906851905c446eedcb69475660d1fccf1911b07d13fc1efb739299522",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5855,9 +5838,9 @@
           "theme": "imprimatura",
           "caption": "Film thickness distribution",
           "base": "assets/screens/aperture-spc/imprimatura-6",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "1a40cdc6b302bf7d1723f1cb7cfad723d0b209d803663818388382ca498c0965",
+          "sha256": "a40ad96d2972198f5510844e23d7cf3bea0de18bc4d87e7c42a411b2d85fe059",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5883,9 +5866,9 @@
           "theme": "imprimatura",
           "caption": "Film thickness by lot and sample",
           "base": "assets/screens/aperture-spc/imprimatura-7",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "4afe969a541230f6f0ccdee2870b202abc35c5d8cb8a6efc7e587b328ab763bb",
+          "sha256": "8dc709a11e34b67aff4f955a1c91361912731d2529ad865c978a4182f442c8e4",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5911,10 +5894,9 @@
           "theme": "imprimatura",
           "caption": "Configuring a metrology analysis",
           "base": "assets/screens/aperture-spc/imprimatura-8",
-          "sourceSha256": "9b22406c61b4c7a23500692fdf855b82ef457405f8070c1de369ff06559772e1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "9b22406c61b4c7a23500692fdf855b82ef457405f8070c1de369ff06559772e1",
+          "sha256": "e0ba106817123359c31993d83ff3fa8d9369cc0d0ea2c3390d5330b0726a7730",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -5940,10 +5922,10 @@
           "theme": "tenebrismo",
           "caption": "Metrology trends (Moonstone)",
           "base": "assets/screens/aperture-spc/tenebrismo-1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "216d71f31af33db2a8357dbb2b298afdd8c78150f2dc4e68fcff6c0a09b6cb24",
-          "encoding": "webp-lossless-public-aliases-v1",
+          "sha256": "560abcb2461d0a2ad7df3e3dfaf42d88c5c2964c5370d6bd5817e68c3b2eae66",
+          "encoding": "webp-lossless-native-v2",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/tenebrismo-1/768.webp",
@@ -5961,18 +5943,17 @@
               "src": "assets/screens/aperture-spc/tenebrismo-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "dafe03f2d47fb6d3e5a23bc8494468076076d8910d80cbb74feaba9a46781696"
+          ]
         },
         {
           "sourceFilename": "void/aperture_spc5.webp",
           "theme": "tenebrismo",
           "caption": "Metrology trends (Nocturne)",
           "base": "assets/screens/aperture-spc/tenebrismo-5",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "88a4dfc1cde82f18a64ba6d96916afe2e656c3e74ade83ca448ac5b95571e50f",
-          "encoding": "webp-lossless-public-aliases-v1",
+          "sha256": "c7cd8a89944078d4fb473eff7a65ab160763d60bfdf23d256ad3ade32d8900d8",
+          "encoding": "webp-lossless-native-v2",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/tenebrismo-5/768.webp",
@@ -5990,17 +5971,16 @@
               "src": "assets/screens/aperture-spc/tenebrismo-5/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "eb044ad765ba02f169a7a70735f37f990c7dd9264ccd3a9911d0c7e0d5437c27"
+          ]
         },
         {
           "sourceFilename": "void/aperture_spc2.webp",
           "theme": "tenebrismo",
           "caption": "Peak wavelength by measurement date",
           "base": "assets/screens/aperture-spc/tenebrismo-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "5555d0a319c08a3da335825ed1738b76ff18c669f27e93e5e281a1bcdaae953f",
+          "sha256": "c4faab64ebe44cd7aa83d8e07fe1dc67d8c36b4330c2740dd23672b9e7f7bac3",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6026,9 +6006,9 @@
           "theme": "tenebrismo",
           "caption": "Measurement distributions",
           "base": "assets/screens/aperture-spc/tenebrismo-3",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "9e37a8c71ff5157d7daf671823109e9ee37dffdaaa1530b2359afe77e4317400",
+          "sha256": "c1df74231c498da6b13274a1443c658a470d3ad6452dd2760a11d4fa1dc60b53",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6054,9 +6034,9 @@
           "theme": "tenebrismo",
           "caption": "Lot-by-lot box plots",
           "base": "assets/screens/aperture-spc/tenebrismo-4",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "28bdf17895e59d456dee47513847cd6888e4c454b0abdae142bdff6b3d419d47",
+          "sha256": "7a474bec1b6caa3a1fdab4d7ba7e38d1bc323def88411c43ee3df85f88cb1aad",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6082,9 +6062,9 @@
           "theme": "tenebrismo",
           "caption": "Film thickness distribution",
           "base": "assets/screens/aperture-spc/tenebrismo-6",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "61c9d1b3e21add42108743f22db067eff5896226021bb13c35d9e118b9e430fe",
+          "sha256": "0670284c9ca917a9e365fcd5af681a4f96430a31c8e565742494599b51472269",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6110,9 +6090,9 @@
           "theme": "tenebrismo",
           "caption": "Film thickness by lot and sample",
           "base": "assets/screens/aperture-spc/tenebrismo-7",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "ff4422645b7725f419c0b8ff7637766ab238219bfe597b233e9a77aeaea41fa4",
+          "sha256": "90259b65d806f41f904449542cc4f81f581243b88ce8429be4c276bd241b2dcf",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6138,9 +6118,9 @@
           "theme": "tenebrismo",
           "caption": "Configuring a metrology analysis",
           "base": "assets/screens/aperture-spc/tenebrismo-8",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "f6a8487575969f7bba4ff6ede0db8d415ee0e124f18eb8aa6ab22f0b15ce78cc",
+          "sha256": "14187903d8c5c0fa6f246cb11671e341bce1c5ab12b8c96875893b6e1f6471ae",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6159,18 +6139,17 @@
               "src": "assets/screens/aperture-spc/tenebrismo-8/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "f6a8487575969f7bba4ff6ede0db8d415ee0e124f18eb8aa6ab22f0b15ce78cc"
+          ]
         },
         {
           "sourceFilename": "pentimento/aperture_spc.webp",
           "theme": "pentimento",
           "caption": "Metrology trends (Moonstone)",
           "base": "assets/screens/aperture-spc/pentimento-1",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "c432dd0695624c6d202bb6d2396a2d9ec841c8e51f2e347ebfd31c4953ff8b4a",
-          "encoding": "webp-lossless-public-aliases-v1",
+          "sha256": "ad5c43f6c21aaad328d2d4cd4ff0f018f4fb3b7a7b28d89e9319d3166975283c",
+          "encoding": "webp-lossless-native-v2",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/pentimento-1/768.webp",
@@ -6188,18 +6167,17 @@
               "src": "assets/screens/aperture-spc/pentimento-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "ae64c27caea43370503f589520d4782a5de350d9a2b6e3530102617d0f814345"
+          ]
         },
         {
           "sourceFilename": "pentimento/aperture_spc5.webp",
           "theme": "pentimento",
           "caption": "Metrology trends (Nocturne)",
           "base": "assets/screens/aperture-spc/pentimento-5",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "4687a9d5aafc706ef4100121af048fff015a332ede9c7a78dbdd4e925c77d384",
-          "encoding": "webp-lossless-public-aliases-v1",
+          "sha256": "f1999fa46a6772471b564853275311ef94b1d35ed253394f5e0d58c3dd87dff2",
+          "encoding": "webp-lossless-native-v2",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/pentimento-5/768.webp",
@@ -6217,17 +6195,16 @@
               "src": "assets/screens/aperture-spc/pentimento-5/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "3fb124e1caef525d1cb4286c5c44f0069de9de56b10a94288b6bbaa94c2a2840"
+          ]
         },
         {
           "sourceFilename": "pentimento/aperture_spc2.webp",
           "theme": "pentimento",
           "caption": "Peak wavelength by measurement date",
           "base": "assets/screens/aperture-spc/pentimento-2",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "b87e6efb92c5ff6e88c441a368b11bfd25580b3f7a3e329df358965fbb460cfc",
+          "sha256": "4f306899d74c1394140b2669f0f890f8c2c9757616f7e7a50bff07329eeffab9",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6253,9 +6230,9 @@
           "theme": "pentimento",
           "caption": "Measurement distributions",
           "base": "assets/screens/aperture-spc/pentimento-3",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "661803a57edbe38ca9e74e249b94339727ac127d9861f5ee17a5b57556d9c2b5",
+          "sha256": "2a275b4066186a32ed9e89b898620cd7df4d67645349ccc9d9e379906271f047",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6281,9 +6258,9 @@
           "theme": "pentimento",
           "caption": "Lot-by-lot box plots",
           "base": "assets/screens/aperture-spc/pentimento-4",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "8eb9665fb651df24fee7360c5b46c0f5c32dd74fe408acd05ebebfcfffd3dc95",
+          "sha256": "050d7dae82a4f96e0b18b38dc8249fa02e353f837220710e4e0727e48de0ac24",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6309,9 +6286,9 @@
           "theme": "pentimento",
           "caption": "Film thickness distribution",
           "base": "assets/screens/aperture-spc/pentimento-6",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "1c7490c18f66394b743d7a3dd72f7da1a89ed77e846a56ec2d99f8378a69439c",
+          "sha256": "fcbd1b1b476a184c6d7583c4f70de2b2c805c82895ea45a1728a75677f4af10a",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6337,9 +6314,9 @@
           "theme": "pentimento",
           "caption": "Film thickness by lot and sample",
           "base": "assets/screens/aperture-spc/pentimento-7",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "aff1315564207cdb7d67c24108a198b6541dc483824790f3c5580bcfd5937f95",
+          "sha256": "5d3da0122fbba5169b5ba49c2ff8eac0547c95f8080868bf60f26b4aa76ca2ed",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6365,10 +6342,9 @@
           "theme": "pentimento",
           "caption": "Configuring a metrology analysis",
           "base": "assets/screens/aperture-spc/pentimento-8",
-          "sourceSha256": "09a1c9b3688f7696a9b29ba2ecb943b1c7bbb59f633ff04e82ee1a5eca5733fc",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "09a1c9b3688f7696a9b29ba2ecb943b1c7bbb59f633ff04e82ee1a5eca5733fc",
+          "sha256": "753add4f8620d076107c7fe56beadae925eb5288d8a881b030089aecc73d93c1",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6396,8 +6372,8 @@
           "base": "assets/screens/aperture-spc/diafano-1",
           "width": 1550,
           "height": 1031,
-          "sha256": "a4a00a00c15a87c4da60b511bb8d7513902538d59ff5fc5f4c2616da01b1d533",
-          "sourceSha256": "30c9129838979714b3f47a9aff8c9e5da554989ba5de51fae04f33eac5e32bcc",
+          "sha256": "39242c85bdf883063ddd19bf867664d84a326a891f4fdac10048127c45d285be",
+          "sourceSha256": "39242c85bdf883063ddd19bf867664d84a326a891f4fdac10048127c45d285be",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/diafano-1/768.webp",
@@ -6408,7 +6384,7 @@
               "width": 1280
             }
           ],
-          "encoding": "webp-lossless-public-aliases-v1"
+          "encoding": "webp-lossless-native-v2"
         },
         {
           "theme": "diafano",
@@ -6417,8 +6393,8 @@
           "base": "assets/screens/aperture-spc/diafano-2",
           "width": 1550,
           "height": 1031,
-          "sha256": "8a9c4c12a373ca641c418a8dded093274e7f11b885b84d7f6afb49083e0b2a3b",
-          "sourceSha256": "d2f143159cafb1498cdd2f6271cb9856212cb42e6a20cedcf2db7059da37c170",
+          "sha256": "072a56ea8a6a98115f851f94b96f6363d06d52186f122bad7cb95a57d55eb3be",
+          "sourceSha256": "072a56ea8a6a98115f851f94b96f6363d06d52186f122bad7cb95a57d55eb3be",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/diafano-2/768.webp",
@@ -6429,7 +6405,7 @@
               "width": 1280
             }
           ],
-          "encoding": "webp-lossless-public-aliases-v1"
+          "encoding": "webp-lossless-native-v2"
         },
         {
           "theme": "diafano",
@@ -6438,8 +6414,8 @@
           "base": "assets/screens/aperture-spc/diafano-3",
           "width": 1550,
           "height": 1031,
-          "sha256": "499a0dd5a190e0462c10a0b4062d0f36137a50ffb7f6dea5c7b144123e22afdc",
-          "sourceSha256": "23697bf634d53ac52c2b796dcf72cec1e15c869716f151d95ff475090adcb2e7",
+          "sha256": "baac024ba37d949340c015651d16d2535c3a6c888259e88063ef7155f70ee20b",
+          "sourceSha256": "baac024ba37d949340c015651d16d2535c3a6c888259e88063ef7155f70ee20b",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/diafano-3/768.webp",
@@ -6450,7 +6426,7 @@
               "width": 1280
             }
           ],
-          "encoding": "webp-lossless-public-aliases-v1"
+          "encoding": "webp-lossless-native-v2"
         },
         {
           "theme": "diafano",
@@ -6459,8 +6435,8 @@
           "base": "assets/screens/aperture-spc/diafano-4",
           "width": 1550,
           "height": 1031,
-          "sha256": "a5247de7c5c0320366fbf9dd1493f5077beffb1ddd2e003e4a809088ec21eeb7",
-          "sourceSha256": "be5b587468d9b4a0d32159b9528822636e1ae99c8dee95c850cc298fc1641cc4",
+          "sha256": "ae5dd5d2c4b5c270ad3bb0d94bdebc4b58d3c21d23a3ab185507fad1cd11889b",
+          "sourceSha256": "ae5dd5d2c4b5c270ad3bb0d94bdebc4b58d3c21d23a3ab185507fad1cd11889b",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/diafano-4/768.webp",
@@ -6471,7 +6447,7 @@
               "width": 1280
             }
           ],
-          "encoding": "webp-lossless-public-aliases-v1"
+          "encoding": "webp-lossless-native-v2"
         },
         {
           "theme": "diafano",
@@ -6480,8 +6456,8 @@
           "base": "assets/screens/aperture-spc/diafano-5",
           "width": 1550,
           "height": 1031,
-          "sha256": "592c08eb993395a2b306163f4d1ab49008e606c2a556badb7f397c2d2997731b",
-          "sourceSha256": "e02c0aa86e49dd61c79d86231843f324120d02db9078e6152ef85c8585dd0f77",
+          "sha256": "a1711c65cbb57a884b6aff976403e9460f2bf78bc0dcb667d77e144115d09a04",
+          "sourceSha256": "a1711c65cbb57a884b6aff976403e9460f2bf78bc0dcb667d77e144115d09a04",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/diafano-5/768.webp",
@@ -6492,7 +6468,7 @@
               "width": 1280
             }
           ],
-          "encoding": "webp-lossless-public-aliases-v1"
+          "encoding": "webp-lossless-native-v2"
         },
         {
           "theme": "diafano",
@@ -6501,8 +6477,8 @@
           "base": "assets/screens/aperture-spc/diafano-6",
           "width": 1550,
           "height": 1031,
-          "sha256": "75f2109ae303f47d27f825b530a62537a2032c73cb57c858c383490574c5177c",
-          "sourceSha256": "94deda26d0312a92009cfacc77c2820a95f0c74286d0c330e5909f8a5fc94ee1",
+          "sha256": "4687884911b0a60425aae6a124e6d3460e55c8130e6c58e45810283b604cf9ba",
+          "sourceSha256": "4687884911b0a60425aae6a124e6d3460e55c8130e6c58e45810283b604cf9ba",
           "sources": [
             {
               "src": "assets/screens/aperture-spc/diafano-6/768.webp",
@@ -6513,7 +6489,7 @@
               "width": 1280
             }
           ],
-          "encoding": "webp-lossless-public-aliases-v1"
+          "encoding": "webp-lossless-native-v2"
         },
         {
           "theme": "diafano",
@@ -6522,7 +6498,7 @@
           "base": "assets/screens/aperture-spc/diafano-loading",
           "width": 1550,
           "height": 1031,
-          "sha256": "38c73323fa9ac2cbd1a066cc8846e907df1c577876a948db8127fbf6f6c78aa5",
+          "sha256": "5bbb36db99ee9ad9e42cfca370b605c603d1657c7f54da858825026f847b1cb7",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6534,7 +6510,7 @@
               "width": 1280
             }
           ],
-          "sourceSha256": "38c73323fa9ac2cbd1a066cc8846e907df1c577876a948db8127fbf6f6c78aa5"
+          "sourceSha256": "5bbb36db99ee9ad9e42cfca370b605c603d1657c7f54da858825026f847b1cb7"
         }
       ],
       "memberships": [
@@ -6568,9 +6544,9 @@
           "theme": "imprimatura",
           "caption": "E-Test wafer comparison",
           "base": "assets/screens/data-lens/imprimatura-1",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "3e30863d92f5ee6185f7a31523163394bab72e1f77b5958e08fd062d779d8b47",
+          "sha256": "34090813bd2a6e3b2eb4510541d7e5873d1143786e54bfd39124c419e8a1fa37",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6598,7 +6574,7 @@
           "base": "assets/screens/data-lens/imprimatura-2",
           "width": 3312,
           "height": 2204,
-          "sha256": "cf7244a7547b094ff80dd91ffde55e7fe820693b882ebeef6e9dfcd7c64b4b02",
+          "sha256": "3046d9ec5057e620bf89c5190fd3fdbf1b2636dbfa7cbf9a8bf86e2514afb9fb",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6617,17 +6593,16 @@
               "src": "assets/screens/data-lens/imprimatura-2/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "cf7244a7547b094ff80dd91ffde55e7fe820693b882ebeef6e9dfcd7c64b4b02"
+          ]
         },
         {
           "sourceFilename": "original/data_lens3.webp",
           "theme": "imprimatura",
           "caption": "Run-to-run measurements (Moonstone)",
           "base": "assets/screens/data-lens/imprimatura-3",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "946aaefbaa577f8c93ca92db17827aa546ce15d54695742225184e609df8ad16",
+          "sha256": "5663c792ec3c936028e57f60c8a456973436349579948496f996bb495a9c772e",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6646,17 +6621,16 @@
               "src": "assets/screens/data-lens/imprimatura-3/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "946aaefbaa577f8c93ca92db17827aa546ce15d54695742225184e609df8ad16"
+          ]
         },
         {
           "sourceFilename": "original/data_lens6.webp",
           "theme": "imprimatura",
           "caption": "Run-to-run measurements (Nocturne)",
           "base": "assets/screens/data-lens/imprimatura-6",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "a663fad30c24941256275bed1963c479e4ba1047ba810b3420181e65e081bb70",
+          "sha256": "2ba83db3ffeb47266059a1c211711961078b087f89e0a623708db8a2ab602a73",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6675,17 +6649,16 @@
               "src": "assets/screens/data-lens/imprimatura-6/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "a663fad30c24941256275bed1963c479e4ba1047ba810b3420181e65e081bb70"
+          ]
         },
         {
           "sourceFilename": "original/data_lens4.webp",
           "theme": "imprimatura",
           "caption": "Measurement distributions",
           "base": "assets/screens/data-lens/imprimatura-4",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "f60bb3a88776bb625f1788249dc430341e5bb76dbdd7f2b6ef259ea1a2be5cef",
+          "sha256": "7d53cd864a2e161adf154e42af4bee725cf06a717e9149e815e9bfd559a18e6e",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6711,9 +6684,9 @@
           "theme": "imprimatura",
           "caption": "Wafer profiles",
           "base": "assets/screens/data-lens/imprimatura-5",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "1a707b19b47d17bb6a0489605be0251fa53eb3b0e5e8d96d34af6630500b9839",
+          "sha256": "068f1e0d2c8f84185b9f5aaae981d62062c92cba9e77414fce8b2daed9bb1cea",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6739,9 +6712,9 @@
           "theme": "imprimatura",
           "caption": "Measurement relationships across three runs",
           "base": "assets/screens/data-lens/imprimatura-7",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "6e5a2865f0ec9155a1b5e2338186620f9ddd27eae7e430784e029e924870ff39",
+          "sha256": "7dc2a2523c9ca06436c48c40cc38a27ccb5c0a953cf14409be85063d690385ee",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6767,9 +6740,9 @@
           "theme": "imprimatura",
           "caption": "Wafer profiles with the docked Records table",
           "base": "assets/screens/data-lens/imprimatura-8",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "7cef98691524886ddf246d32ff0143f979cca048dc599d466e04322004c4d301",
+          "sha256": "fcee73771d04c7744dced023074e1c9106bb150bdece5d42c99923953e93a3f9",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6795,9 +6768,9 @@
           "theme": "imprimatura",
           "caption": "Wafer profiles with measurement statistics",
           "base": "assets/screens/data-lens/imprimatura-9",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "ef3e17a9cbc3f9b1da8acb073bb36bf066a728ddf8dbc9a97e63176532cdc209",
+          "sha256": "6ec0f0914ee50425efcdd431de49199310e0e60276059d14a8cc4c9857d699cc",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6823,9 +6796,9 @@
           "theme": "imprimatura",
           "caption": "Measured E-Test site maps",
           "base": "assets/screens/data-lens/imprimatura-10",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "26f92f8c1aa675a5434d9266c1aad5a11d9b509e8595c09435c1b33a764b13ee",
+          "sha256": "4d7e4c81ae6e32c7ff693e87e9a20890f9a5cee54b235aba43ff833424d9b7b0",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6851,10 +6824,9 @@
           "theme": "imprimatura",
           "caption": "Opening measurement files",
           "base": "assets/screens/data-lens/imprimatura-11",
-          "sourceSha256": "2243dbf9e59e307671a4f7a8400155f3310492b3b869a3f343cc01d384702672",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "2243dbf9e59e307671a4f7a8400155f3310492b3b869a3f343cc01d384702672",
+          "sha256": "83e4df89c0695efff350d47161286f91d8b1429ebf1387bebec4e2de3b0ba617",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6880,9 +6852,9 @@
           "theme": "tenebrismo",
           "caption": "E-Test wafer comparison",
           "base": "assets/screens/data-lens/tenebrismo-1",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "1b96dcc00c0a74decbad1c6f49980a52d94bf453200795b8bb29435fedf38875",
+          "sha256": "8723c78e463e1f2cad4463205da212cc083de93772ca04f1356c1b29cc88e8d2",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6910,7 +6882,7 @@
           "base": "assets/screens/data-lens/tenebrismo-2",
           "width": 3312,
           "height": 2204,
-          "sha256": "66b030b42c8759d6ec39ee37a6df387b21b419cd42eb80f30de53a2daf98dff2",
+          "sha256": "aac7370b4d0b3033ddbc7305cb424ec090232ec1e0bdf6224b1f226c9a3d5b4a",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6929,17 +6901,16 @@
               "src": "assets/screens/data-lens/tenebrismo-2/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "66b030b42c8759d6ec39ee37a6df387b21b419cd42eb80f30de53a2daf98dff2"
+          ]
         },
         {
           "sourceFilename": "void/data_lens3.webp",
           "theme": "tenebrismo",
           "caption": "Run-to-run measurements (Moonstone)",
           "base": "assets/screens/data-lens/tenebrismo-3",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "82bfba1264fd6d2076bf870d58effc0eb0429009ed0224345567b61529f9fe5d",
+          "sha256": "79d4ea6b983e9f98f64ddc0167c090c376963da78953b8a06a5f9d13b15c3bff",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6958,17 +6929,16 @@
               "src": "assets/screens/data-lens/tenebrismo-3/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "82bfba1264fd6d2076bf870d58effc0eb0429009ed0224345567b61529f9fe5d"
+          ]
         },
         {
           "sourceFilename": "void/data_lens6.webp",
           "theme": "tenebrismo",
           "caption": "Run-to-run measurements (Nocturne)",
           "base": "assets/screens/data-lens/tenebrismo-6",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "f03eebee4e629b7451445dd4d2680def79f32cddb5320071fa22f1798b738ae8",
+          "sha256": "949ced60f344060d0f0e8509e9513ed9d2948e87d56acab07d1f26dc93ddc467",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -6987,17 +6957,16 @@
               "src": "assets/screens/data-lens/tenebrismo-6/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "f03eebee4e629b7451445dd4d2680def79f32cddb5320071fa22f1798b738ae8"
+          ]
         },
         {
           "sourceFilename": "void/data_lens4.webp",
           "theme": "tenebrismo",
           "caption": "Measurement distributions",
           "base": "assets/screens/data-lens/tenebrismo-4",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "0058af1e292197bac2ac03db720ff8fe5595d19ac9c78fc8ab2bc51b796587b6",
+          "sha256": "2cb4b1c87e5174b3b3d89e35b72b452d3524104a21bb155c7d68c82193cd7161",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7023,9 +6992,9 @@
           "theme": "tenebrismo",
           "caption": "Wafer profiles",
           "base": "assets/screens/data-lens/tenebrismo-5",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "f085d87162e8d081103979d94dad1d0bef65420c6317cf5d7aeb95b7122cc8f8",
+          "sha256": "d6977de7c0c3a23d2ec74cf4c5c48acedfcbd546467fab0a6cc665392f9a0e31",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7051,9 +7020,9 @@
           "theme": "tenebrismo",
           "caption": "Measurement relationships across three runs",
           "base": "assets/screens/data-lens/tenebrismo-7",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "1728ec0237f703f0dd074d4775dc4c57d7a2006adb7ee6b94564b9cfb9a2934a",
+          "sha256": "a4f7cc53f570a9691cd7851f27fd51390b352246388ad7f7e1cd92e948d45e01",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7079,9 +7048,9 @@
           "theme": "tenebrismo",
           "caption": "Wafer profiles with the docked Records table",
           "base": "assets/screens/data-lens/tenebrismo-8",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "82d62280cd552bdfa1d5da630a63c2dcd1f8ea766040acdb9c830fcaf4b08a1c",
+          "sha256": "9649cab3b0f890601c75ab5ca454204bb14527c5bc0941c902b4986e0c804ba7",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7107,9 +7076,9 @@
           "theme": "tenebrismo",
           "caption": "Wafer profiles with measurement statistics",
           "base": "assets/screens/data-lens/tenebrismo-9",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "11aa4947bd37fa34dba3e48c6b1d6d9e0e8a0cf85ec6d585a1c02f8047129e15",
+          "sha256": "ad02681d91c734c46742985027b2223cf8dacccbb32bc7d3c6e3878d065a1d32",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7135,9 +7104,9 @@
           "theme": "tenebrismo",
           "caption": "Measured E-Test site maps",
           "base": "assets/screens/data-lens/tenebrismo-10",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "9715ebcff7b232a2cc74440ec7ba279d68105f5c154b632139308358aa9fb3e1",
+          "sha256": "5678433f6bf804efffc64fadcfdde24825ec773a7c68933c358d228dd42a85b5",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7163,9 +7132,9 @@
           "theme": "tenebrismo",
           "caption": "Opening measurement files",
           "base": "assets/screens/data-lens/tenebrismo-11",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "bad2b9b3d90744af0ad3851c02265ab9395483357dfda2ce0cedf642bf01a82e",
+          "sha256": "599e4b3b83573a28bca8e8088b9c2b3545680f08dda278ba31daffc7d8811b6d",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7184,17 +7153,16 @@
               "src": "assets/screens/data-lens/tenebrismo-11/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "bad2b9b3d90744af0ad3851c02265ab9395483357dfda2ce0cedf642bf01a82e"
+          ]
         },
         {
           "sourceFilename": "pentimento/data_lens.webp",
           "theme": "pentimento",
           "caption": "E-Test wafer comparison",
           "base": "assets/screens/data-lens/pentimento-1",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "b248c4eb2223434e7deefa29f81b52b727232a8f2f84ddd44aab6f68b8f6f40e",
+          "sha256": "5a7ce665613ddd19575bc8d1be7d122df4038231741a6d93eac78574a854fa9b",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7222,7 +7190,7 @@
           "base": "assets/screens/data-lens/pentimento-2",
           "width": 3312,
           "height": 2204,
-          "sha256": "6dac4ca153f761ca70d1eb3a97dbb8bfe5cbdc5d24515d3418fedbf62e47a182",
+          "sha256": "01ccdf24a19410b9d664a936d9dc0e8f25f517896cdb03867857c305883ebad7",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7241,17 +7209,16 @@
               "src": "assets/screens/data-lens/pentimento-2/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "6dac4ca153f761ca70d1eb3a97dbb8bfe5cbdc5d24515d3418fedbf62e47a182"
+          ]
         },
         {
           "sourceFilename": "pentimento/data_lens3.webp",
           "theme": "pentimento",
           "caption": "Run-to-run measurements (Moonstone)",
           "base": "assets/screens/data-lens/pentimento-3",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "366b36299e8e6072803a278ffe2e375eb7e5f3d3173fec0a9407797dc2bdfbdc",
+          "sha256": "d3bb85c75a952fa1fe3e42c156fd2fe744570437f52e2ab0c5eb518c317f235b",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7270,17 +7237,16 @@
               "src": "assets/screens/data-lens/pentimento-3/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "366b36299e8e6072803a278ffe2e375eb7e5f3d3173fec0a9407797dc2bdfbdc"
+          ]
         },
         {
           "sourceFilename": "pentimento/data_lens6.webp",
           "theme": "pentimento",
           "caption": "Run-to-run measurements (Nocturne)",
           "base": "assets/screens/data-lens/pentimento-6",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "e4d54c7805a43e4d8b50f4c24da700c34ebadadddc20aa3d956c0d74dec93ee0",
+          "sha256": "ca33bb8107b9d37fba802261017b088504c44183a309c8f18b0178a3e53f2e8a",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7299,17 +7265,16 @@
               "src": "assets/screens/data-lens/pentimento-6/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "e4d54c7805a43e4d8b50f4c24da700c34ebadadddc20aa3d956c0d74dec93ee0"
+          ]
         },
         {
           "sourceFilename": "pentimento/data_lens4.webp",
           "theme": "pentimento",
           "caption": "Measurement distributions",
           "base": "assets/screens/data-lens/pentimento-4",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "a159621f66075dafe5a9929c0725894b2438cd4294d331ba307cd6c6d63737d8",
+          "sha256": "3ef99217212517674b30bd27cb353c14bd49273ae6ad11566f75c31b5e337e70",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7335,9 +7300,9 @@
           "theme": "pentimento",
           "caption": "Wafer profiles",
           "base": "assets/screens/data-lens/pentimento-5",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "66f56469b3732a01146fdfd5c49dc458cc90c1b8272894f992284ababa15bda4",
+          "sha256": "a492d107db75a74ab05f732c7f15ea8716fc2c161df1bb2b3815052d346ae141",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7363,9 +7328,9 @@
           "theme": "pentimento",
           "caption": "Measurement relationships across three runs",
           "base": "assets/screens/data-lens/pentimento-7",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "386dff99b5d021a3fc0c5167c5c82b27922c56d081a1dab9aa916a1bd5ed2caa",
+          "sha256": "ee7713c958c7d27823a3e58dbd7f0cd415c9688fbb3abb9da7a010c3c0393370",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7391,9 +7356,9 @@
           "theme": "pentimento",
           "caption": "Wafer profiles with the docked Records table",
           "base": "assets/screens/data-lens/pentimento-8",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "3d08b3c6c35349558900e86009d3a9174c5c394e457e7fc5029624568230e89e",
+          "sha256": "2d0fb508810ef356e400fe36f2a85c4877ab188e885de67bea5ce549af7e825f",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7419,9 +7384,9 @@
           "theme": "pentimento",
           "caption": "Wafer profiles with measurement statistics",
           "base": "assets/screens/data-lens/pentimento-9",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "d559f2147748b9360015403ba4402d1ebee06f8e673e7470ae9b3e361c916e32",
+          "sha256": "f0e5b16fa32c81323e105e7801d8809c137829dae83d9cf36db431767f0cb45d",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7447,9 +7412,9 @@
           "theme": "pentimento",
           "caption": "Measured E-Test site maps",
           "base": "assets/screens/data-lens/pentimento-10",
-          "width": 3075,
+          "width": 3080,
           "height": 2050,
-          "sha256": "08697cf80e2f11ae44aaf2d765278f9ab3c71485d24801a1989313f61f391d9f",
+          "sha256": "b62bf3a24de06f9889665d9b417097b39b5cdf7586c6b4072dd6a5fd71919497",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7475,10 +7440,9 @@
           "theme": "pentimento",
           "caption": "Opening measurement files",
           "base": "assets/screens/data-lens/pentimento-11",
-          "sourceSha256": "1055f28c31d1f89c71bd2a9c4fbb0d96ff85cdf9065b2233eaa43a08211aace8",
-          "width": 3076,
+          "width": 3080,
           "height": 2050,
-          "sha256": "1055f28c31d1f89c71bd2a9c4fbb0d96ff85cdf9065b2233eaa43a08211aace8",
+          "sha256": "8825f5689a6aa18a219ba31836f81755c0df01784a0174cbda3d3e0e12a843fb",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -7506,8 +7470,8 @@
           "base": "assets/screens/data-lens/diafano-1",
           "width": 1550,
           "height": 1031,
-          "sha256": "6d0e677653cb48904b2bab0d9a92a1e4b23ce87d85617c67677f9ac09afffa43",
-          "sourceSha256": "827180f78cff96973edf043494970b80cbf3a7641b7eb1568ba40c4a59a1a403",
+          "sha256": "422ff66989203b6bd4a28163d8c3dd1601fd6cba9902e44485e41242735dd164",
+          "sourceSha256": "422ff66989203b6bd4a28163d8c3dd1601fd6cba9902e44485e41242735dd164",
           "sources": [
             {
               "src": "assets/screens/data-lens/diafano-1/768.webp",
@@ -7525,10 +7489,10 @@
           "caption": "Three rows of five circular wafer heatmaps · synthetic wavelength readings · per-wafer colour scales",
           "sourceFilename": "diafano/data_lens2.webp",
           "base": "assets/screens/data-lens/diafano-2",
-          "width": 1550,
-          "height": 1031,
-          "sha256": "181055eb7c4c51304073d2839f8c111c50c543333f0b9194b0c81e40d8585b78",
-          "sourceSha256": "a1ea1b47443c7f2b09f42df95d5e418eccd47de50b89cff148fc804f46696c43",
+          "width": 2070,
+          "height": 1378,
+          "sha256": "3abb4f9a337c0ee48002ef1195b5ff2ebe450b62f6e9f0e678a50d5525188c44",
+          "sourceSha256": "3abb4f9a337c0ee48002ef1195b5ff2ebe450b62f6e9f0e678a50d5525188c44",
           "sources": [
             {
               "src": "assets/screens/data-lens/diafano-2/768.webp",
@@ -7537,6 +7501,10 @@
             {
               "src": "assets/screens/data-lens/diafano-2/1280.webp",
               "width": 1280
+            },
+            {
+              "src": "assets/screens/data-lens/diafano-2/1920.webp",
+              "width": 1920
             }
           ],
           "encoding": "webp-lossless-native-v2"
@@ -7548,8 +7516,8 @@
           "base": "assets/screens/data-lens/diafano-3",
           "width": 1550,
           "height": 1031,
-          "sha256": "c992458564c3dbc02bfb638f621c883284057d5ed42f3c3c1974cc42b13fab69",
-          "sourceSha256": "105b7ebc213c58c213eeb7da19dd2683b432efe466600674fc74025ed89d9d5f",
+          "sha256": "114be841b5b99dd06973f2f1aa99f9f21cd762565867ce39dd16ee4df4a5b244",
+          "sourceSha256": "114be841b5b99dd06973f2f1aa99f9f21cd762565867ce39dd16ee4df4a5b244",
           "sources": [
             {
               "src": "assets/screens/data-lens/diafano-3/768.webp",
@@ -7569,8 +7537,8 @@
           "base": "assets/screens/data-lens/diafano-4",
           "width": 1550,
           "height": 1031,
-          "sha256": "2cd09409d3d2b8982d4b0c71c67730735644fdf2dc71fae7d06c885a218fbfe0",
-          "sourceSha256": "2c8fa437c2453f643153c2cbd56cd03fa42a43bece5277d418abbe548d62b855",
+          "sha256": "87310b1e30dabdf79be0fabea84c90705e8de423796ff7907b898ac03761af18",
+          "sourceSha256": "87310b1e30dabdf79be0fabea84c90705e8de423796ff7907b898ac03761af18",
           "sources": [
             {
               "src": "assets/screens/data-lens/diafano-4/768.webp",
@@ -7590,8 +7558,8 @@
           "base": "assets/screens/data-lens/diafano-5",
           "width": 1550,
           "height": 1031,
-          "sha256": "0b4a97d25faacea2b16fe1158b997b36348517dc1f63eb717a3bbed2b880713e",
-          "sourceSha256": "562e4ac880a345f052633f3703272905c931364b5588320afa88dc4808cb8583",
+          "sha256": "fbf84550f86dcba7aa1b4ec534e15d8b4ff2deb75ca5b97c87a1cd3a32befb28",
+          "sourceSha256": "fbf84550f86dcba7aa1b4ec534e15d8b4ff2deb75ca5b97c87a1cd3a32befb28",
           "sources": [
             {
               "src": "assets/screens/data-lens/diafano-5/768.webp",
@@ -7611,8 +7579,8 @@
           "base": "assets/screens/data-lens/diafano-6",
           "width": 1550,
           "height": 1031,
-          "sha256": "6398a0b397bce5e798c3d1cfbedb68c546da41f47b5bdf619ff776d94517067b",
-          "sourceSha256": "6b43a908d4b349ac7e838ff087f66ad069eabede7cfabe80223aa4a6ffb96b82",
+          "sha256": "ce4ef2f003d6ada2ec6b0d814b2b8e40c1e14c96ce80b8143286eb4721e6634e",
+          "sourceSha256": "ce4ef2f003d6ada2ec6b0d814b2b8e40c1e14c96ce80b8143286eb4721e6634e",
           "sources": [
             {
               "src": "assets/screens/data-lens/diafano-6/768.webp",
@@ -7632,8 +7600,8 @@
           "base": "assets/screens/data-lens/diafano-7",
           "width": 1550,
           "height": 1031,
-          "sha256": "9b616938ffbb6f415dfb5649a02885b75029c6578f41c3cd7b526216a943aea9",
-          "sourceSha256": "92e8d140434df1113de7da55a2f126757a2717d561de1594f5406bef50d990a3",
+          "sha256": "6816a1d78c6e6a969cd5f924fcf383435621a66335cce8b525d1ace6488d7a97",
+          "sourceSha256": "6816a1d78c6e6a969cd5f924fcf383435621a66335cce8b525d1ace6488d7a97",
           "sources": [
             {
               "src": "assets/screens/data-lens/diafano-7/768.webp",

@@ -4,6 +4,7 @@ Uses the existing offline harness: no samples, equipment, preferences or desktop
 source files are changed. Custom painted diagrams remain inline vector geometry.
 """
 import os, sys, json, re, types, hashlib, runpy
+from contextlib import nullcontext
 from functools import lru_cache
 from pathlib import Path
 from unittest.mock import patch
@@ -166,7 +167,11 @@ def vector(w, button_frame=False):
             option=QStyleOptionButton();w.initStyleOption(option)
             w.style().drawControl(QStyle.CE_PushButton,option,painter,w)
         else:
-            QWidget.render(w,painter,QPoint(),QRegion(),QWidget.DrawWindowBackground)
+            # The public layout uses the native waveform when the idle Epi
+            # glyph would otherwise embed an animated raster frame.
+            idle_signal = type(w).__name__ == 'EmptySignalGlyph' and not w.loading
+            with patch.object(w, '_movie', None) if idle_signal else nullcontext():
+                QWidget.render(w,painter,QPoint(),QRegion(),QWidget.DrawWindowBackground)
     finally:painter.end();buf.close()
     text=bytes(data).decode('utf-8')
     if '<image' in text:return None
