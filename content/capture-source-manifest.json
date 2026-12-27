@@ -21,7 +21,7 @@
   ],
   "captures": 363,
   "encoding": "Lossless WebP. Public derivatives may include neutral title marks or fictional display identifiers. Responsive WebP quality 94.",
-  "bytes": 207882036,
+  "bytes": 210035456,
   "records": [
     {
       "app": "altus-lotviewer",
@@ -764,68 +764,68 @@
       "app": "aix-dt-assistant",
       "theme": "imprimatura",
       "source": "original/aix_dt_assistant.webp",
-      "sourceSha256": "939ed3b08bbe4ffa9cf6c6ed9085a90336d3d218ba30aaa7c51cfebdcfbf6837",
+      "sourceSha256": "112ebbbf6f83cea2a19ae07f34b557ccf5fcc269108b41ecba4c009986a47811",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aix-dt-assistant/imprimatura-1/full.webp",
-      "displaySha256": "939ed3b08bbe4ffa9cf6c6ed9085a90336d3d218ba30aaa7c51cfebdcfbf6837"
+      "displaySha256": "112ebbbf6f83cea2a19ae07f34b557ccf5fcc269108b41ecba4c009986a47811"
     },
     {
       "app": "aix-dt-assistant",
       "theme": "imprimatura",
       "source": "original/aix_dt_assistant2.webp",
-      "sourceSha256": "46ff170c966ac8f394429e7af491d6dbff2c737dec7cd0eabdcd2401181fa0da",
+      "sourceSha256": "8e97406b217c0dc3c1b8858b15334c9fd7b344275f6506d576708550e7486246",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aix-dt-assistant/imprimatura-2/full.webp",
-      "displaySha256": "46ff170c966ac8f394429e7af491d6dbff2c737dec7cd0eabdcd2401181fa0da"
+      "displaySha256": "8e97406b217c0dc3c1b8858b15334c9fd7b344275f6506d576708550e7486246"
     },
     {
       "app": "aix-dt-assistant",
       "theme": "tenebrismo",
       "source": "void/aix_dt_assistant.webp",
-      "sourceSha256": "a78356089e1f32dc529aebb3f366a58ccae4d8bce99789e843d8ae44014d2aa8",
+      "sourceSha256": "d46bc2ff17e43de037aad07902da5f6ec5b0002bf9cfedf218007ba9cf0b09e0",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aix-dt-assistant/tenebrismo-1/full.webp",
-      "displaySha256": "a78356089e1f32dc529aebb3f366a58ccae4d8bce99789e843d8ae44014d2aa8"
+      "displaySha256": "d46bc2ff17e43de037aad07902da5f6ec5b0002bf9cfedf218007ba9cf0b09e0"
     },
     {
       "app": "aix-dt-assistant",
       "theme": "tenebrismo",
       "source": "void/aix_dt_assistant2.webp",
-      "sourceSha256": "ef4632fe4787dc60504bfe1dabde518cdff76cec6744c6a567f79b87adc6f184",
+      "sourceSha256": "8b6d584480cd944b734ca8c127c540048e337548f614eee09dc5923e76a279fd",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aix-dt-assistant/tenebrismo-2/full.webp",
-      "displaySha256": "ef4632fe4787dc60504bfe1dabde518cdff76cec6744c6a567f79b87adc6f184"
+      "displaySha256": "8b6d584480cd944b734ca8c127c540048e337548f614eee09dc5923e76a279fd"
     },
     {
       "app": "aix-dt-assistant",
       "theme": "pentimento",
       "source": "pentimento/aix_dt_assistant.webp",
-      "sourceSha256": "38c03cb781fcba7d935250201d4d84817e6260847be03c8c5f5e0bd1f8081c03",
+      "sourceSha256": "03ba306f159c45d97959390768f6220d71144255070bef28f723da3f82878c0f",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aix-dt-assistant/pentimento-1/full.webp",
-      "displaySha256": "38c03cb781fcba7d935250201d4d84817e6260847be03c8c5f5e0bd1f8081c03"
+      "displaySha256": "03ba306f159c45d97959390768f6220d71144255070bef28f723da3f82878c0f"
     },
     {
       "app": "aix-dt-assistant",
       "theme": "pentimento",
       "source": "pentimento/aix_dt_assistant2.webp",
-      "sourceSha256": "85eed364a46dec97b9aa3d42149131117058a6a53ebae1e608ab9481ee77687e",
+      "sourceSha256": "11ccb3135fff3d908e6fdb3f9753bce6290a73afb507432bcac89265fdc04e04",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aix-dt-assistant/pentimento-2/full.webp",
-      "displaySha256": "85eed364a46dec97b9aa3d42149131117058a6a53ebae1e608ab9481ee77687e"
+      "displaySha256": "11ccb3135fff3d908e6fdb3f9753bce6290a73afb507432bcac89265fdc04e04"
     },
     {
       "app": "aix-dt-assistant",
       "theme": "diafano",
       "source": "diafano/aix_dt_assistant.webp",
-      "sourceSha256": "15b366d9fca4bf0f7453d262fc3901d6cfe116ecc782292feeb3acddc6642d99",
-      "displaySha256": "15b366d9fca4bf0f7453d262fc3901d6cfe116ecc782292feeb3acddc6642d99",
+      "sourceSha256": "de32c0dd47c4a7407db540bc92bfa67c3c0754badbe478cc2c18b71ae62b8857",
+      "displaySha256": "de32c0dd47c4a7407db540bc92bfa67c3c0754badbe478cc2c18b71ae62b8857",
       "width": 1550,
       "height": 1031,
       "full": "assets/screens/aix-dt-assistant/diafano-1/full.webp"
@@ -834,8 +834,8 @@
       "app": "aix-dt-assistant",
       "theme": "diafano",
       "source": "diafano/aix_dt_assistant2.webp",
-      "sourceSha256": "ab77490da983e4a928581d4ec09ebe7501325e3f5e18172eb243489507689287",
-      "displaySha256": "ab77490da983e4a928581d4ec09ebe7501325e3f5e18172eb243489507689287",
+      "sourceSha256": "e517b7d85aa1fe3d9e5931f4ca53fa0b335c76b4ab470f1e91f8633944044826",
+      "displaySha256": "e517b7d85aa1fe3d9e5931f4ca53fa0b335c76b4ab470f1e91f8633944044826",
       "width": 1550,
       "height": 1031,
       "full": "assets/screens/aix-dt-assistant/diafano-2/full.webp"
