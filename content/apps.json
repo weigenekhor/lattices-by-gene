@@ -4355,7 +4355,7 @@
           "base": "assets/screens/anko-helper/imprimatura-1",
           "width": 3076,
           "height": 2050,
-          "sha256": "1aac496f7ef9651c3913378c1c85fbd97ce782f6266e65dcc9b8d7379a615987",
+          "sha256": "f6a9e100df1663fd992d5cefa92dea0082a669fdd32bcaf9827970940def6ef2",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4383,7 +4383,7 @@
           "base": "assets/screens/anko-helper/tenebrismo-1",
           "width": 3076,
           "height": 2050,
-          "sha256": "ef571bee11dca5e762b637151c64f62dee1c5cb231b5eaea177c848120869771",
+          "sha256": "da9563c24d237ebdd4cf6aa1a9e765ee6ca7b99b3935821df55ecb51def45a72",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4411,7 +4411,7 @@
           "base": "assets/screens/anko-helper/pentimento-1",
           "width": 3076,
           "height": 2050,
-          "sha256": "113c1ca3a3aedc635b82302f816682541379eab97e7ea37305b7cd6036cd707c",
+          "sha256": "3556c1bef2c9589f7013e04321b1f21709be3c07af27cad3a992de0206bb9247",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4439,8 +4439,8 @@
           "base": "assets/screens/anko-helper/diafano-1",
           "width": 1550,
           "height": 1031,
-          "sha256": "6849c538bd74652c58b51d7448cb23f0b3492e2f56518605fb2c5f3a76fe6121",
-          "sourceSha256": "6849c538bd74652c58b51d7448cb23f0b3492e2f56518605fb2c5f3a76fe6121",
+          "sha256": "84dc9645f365f131916866930d94c152684d8a7c699e7057afcea1ec8ed4716c",
+          "sourceSha256": "84dc9645f365f131916866930d94c152684d8a7c699e7057afcea1ec8ed4716c",
           "sources": [
             {
               "src": "assets/screens/anko-helper/diafano-1/768.webp",
@@ -4460,8 +4460,8 @@
           "base": "assets/screens/anko-helper/diafano-2",
           "width": 1550,
           "height": 1031,
-          "sha256": "3cbfe2ebdf0c9a08c6ad2a89853396524dce1c515cffb70f5fb47465e6e66e82",
-          "sourceSha256": "3cbfe2ebdf0c9a08c6ad2a89853396524dce1c515cffb70f5fb47465e6e66e82",
+          "sha256": "0df02ac5866bddf5b0bca661feda68f57698be46d358f5f7a59a5391c2b4f33b",
+          "sourceSha256": "0df02ac5866bddf5b0bca661feda68f57698be46d358f5f7a59a5391c2b4f33b",
           "sources": [
             {
               "src": "assets/screens/anko-helper/diafano-2/768.webp",
@@ -4481,8 +4481,8 @@
           "base": "assets/screens/anko-helper/diafano-3",
           "width": 1550,
           "height": 1031,
-          "sha256": "48dd49646f9b6d89a5c5598349ef604644a35b43edfd95167c5286f3dcc83fcf",
-          "sourceSha256": "48dd49646f9b6d89a5c5598349ef604644a35b43edfd95167c5286f3dcc83fcf",
+          "sha256": "286c9a4a259d1fdcf2d2baffa0e5af49f9410eeedbba8c04c6891942fb0f487c",
+          "sourceSha256": "286c9a4a259d1fdcf2d2baffa0e5af49f9410eeedbba8c04c6891942fb0f487c",
           "sources": [
             {
               "src": "assets/screens/anko-helper/diafano-3/768.webp",
