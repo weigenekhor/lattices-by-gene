@@ -22,6 +22,9 @@
 .principle-figure figcaption{padding-top:12px}
 .principle-figure h3{font-size:clamp(18px,1.6vw,22px);line-height:1.3;font-weight:500;letter-spacing:-.024em;margin-bottom:14px;color:var(--text)}
 .principle-figure figcaption p{font-size:14px;line-height:1.72;color:var(--muted);max-width:35ch;text-wrap:pretty}
+@media(width>1100px){
+ .lattices-site .principle-figure figcaption p:not(.reasoning-handoff){width:100%;max-width:48ch}
+}
 .principle-figure figcaption .reasoning-handoff{font-size:12px;line-height:1.65;color:var(--accent);margin-top:20px;max-width:none;white-space:nowrap}
 @media(max-width:1100px){.principles{padding-block:88px 90px}.principle-figure{padding:20px;grid-template-rows:auto 225px 1fr}.thinking-preface h2{font-size:clamp(38px,4.6vw,54px)}.principle-cycle{margin-top:54px}.principle-figure figcaption p{font-size:13px}.principle-figure h3{font-size:19px;min-height:50px}}
 @media(max-width:760px){.principles{padding-block:76px 74px}.thinking-preface{margin-top:24px}.thinking-preface h2{font-size:clamp(36px,6vw,45px);line-height:1.13;letter-spacing:-.036em}.thinking-context{font-size:15px;line-height:1.7;margin-top:28px}.thinking-context br{display:none}.thinking-context span{margin-top:14px}.principle-cycle{margin-top:40px}.principle-grid{grid-template-columns:1fr;gap:16px}.principle-figure{padding:22px 24px 28px;grid-template-rows:auto 260px auto}.principle-drawing{max-width:360px;width:100%;margin-inline:auto}.principle-figure figcaption{padding-top:4px}.principle-figure h3{font-size:22px;min-height:0;margin-bottom:14px}.principle-figure figcaption p{font-size:14px;max-width:46ch}.principle-figure figcaption .reasoning-handoff{margin-top:16px}}
