@@ -6513,6 +6513,27 @@
             }
           ],
           "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Export progress · preparing a synthetic measurements workbook",
+          "sourceFilename": "diafano/aperture_spc7.webp",
+          "base": "assets/screens/aperture-spc/diafano-loading",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "38c73323fa9ac2cbd1a066cc8846e907df1c577876a948db8127fbf6f6c78aa5",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/aperture-spc/diafano-loading/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/aperture-spc/diafano-loading/1280.webp",
+              "width": 1280
+            }
+          ],
+          "sourceSha256": "38c73323fa9ac2cbd1a066cc8846e907df1c577876a948db8127fbf6f6c78aa5"
         }
       ],
       "memberships": [
@@ -8529,6 +8550,27 @@
             }
           ],
           "encoding": "webp-lossless-public-aliases-v1"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Email Preview · preparing a synthetic 12-hour report",
+          "sourceFilename": "diafano/telemetry7.webp",
+          "base": "assets/screens/telemetry/diafano-loading",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "7da1a171cad24c6737941783b3d87fb315adefa0c400a1b3f0cdef3a8ac1a994",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/telemetry/diafano-loading/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/telemetry/diafano-loading/1280.webp",
+              "width": 1280
+            }
+          ],
+          "sourceSha256": "7da1a171cad24c6737941783b3d87fb315adefa0c400a1b3f0cdef3a8ac1a994"
         }
       ],
       "memberships": [
@@ -9963,6 +10005,27 @@
             }
           ],
           "encoding": "webp-lossless-native-v2"
+        },
+        {
+          "theme": "diafano",
+          "caption": "Insights · preparing a synthetic weekly email preview",
+          "sourceFilename": "diafano/manufacts12.webp",
+          "base": "assets/screens/manufacts/diafano-loading",
+          "width": 1550,
+          "height": 1031,
+          "sha256": "f8818f2a4b5cb02fce004958771a5ba10e7465929bd92b700dce6a74f9919872",
+          "encoding": "webp-lossless-native-v2",
+          "sources": [
+            {
+              "src": "assets/screens/manufacts/diafano-loading/768.webp",
+              "width": 768
+            },
+            {
+              "src": "assets/screens/manufacts/diafano-loading/1280.webp",
+              "width": 1280
+            }
+          ],
+          "sourceSha256": "f8818f2a4b5cb02fce004958771a5ba10e7465929bd92b700dce6a74f9919872"
         }
       ],
       "memberships": [

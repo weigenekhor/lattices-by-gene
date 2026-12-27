@@ -25,6 +25,10 @@ await Promise.all(Object.entries(panelReferences).map(async([key,panel])=>{
 const shareImagePath='assets/social-preview.png';
 const shareImageHash=createHash('sha256').update(await fs.readFile(shareImagePath)).digest('hex').slice(0,10);
 const shareImage=`https://latticesbygene.com/${shareImagePath}?v=${shareImageHash}`;
+const epiSprites=['diafano','dark'];
+model.heroEpiVersions=Object.fromEntries(await Promise.all(epiSprites.map(async variant=>[
+ variant,await assetVersion([`assets/hero/hero-epi-${variant}.webp`]),
+])));
 const captureSource=capture=>capture.sources.find(source=>source.width===model.previewDisplayWidth)?.src??capture.sources.at(-1)?.src??`${capture.base}/full.webp`;
 const captureSrcset=capture=>{
  const sources=capture.sources.slice();
@@ -65,6 +69,10 @@ for(const width of [1229,2458]){
  const file=`assets/hero/diafano-${width}.webp`;
  const hash=createHash('sha256').update(await fs.readFile(file)).digest('hex').slice(0,10);
  output=output.replaceAll(file,`${file}?v=${hash}`);
+}
+for(const variant of epiSprites){
+ const file=`assets/hero/hero-epi-${variant}.webp`;
+ output=output.replaceAll(`"${file}"`,`"${file}?v=${model.heroEpiVersions[variant]}"`);
 }
 await fs.writeFile('index.html',output);
 console.log(`Built native LATTICES: ${model.apps.length} applications, ${model.expeditions.length} Expeditions, ${model.apps.reduce((n,a)=>n+a.images.length,0)} screenshots.`);

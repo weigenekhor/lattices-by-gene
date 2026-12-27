@@ -37,11 +37,14 @@ for (const app of model.apps) {
   const patch = await neutralTitleMark(input, capture.theme, meta.width);
   const encoding = patch ? 'webp-lossless-neutral-title-v1' : 'webp-lossless-native-v2';
   if ((capture.sourceSha256 || capture.sha256) === hash && capture.encoding === encoding &&
-      await fs.access(`${capture.base}/full.webp`).then(()=>true,()=>false)) continue;
+      await fs.access(`${capture.base}/full.webp`).then(()=>true,()=>false)) {
+   if (capture.theme==='diafano') capture.sourceSha256 ??= hash;
+   continue;
+  }
   await fs.mkdir(capture.base,{recursive:true});
   const display = patch ? await sharp(input).composite([patch]).webp({lossless: true, effort: 2}).toBuffer() : input;
   await fs.writeFile(`${capture.base}/full.webp`, display);
-  if (patch) capture.sourceSha256 = hash;
+  if (patch || capture.theme === 'diafano') capture.sourceSha256 = hash;
   else delete capture.sourceSha256;
   capture.width=meta.width; capture.height=meta.height;
   capture.sha256=crypto.createHash('sha256').update(display).digest('hex');

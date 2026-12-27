@@ -4,7 +4,7 @@ The canonical site is https://latticesbygene.com/ with GNX Dashboard at /gnx/. G
 
 ## Product sources
 
-The desktop registry at C:/Users/Gene/Desktop/Lattices/application_code/main_window/home_widget.py governs application names, icons, controls and layout. The website model is content/apps.json. It contains 360 gallery captures from 21 applications, including 81 Diafano captures. The seven Expedition VI galleries include additional workflow views.
+The desktop registry at C:/Users/Gene/Desktop/Lattices/application_code/main_window/home_widget.py governs application names, icons, controls and layout. The website model is content/apps.json. It contains 363 gallery captures from 21 applications, including 84 Diafano captures. The seven Expedition VI galleries include additional workflow views.
 
 The LATTICES page uses the Diafano palette and Segoe UI from the desktop application, with desktop content displayed at 125%. The LATTICES hero starts in Pentimento edition and Diafano appearance. Its edition and appearance controls remain independent. The Applications gallery has an appearance selector on both desktop and mobile. GNX Dashboard uses its Original palette, type and desktop preview.
 

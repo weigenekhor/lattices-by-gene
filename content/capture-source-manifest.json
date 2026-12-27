@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "applications": 21,
   "themes": [
     {
@@ -19,9 +19,9 @@
       "name": "Pentimento"
     }
   ],
-  "captures": 360,
+  "captures": 363,
   "encoding": "Lossless WebP. Public derivatives may include neutral title marks or fictional display identifiers. Responsive WebP quality 94.",
-  "bytes": 224355756,
+  "bytes": 224799472,
   "records": [
     {
       "app": "altus-lotviewer",
@@ -2169,6 +2169,16 @@
       "full": "assets/screens/aperture-spc/diafano-6/full.webp"
     },
     {
+      "app": "aperture-spc",
+      "theme": "diafano",
+      "source": "diafano/aperture_spc7.webp",
+      "sourceSha256": "38c73323fa9ac2cbd1a066cc8846e907df1c577876a948db8127fbf6f6c78aa5",
+      "displaySha256": "38c73323fa9ac2cbd1a066cc8846e907df1c577876a948db8127fbf6f6c78aa5",
+      "width": 1550,
+      "height": 1031,
+      "full": "assets/screens/aperture-spc/diafano-loading/full.webp"
+    },
+    {
       "app": "data-lens",
       "theme": "imprimatura",
       "source": "original/data_lens.webp",
@@ -2854,6 +2864,16 @@
       "full": "assets/screens/telemetry/diafano-6/full.webp"
     },
     {
+      "app": "telemetry",
+      "theme": "diafano",
+      "source": "diafano/telemetry7.webp",
+      "sourceSha256": "7da1a171cad24c6737941783b3d87fb315adefa0c400a1b3f0cdef3a8ac1a994",
+      "displaySha256": "7da1a171cad24c6737941783b3d87fb315adefa0c400a1b3f0cdef3a8ac1a994",
+      "width": 1550,
+      "height": 1031,
+      "full": "assets/screens/telemetry/diafano-loading/full.webp"
+    },
+    {
       "app": "manufacts",
       "theme": "imprimatura",
       "source": "original/manufacts.webp",
@@ -3346,6 +3366,16 @@
       "width": 1550,
       "height": 1031,
       "full": "assets/screens/manufacts/diafano-11/full.webp"
+    },
+    {
+      "app": "manufacts",
+      "theme": "diafano",
+      "source": "diafano/manufacts12.webp",
+      "sourceSha256": "f8818f2a4b5cb02fce004958771a5ba10e7465929bd92b700dce6a74f9919872",
+      "displaySha256": "f8818f2a4b5cb02fce004958771a5ba10e7465929bd92b700dce6a74f9919872",
+      "width": 1550,
+      "height": 1031,
+      "full": "assets/screens/manufacts/diafano-loading/full.webp"
     },
     {
       "app": "aix-recipe-analyzer",

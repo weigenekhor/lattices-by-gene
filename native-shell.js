@@ -147,7 +147,9 @@ function applyEdition(){
  closeDetails();movies.clear();lastWarmed='';controller.theme=state.theme;controller.mode=state.mode;
  const {name:modeName,range}=modes[state.mode],themeName=themes[state.theme];
  shell.dataset.theme=state.theme;shell.dataset.mode=state.mode;details.dataset.theme=state.theme;updateInfoTint();
- const sprite=`assets/hero/hero-epi-${state.theme==='diafano'?'diafano':'dark'}.webp`;
+ const epiVariant=state.theme==='diafano'?'diafano':'dark';
+ const epiVersion=model.heroEpiVersions?.[epiVariant];
+ const sprite=`assets/hero/hero-epi-${epiVariant}.webp${epiVersion?`?v=${epiVersion}`:''}`;
  if(epi.getAttribute('src')!==sprite)epi.src=sprite;
  shell.setAttribute('aria-label',`${modeName} edition, ${themeName} theme, LATTICES application`);
  stateBox.dataset.edition=state.mode;
