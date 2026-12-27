@@ -59,7 +59,6 @@
 .product-viewport{contain:paint}
 .app-shell{transform:scale(calc(100cqw / 1229px))}
 .native-panel-motion{will-change:opacity;image-rendering:auto}
-.app-tile:before{inset:2px;clip-path:inset(0 round 5px)}
 
 /* Current desktop chrome: edition and Suture picker share the same material. */
 .app-titlebar{z-index:5;background:#0e1214}
