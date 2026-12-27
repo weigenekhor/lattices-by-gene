@@ -79,7 +79,7 @@ html.js:not(.native-ready) .product-rig{opacity:0!important}
  border-radius:5px;padding:8px 12px;background:var(--raised);color:var(--accent);font-size:13px;
 }
 
-/* Wafer artwork frames the closing credit without crossing the copy. */
+/* The site's refinement study and the desktop wafer frame the closing credit. */
 .authorship{position:relative;width:100%;max-width:none;margin-inline:0;overflow:hidden;isolation:isolate;padding:clamp(112px,15vh,180px) var(--gutter);min-height:0;background:var(--panel)}
 .author-ghost{
  position:absolute;z-index:0;inset:0;display:grid;place-items:center;pointer-events:none;
@@ -90,19 +90,23 @@ html.js:not(.native-ready) .product-rig{opacity:0!important}
  transform:translate3d(var(--ghost-x,0px),calc(var(--ghost-y,0px) + var(--ghost-rise,0px)),0)
 }
 .author-ghost-window>img{position:absolute;display:block;max-width:none;pointer-events:none;user-select:none}
-.author-ghost-contours{
- position:absolute;left:-16%;top:-34%;width:64%;height:172%;transform:rotate(-16deg);
- --etch:color-mix(in srgb,var(--border-hover) 58%,transparent);
- background:radial-gradient(ellipse at 10% 52%,
-  transparent 43%,var(--etch) 43.12%,transparent 43.34%,
-  transparent 51.6%,var(--etch) 51.72%,transparent 51.94%,
-  transparent 61.8%,var(--etch) 61.92%,transparent 62.14%,
-  transparent 74.1%,var(--etch) 74.22%,transparent 74.44%);
- mask-image:linear-gradient(90deg,#000 38%,transparent 98%)
+.author-ghost-planes{
+ position:absolute;left:clamp(-210px,-11vw,-96px);top:51%;width:clamp(490px,44vw,750px);
+ transform:translateY(-50%) rotate(-9deg);opacity:.9;
+ mask-image:linear-gradient(90deg,#000 48%,#000a 68%,transparent 96%)
+}
+.author-ghost-planes svg{display:block;width:100%;height:auto;overflow:visible}
+.author-ghost-planes .instrument-face{
+ fill:color-mix(in srgb,var(--surface) 66%,var(--chrome));
+ stroke:color-mix(in srgb,var(--edge) 37%,var(--panel))
+}
+.author-ghost-planes .sheet-return{
+ fill:color-mix(in srgb,var(--selection) 46%,var(--frame));
+ stroke:color-mix(in srgb,var(--edge) 37%,var(--panel))
 }
 .author-ghost-wafer{
- top:50%;right:clamp(-260px,-13vw,-95px);width:clamp(490px,51vw,940px);height:auto;
- opacity:.9;transform:translateY(-50%) rotate(-14deg)
+ top:50%;right:clamp(-285px,-13vw,-95px);width:clamp(450px,47vw,870px);height:auto;
+ opacity:.82;transform:translateY(-50%) rotate(-14deg)
 }
 .author-ghost-veil{
  position:absolute;inset:0;
@@ -128,8 +132,8 @@ html.js:not(.native-ready) .product-rig{opacity:0!important}
 .author-credit{position:relative;z-index:1}.author-identity{gap:12px}.author-divider{color:var(--border-hover);font-size:13px}.author-domain{font-size:14px;color:var(--muted);line-height:1.5}.author-links a,.author-links a:first-child{width:132px;min-width:132px;padding-inline:14px;gap:20px}.ending{position:relative;z-index:1}
 @media(max-width:760px){
  .authorship{padding-block:92px}
- .author-ghost-contours{left:-49%;top:-24%;width:114%;height:143%;opacity:.72}
- .author-ghost-wafer{top:62%;right:-156px;width:365px;opacity:.86}
+ .author-ghost-planes{left:-168px;top:27%;width:330px;opacity:.6}
+ .author-ghost-wafer{top:62%;right:-172px;width:365px;opacity:.76}
  .author-ghost-veil{
   background:
    radial-gradient(ellipse 76% 45% at 50% 46%,var(--panel) 33%,color-mix(in srgb,var(--panel) 85%,transparent) 66%,transparent 100%),
