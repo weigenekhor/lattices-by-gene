@@ -1,5 +1,5 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:40px}body{margin:0;background:var(--surface);color:var(--text);font:16px/1.58 var(--font);-webkit-font-smoothing:antialiased}button,input,select,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer;color:inherit}button:disabled{cursor:default}a{color:inherit;text-decoration:none}button,a,input,select,textarea{outline-offset:4px}:focus-visible{outline:2px solid var(--focus)}[hidden]{display:none!important}h1,h2,h3,p,figure{margin:0}img{max-width:100%;display:block}::selection{background:var(--selection);color:var(--text)}
-.skip-link{position:fixed;top:-100px;left:20px;z-index:100;background:var(--text);color:var(--frame);padding:12px}.skip-link:focus{top:10px}.page-width{width:min(calc(100% - 2*var(--gutter)),1280px);margin-inline:auto}.eyebrow{font-size:12px;line-height:1.5;letter-spacing:.11em;text-transform:uppercase;font-weight:500;color:var(--accent)}
+.skip-link{position:fixed;top:-100px;left:20px;z-index:100;background:var(--text);color:var(--frame);padding:12px}.skip-link:focus{top:10px}.page-width{width:min(calc(100% - 2*var(--gutter)),var(--page-max,1280px));margin-inline:auto}.eyebrow{font-size:12px;line-height:1.5;letter-spacing:.11em;text-transform:uppercase;font-weight:500;color:var(--accent)}
 .website-nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule)}.website-brand,.closing-identity{display:flex;gap:11px;align-items:center;font-size:13px;font-weight:550;letter-spacing:.015em}.website-nav>div{display:flex;gap:32px;font-size:14px;color:var(--muted)}.website-nav a{transition:color var(--quick)}.website-nav a:hover{color:var(--text)}
 .home-navigation .dashboard-link{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.dashboard-link>span{font-size:.85em}
 .website-nav .product-switch{display:inline-flex;align-items:center;gap:8px;min-height:44px;white-space:nowrap}
@@ -7,14 +7,20 @@
 .website-nav .product-switch path{stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
 .website-nav .product-switch:is(:hover,:focus-visible) svg{background:var(--hover);border-color:var(--edge)}
 .website-nav>div{align-items:center}
+.gnx-site{--gutter:clamp(24px,6vw,100px)}
 @media (width>1100px) and (hover:hover) and (pointer:fine){
- .lattices-site{--page-zoom:1.25;--gutter:clamp(24px,calc(6vw / var(--page-zoom)),100px);zoom:var(--page-zoom)}
- .lattices-site .hero h1{font-size:clamp(72px,calc(10.6vw / var(--page-zoom)),152px)}
- .lattices-site .lightbox{height:calc(100dvh / var(--page-zoom))}
+ :is(.lattices-site,.gnx-site){
+  --page-zoom:1.1;
+  --page-max:clamp(1280px,calc(78vw / var(--page-zoom)),1480px);
+  --gutter:clamp(24px,calc(6vw / var(--page-zoom)),100px);
+  zoom:var(--page-zoom)
+ }
+ .lattices-site .hero h1{font-size:clamp(72px,calc(9.6vw / var(--page-zoom)),142px)}
+ :is(.lattices-site,.gnx-site) .lightbox{height:calc(100dvh / var(--page-zoom))}
 }
 @media(max-width:760px){.website-nav.home-navigation{height:auto;min-height:96px;display:grid;grid-template-columns:auto 1fr auto;column-gap:20px;padding-block:10px}.home-navigation .website-brand{grid-area:1/1/2/3;justify-self:start}.website-nav.home-navigation>div{display:contents}.home-navigation .dashboard-link{grid-area:1/3;justify-self:end}.home-navigation>div>a:not(.dashboard-link){grid-row:2;display:flex;align-items:center;min-height:32px;justify-self:start}}
 .hero{padding-bottom:0}
-.hero-intro{width:min(calc(100% - 2*var(--gutter)),1240px);padding-block:52px 28px;transform:translate3d(0,var(--intro-y,0px),0);opacity:var(--intro-opacity,1)}
+.hero-intro{width:min(calc(100% - 2*var(--gutter)),var(--page-max,1240px));padding-block:52px 28px;transform:translate3d(0,var(--intro-y,0px),0);opacity:var(--intro-opacity,1)}
 .hero-intro .eyebrow{margin-bottom:17px;color:var(--muted)}
 .hero h1{font-size:clamp(72px,10.6vw,152px);line-height:.96;letter-spacing:.01em;font-kerning:none;font-weight:600;max-width:none;color:var(--text)}
 html.js:not(.native-ready) .product-rig{opacity:0!important}

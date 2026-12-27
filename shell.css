@@ -1,5 +1,5 @@
 /* One contained native window. Source coordinates and uniform scale remain unchanged. */
-.product-stage{width:min(calc(100% - 2*var(--gutter)),1240px);margin-inline:auto;position:relative;container-type:inline-size;container-name:product;isolation:isolate}
+.product-stage{width:min(calc(100% - 2*var(--gutter)),var(--page-max,1240px));margin-inline:auto;position:relative;container-type:inline-size;container-name:product;isolation:isolate}
 .product-environment{position:absolute;left:50%;top:0;width:calc(100vw - clamp(32px,6vw,140px));max-width:none;height:calc(100% + 96px);z-index:0;pointer-events:none;transform:translateX(-50%);border:0;border-radius:0;background:radial-gradient(ellipse 54% 64% at 50% 65%,#cadbe6aa 0%,#e0e4e888 52%,transparent 90%);box-shadow:none;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 68%,rgba(0,0,0,.9) 80%,rgba(0,0,0,.58) 90%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 68%,rgba(0,0,0,.9) 80%,rgba(0,0,0,.58) 90%,transparent 100%)}
 .product-environment i{position:absolute;inset:0;background:linear-gradient(180deg,var(--surface) 0%,transparent 24%)}
 @media (width>1100px) and (hover:hover) and (pointer:fine){

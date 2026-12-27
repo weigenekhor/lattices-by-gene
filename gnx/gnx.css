@@ -27,7 +27,6 @@
   --quick: 160ms;
   --change: 250ms;
   --gallery: 300ms;
-  --gutter: clamp(24px, 6vw, 100px);
   --shadow: 0 24px 48px -18px #263c4a26;
   --popup-shadow: 0 12px 36px #263c4a38;
   --ink: #335a73;
@@ -71,7 +70,7 @@
 .gnx-page .site-link > span { color: var(--ink); }
 .gnx-page .website-brand img { transform: translateY(-2px); }
 .gnx-page .hero h1 {
-  font-size: clamp(42px, 6.75vw, 108px);
+  font-size: clamp(42px, calc(6.75vw / var(--page-zoom, 1)), 108px);
   line-height: .99;
   letter-spacing: -.065em;
   text-transform: uppercase;
