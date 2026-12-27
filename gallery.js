@@ -151,6 +151,7 @@ function themeChanged(){
  for(const card of cards){
   card.request++;card.theme=state.theme;card.app.images=themedCaptures(card.original);card.index=-1;card.loading=false;card.pendingTheme=true;
   card.element.dataset.themeLoading='true';card.element.dataset.theme=state.theme;
+  card.element.dataset.multiple=String(card.app.images.length>1);
   card.element.querySelector('.gallery-count').innerHTML=`${num((card.positions[card.theme]||0)+1)} <span>/ ${num(card.app.images.length)}</span>`;
   card.imageButton.disabled=true;card.element.querySelector('[data-lightbox]').disabled=true;
   if(card.visible)changeSlide(card,card.positions[card.theme]||0).then(schedule);

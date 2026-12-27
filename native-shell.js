@@ -1,4 +1,4 @@
-import {desktopWorkspace} from './desktop-workspace.js?v=20261223-diafano';
+import {desktopWorkspace} from './desktop-workspace.js?v=20261227-refined-layouts';
 import {model,state,modes,themes,setEdition,setTheme} from './state.js?v=20261223-diafano';
 import {appearanceMenu} from './appearance-menu.js';
 import {maintainApplicationAge} from './application-age.js?v=20261213-previews';
@@ -57,10 +57,11 @@ function placeDetails(target){
  const {left,right,top,height:anchorHeight}=target.getBoundingClientRect();
  const anchor={left:left/zoom,right:right/zoom,top:top/zoom,height:anchorHeight/zoom};
  const viewWidth=innerWidth/zoom,viewHeight=innerHeight/zoom;
- const scale=Math.min(1,(viewWidth-32)/ref.width),width=ref.width*scale;
- const bodyHeight=ref.height*scale,height=Math.min(bodyHeight,viewHeight-32);
+ // Fit the complete native panel inside short viewports, including the screenshot.
+ const scale=Math.min(1,Math.max(1,viewWidth-32)/ref.width,Math.max(1,viewHeight-32)/ref.height);
+ const width=ref.width*scale,height=ref.height*scale;
  const position=panelPosition(anchor,{left:0,top:0,right:viewWidth,bottom:viewHeight},width,height);
- details.querySelector('.module-details-body').style.height=`${bodyHeight}px`;
+ details.querySelector('.module-details-body').style.height=`${height}px`;
  Object.assign(details.style,{width:`${width}px`,height:`${height}px`,left:`${position.x}px`,top:`${position.y}px`});
  layoutPanelText(details.querySelector('[data-panel-live]'),ref,scale);
 }
