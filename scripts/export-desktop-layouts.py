@@ -213,6 +213,7 @@ def pixmap_vector(pix,size):
     return {'width':size.width(),'height':size.height(),'svg':f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {image.width} {image.height}">'+''.join(f'<path fill="rgb({r},{g},{b})" opacity="{a}" d="{"".join(paths[(r,g,b,a)])}"/>' for r,g,b,a in paths)+'</svg>'}
 
 def export_tree(root):
+    from widgets.empty_result_state import EditorEpiGuide, EmptySignalGlyph, TableEpiNotice
     matches.cache_clear()
     count=[0];unsupported=[]
     def visit(w):
@@ -220,7 +221,9 @@ def export_tree(root):
         if w.width()<=0 or w.height()<=0:return None
         count[0]+=1
         node={'id':str(count[0]),'class':type(w).__name__,'name':w.objectName(),'x':w.x() if w is not root else 0,'y':w.y() if w is not root else 0,'width':w.width(),'height':w.height(),'enabled':w.isEnabled(),'kind':'box'}
-        if isinstance(w,QLabel):
+        if isinstance(w,EmptySignalGlyph) and w._clip and not w.loading:
+            node.update(kind='epi',clip=w._clip)
+        elif isinstance(w,QLabel):
             node.update(kind='label',text=w.text(),rich=w.textFormat()==Qt.RichText or bool(re.search(r'<(?:p|b|span|br|html|div)\b',w.text())))
             parent=w.parentWidget()
             if parent and parent.parentWidget() and parent.parentWidget().objectName()=='SectionFrame':
@@ -308,12 +311,25 @@ def export_tree(root):
         # Custom-painted native geometry is retained as SVG paths, not imagery.
         children=[c for c in w.children() if isinstance(c,QWidget) and not c.isWindow()]
         custom=type(w).__module__.startswith('widgets.') and 'paintEvent' in type(w).__dict__ and not isinstance(w,(QLabel,QAbstractButton,QComboBox,QAbstractScrollArea))
-        if custom and node['kind']!='vector':
+        if custom and node['kind'] not in ('vector','epi'):
             shape=vector(w)
             if shape:
                 if children:node['chrome']=shape
                 else:node.update(kind='vector',vector=shape)
             else:unsupported.append({'class':type(w).__name__,'name':w.objectName(),'reason':'non-vector custom paint'})
+        if isinstance(w,(QTableView,QTextEdit)):
+            overlay_type=TableEpiNotice if isinstance(w,QTableView) else EditorEpiGuide
+            overlays=[]
+            for overlay in w.findChildren(overlay_type):
+                if not (item:=visit(overlay)):
+                    continue
+                point=overlay.mapTo(w,QPoint())
+                item.update(x=point.x(),y=point.y())
+                overlays.append(item)
+            if overlays:
+                node['overlays']=overlays
+                if isinstance(w,QTextEdit):
+                    node['textTop']=w.document().rootFrame().frameFormat().topMargin()
         if node['kind']=='box':
             node['children']=[n for c in children if (n:=visit(c))]
             if isinstance(w.parentWidget(),QScrollArea) and w.parentWidget().viewport() is w:node['scroll']=True

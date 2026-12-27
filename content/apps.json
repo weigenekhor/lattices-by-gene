@@ -377,10 +377,10 @@
           "caption": "Built-in ANKO equipment schedule",
           "sourceFilename": "diafano/altus_anko_viewer.webp",
           "base": "assets/screens/altus-anko-viewer/diafano-1",
-          "width": 1550,
-          "height": 1031,
-          "sha256": "8bc9e1087dd231252d890194aa3bbffa84d99def564b684ebb5864c90ab0a29b",
-          "sourceSha256": "2349299c836dd85aa838e18fde855895980cd8e1a6c49ce96e4fa7c035455d59",
+          "width": 3076,
+          "height": 2050,
+          "sha256": "bf3b387f94feab6b85a15f69b273007f11b158064cca759ca46c2d38addea47d",
+          "sourceSha256": "bf3b387f94feab6b85a15f69b273007f11b158064cca759ca46c2d38addea47d",
           "sources": [
             {
               "src": "assets/screens/altus-anko-viewer/diafano-1/768.webp",
@@ -389,6 +389,14 @@
             {
               "src": "assets/screens/altus-anko-viewer/diafano-1/1280.webp",
               "width": 1280
+            },
+            {
+              "src": "assets/screens/altus-anko-viewer/diafano-1/1920.webp",
+              "width": 1920
+            },
+            {
+              "src": "assets/screens/altus-anko-viewer/diafano-1/2560.webp",
+              "width": 2560
             }
           ],
           "encoding": "webp-lossless-native-v2"
@@ -666,7 +674,8 @@
               "src": "assets/screens/topotracer/imprimatura-4/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "sourceFilename": "void/topotracer.webp",
@@ -778,7 +787,8 @@
               "src": "assets/screens/topotracer/tenebrismo-4/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "sourceFilename": "pentimento/topotracer.webp",
@@ -890,7 +900,8 @@
               "src": "assets/screens/topotracer/pentimento-4/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "theme": "diafano",
@@ -1089,7 +1100,8 @@
               "src": "assets/screens/papyrus-reader/imprimatura-3/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "sourceFilename": "void/papyrus_reader.webp",
@@ -1176,7 +1188,8 @@
               "width": 2560
             }
           ],
-          "sourceSha256": "65011336941a0d010cf717337c3d5e3ec41a8c0b059ae9ba6c5b30e111019d35"
+          "sourceSha256": "65011336941a0d010cf717337c3d5e3ec41a8c0b059ae9ba6c5b30e111019d35",
+          "gallery": false
         },
         {
           "sourceFilename": "pentimento/papyrus_reader.webp",
@@ -1263,7 +1276,8 @@
               "src": "assets/screens/papyrus-reader/pentimento-3/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "theme": "diafano",
@@ -1326,7 +1340,8 @@
               "width": 1280
             }
           ],
-          "encoding": "webp-lossless-native-v2"
+          "encoding": "webp-lossless-native-v2",
+          "gallery": false
         }
       ],
       "navigationIcon": "assets/native/navigation/xml_tab.svg",
@@ -2050,7 +2065,8 @@
               "width": 1280
             }
           ],
-          "encoding": "webp-lossless-native-v2"
+          "encoding": "webp-lossless-native-v2",
+          "gallery": false
         },
         {
           "theme": "diafano",
@@ -2887,7 +2903,8 @@
               "src": "assets/screens/gan-xml-assistant/imprimatura-4/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "sourceFilename": "void/aix_xml_assistant.webp",
@@ -3003,7 +3020,8 @@
               "width": 2560
             }
           ],
-          "sourceSha256": "f822f65bb33b8f1798c9d40e8e41131e5e8f257d09c5d52c59890c9928fd4054"
+          "sourceSha256": "f822f65bb33b8f1798c9d40e8e41131e5e8f257d09c5d52c59890c9928fd4054",
+          "gallery": false
         },
         {
           "sourceFilename": "pentimento/aix_xml_assistant.webp",
@@ -3119,7 +3137,8 @@
               "src": "assets/screens/gan-xml-assistant/pentimento-4/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "theme": "diafano",
@@ -4557,7 +4576,8 @@
               "src": "assets/screens/lt-report-compiler/imprimatura-2/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "sourceFilename": "void/lt_report_compiler.webp",
@@ -4615,7 +4635,8 @@
               "width": 2560
             }
           ],
-          "sourceSha256": "e50bbf89dbd2138e792be17cc1dd7c0a06b8f3b7a1e9bfb9bdf20d3b05dfec0a"
+          "sourceSha256": "e50bbf89dbd2138e792be17cc1dd7c0a06b8f3b7a1e9bfb9bdf20d3b05dfec0a",
+          "gallery": false
         },
         {
           "sourceFilename": "pentimento/lt_report_compiler.webp",
@@ -4673,7 +4694,8 @@
               "src": "assets/screens/lt-report-compiler/pentimento-2/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "theme": "diafano",
@@ -4715,7 +4737,8 @@
               "width": 1280
             }
           ],
-          "encoding": "webp-lossless-native-v2"
+          "encoding": "webp-lossless-native-v2",
+          "gallery": false
         }
       ],
       "navigationIcon": "assets/native/navigation/sap_tab.svg",
@@ -6486,7 +6509,8 @@
               "width": 1280
             }
           ],
-          "sourceSha256": "5bbb36db99ee9ad9e42cfca370b605c603d1657c7f54da858825026f847b1cb7"
+          "sourceSha256": "5bbb36db99ee9ad9e42cfca370b605c603d1657c7f54da858825026f847b1cb7",
+          "gallery": false
         }
       ],
       "memberships": [
@@ -7863,7 +7887,8 @@
               "src": "assets/screens/telemetry/imprimatura-9/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "sourceFilename": "void/telemetry.webp",
@@ -8116,7 +8141,8 @@
               "width": 2560
             }
           ],
-          "sourceSha256": "bdd2741efa11784bf1300462b283f150daaeb0aeebab1c55d9ad8e65ca89a7d8"
+          "sourceSha256": "bdd2741efa11784bf1300462b283f150daaeb0aeebab1c55d9ad8e65ca89a7d8",
+          "gallery": false
         },
         {
           "sourceFilename": "pentimento/telemetry.webp",
@@ -8369,7 +8395,8 @@
               "src": "assets/screens/telemetry/pentimento-9/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "theme": "diafano",
@@ -8516,7 +8543,8 @@
               "width": 1280
             }
           ],
-          "sourceSha256": "7da1a171cad24c6737941783b3d87fb315adefa0c400a1b3f0cdef3a8ac1a994"
+          "sourceSha256": "7da1a171cad24c6737941783b3d87fb315adefa0c400a1b3f0cdef3a8ac1a994",
+          "gallery": false
         }
       ],
       "memberships": [
@@ -8903,7 +8931,8 @@
               "src": "assets/screens/manufacts/imprimatura-13/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "sourceFilename": "original/manufacts_lot.webp",
@@ -8932,7 +8961,8 @@
               "src": "assets/screens/manufacts/imprimatura-14/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "sourceFilename": "void/manufacts.webp",
@@ -9297,7 +9327,8 @@
               "width": 2560
             }
           ],
-          "sourceSha256": "0dab99c3ac69f100220dff3a48c2f22b2cc11f1dd683923d6756ed7539acc161"
+          "sourceSha256": "0dab99c3ac69f100220dff3a48c2f22b2cc11f1dd683923d6756ed7539acc161",
+          "gallery": false
         },
         {
           "sourceFilename": "void/manufacts_lot.webp",
@@ -9326,7 +9357,8 @@
               "width": 2560
             }
           ],
-          "sourceSha256": "07eef58a7a8895eb59eb84c1315c1d7a15e82bcf495caee8c22fcb3bd26d25db"
+          "sourceSha256": "07eef58a7a8895eb59eb84c1315c1d7a15e82bcf495caee8c22fcb3bd26d25db",
+          "gallery": false
         },
         {
           "sourceFilename": "pentimento/manufacts.webp",
@@ -9691,7 +9723,8 @@
               "src": "assets/screens/manufacts/pentimento-13/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "sourceFilename": "pentimento/manufacts_lot.webp",
@@ -9720,7 +9753,8 @@
               "src": "assets/screens/manufacts/pentimento-14/2560.webp",
               "width": 2560
             }
-          ]
+          ],
+          "gallery": false
         },
         {
           "theme": "diafano",
@@ -9972,7 +10006,8 @@
               "width": 1280
             }
           ],
-          "sourceSha256": "f8818f2a4b5cb02fce004958771a5ba10e7465929bd92b700dce6a74f9919872"
+          "sourceSha256": "f8818f2a4b5cb02fce004958771a5ba10e7465929bd92b700dce6a74f9919872",
+          "gallery": false
         }
       ],
       "memberships": [

@@ -37,12 +37,17 @@ export function nodeMarkup(node,prefix='desktop'){
  const rails=railContainers.flatMap(child=>child.children.filter(n=>n.class==='QScrollBar'));
  const vertical=rails.find(n=>n.height>n.width),horizontal=rails.find(n=>n.width>n.height);
  const railStyle=scrollArea?`;--native-scroll-width:${vertical?.width||22}px;--native-scroll-height:${horizontal?.height||22}px`:'';
- const id=prefix+'-'+node.id,attrs=`class="desktop-node desktop-${node.kind}${scrollArea?' desktop-scroll':''}${node.scroll?' desktop-scroll-viewport':''}${node.scrollChrome?' desktop-scroll-chrome':''}" data-native-class="${escape(node.class)}" data-native-id="${escape(node.id)}" style="${escape((node.kind==='box'?containerStyle(node):css(node))+railStyle)}"${scrollArea?' tabindex="0" role="region" aria-label="Scrollable application content"':''}`;
+ const id=prefix+'-'+node.id,attrs=`class="desktop-node desktop-${node.kind}${scrollArea?' desktop-scroll':''}${node.scroll?' desktop-scroll-viewport':''}${node.scrollChrome?' desktop-scroll-chrome':''}" data-native-class="${escape(node.class)}" data-native-id="${escape(node.id)}" style="${escape((node.kind==='box'?containerStyle(node):css(node))+railStyle)}"${node.name?` data-native-name="${escape(node.name)}"`:''}${scrollArea?' tabindex="0" role="region" aria-label="Scrollable application content"':''}`;
  const label=escape(node.text),chrome=node.chrome?`<span class="desktop-chrome" aria-hidden="true">${vector(node.chrome,id+'-chrome')}</span>`:'';
  const icon=node.icon?`<span class="desktop-icon" style="width:${node.icon.width}px;height:${node.icon.height}px" aria-hidden="true">${vector(node.icon.svg,id+'-icon')}</span>`:'';
  const nativeText=node.textRect?` style="position:absolute;left:${node.textRect[0]}px;top:${node.textRect[1]}px;width:${node.textRect[2]}px;height:${node.textRect[3]}px;display:flex;align-items:center"`:'';
  const inactive=' aria-disabled="true" tabindex="-1"';
+ const overlays=(node.overlays||[]).map(overlay=>nodeMarkup(overlay,prefix)).join('');
  switch(node.kind){
+  case 'epi':{
+   const asset=`assets/native/epi/${escape(node.clip)}`;
+   return `<div ${attrs} aria-hidden="true"><picture><source media="(prefers-reduced-motion: reduce)" srcset="${asset}-still.webp"><img src="${asset}.webp" alt="" decoding="async"></picture></div>`;
+  }
   case 'label':return `<div ${attrs}><span class="desktop-label-content">${node.rich?rich(node.text):label}</span></div>`;
   case 'button':{
    const captions=node.labels?.map(item=>`<span class="desktop-button-label desktop-button-caption" style="${escape(css(item))}">${escape(item.text)}</span>`).join('');
@@ -51,12 +56,26 @@ export function nodeMarkup(node,prefix='desktop'){
   case 'select':return `<div ${attrs} role="combobox" aria-expanded="false" aria-disabled="true" aria-label="${escape(node.text)}">${chrome}<span${nativeText}>${label}</span>${chrome?'':'<i class="desktop-chevron" aria-hidden="true"></i>'}</div>`;
   case 'check':return `<label ${attrs}>${chrome}${chrome?'':`<input type="${node.radio?'radio':'checkbox'}" ${node.checked?'checked':''} disabled>`}<span${nativeText}>${label}</span></label>`;
   case 'input':return `<input ${attrs} value="${label}" placeholder="${escape(node.placeholder)}" readonly tabindex="-1" aria-label="${escape(node.placeholder||node.name||'Desktop input')}">`;
-  case 'textarea':return node.html&&node.text?`<div ${attrs}>${rich(node.html).replace(/^[\s\S]*?<body[^>]*>/i,'').replace(/<\/body>[\s\S]*$/i,'')}</div>`:`<textarea ${attrs} readonly tabindex="-1" placeholder="${escape(node.placeholder)}" aria-label="${escape(node.name||'Desktop text panel')}">${label}</textarea>`;
+  case 'textarea':{
+   if(overlays){
+    const [heading,...details]=(node.text||'').split('\n');
+    const guidance=`<div class="desktop-editor-guide" style="padding-top:${Number(node.textTop)||0}px"><p>${escape(heading)}</p><p>${escape(details.join('\n'))}</p></div>`;
+    return `<div ${attrs}>${guidance}${overlays}</div>`;
+   }
+   if(!node.html||!node.text)return `<textarea ${attrs} readonly tabindex="-1" placeholder="${escape(node.placeholder)}" aria-label="${escape(node.name||'Desktop text panel')}">${label}</textarea>`;
+   const text=rich(node.html).replace(/^[\s\S]*?<body[^>]*>/i,'').replace(/<\/body>[\s\S]*$/i,'');
+   return `<div ${attrs}>${text}</div>`;
+  }
   case 'vector':return `<div ${attrs}>${vector(node.vector,id)}</div>`;
   case 'slider':return `<div ${attrs}>${chrome||`<input type="range" min="${node.min}" max="${node.max}" value="${node.value}" disabled aria-label="${escape(node.name||'Desktop slider')}"${node.vertical?' style="writing-mode:vertical-lr"':''}>`}</div>`;
   case 'progress':return `<div ${attrs}>${chrome||`<progress min="${node.min}" max="${node.max}" value="${Math.max(0,node.value)}"></progress>`}${node.textVisible?`<span>${label}</span>`:''}</div>`;
   case 'tabs':return `<div ${attrs} role="tablist">${node.tabs.map(t=>`<button type="button" role="tab" aria-selected="${t.selected}"${inactive} style="left:${t.x}px;top:${t.y}px;width:${t.width}px;height:${t.height}px">${escape(t.text)}</button>`).join('')}</div>`;
-  case 'table':return `<div ${attrs}><table>${node.headerVisible?`<thead><tr style="height:${node.headerHeight}px">${node.headers.map((h,i)=>`<th style="width:${node.columnWidths[i]}px">${escape(h)}</th>`).join('')}</tr></thead>`:''}<tbody>${node.rows.map(row=>`<tr>${row.map(c=>`<td>${escape(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  case 'table':{
+   const visibleColumns=node.columnWidths.map((width,index)=>({width,index})).filter(column=>column.width>0);
+   const headings=visibleColumns.map(({width,index})=>`<th style="width:${width}px">${escape(node.headers[index])}</th>`).join('');
+   const rows=node.rows.map(row=>`<tr>${visibleColumns.map(({index})=>`<td>${escape(row[index])}</td>`).join('')}</tr>`).join('');
+   return `<div ${attrs}><table>${node.headerVisible?`<thead><tr style="height:${node.headerHeight}px">${headings}</tr></thead>`:''}<tbody>${rows}</tbody></table>${overlays}</div>`;
+  }
   case 'list':return `<div ${attrs}>${node.items.map(i=>`<div class="desktop-list-item"${i.selected?' aria-current="true"':''} style="min-height:${i.height}px">${escape(i.text)}</div>`).join('')}</div>`;
   default:return `<div ${attrs}>${node.chrome?'':`<span class="desktop-container-surface" aria-hidden="true" style="${escape(css({...node,x:0,y:0}))}"></span>`}${chrome}${node.title?`<span class="desktop-group-title">${escape(node.title)}</span>`:''}${(node.children||[]).map(child=>nodeMarkup(railContainers.includes(child)?{...child,scrollChrome:true}:child,prefix)).join('')}</div>`;
  }
@@ -113,7 +132,7 @@ export function desktopWorkspace(shell,model){
   container.hidden=false;container.innerHTML='';shell.querySelector('.app-home').classList.add('workspace-open');shell.querySelector('[data-home]').removeAttribute('aria-current');
   shell.querySelectorAll('[data-locate-app]').forEach(b=>{if(b.dataset.locateApp===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(!cache.has(id)){
-   try{const response=await fetch(`content/desktop-layouts/${id}.json?v=20261227-current-previews`);if(!response.ok)throw Error('Layout unavailable');cache.set(id,await response.json());}
+   try{const response=await fetch(`content/desktop-layouts/${id}.json?v=20261227-native-epi`);if(!response.ok)throw Error('Layout unavailable');cache.set(id,await response.json());}
    catch{if(active===id&&request===token){const status=document.createElement('p');status.className='desktop-load-error';status.textContent='The desktop layout could not load. Select the application again to retry.';container.append(status);}return;}
   }
   if(active===id&&request===token)draw();

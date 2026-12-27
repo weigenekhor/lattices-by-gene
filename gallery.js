@@ -1,5 +1,6 @@
 import {model,state,setTheme,themedCaptures} from './state.js?v=20261223-diafano';
-import {heroPreviews} from './hero-previews.js';
+import {heroPreviews} from './hero-previews.js?v=20261227-gallery-content';
+const galleryCaptures=app=>themedCaptures(app).filter(capture=>capture.gallery!==false);
 
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const viewer=document.querySelector('#capture-viewer');
@@ -121,7 +122,7 @@ const observer=new IntersectionObserver(entries=>{
 },{threshold:[0,.2,.5,.8,1]});
 
 for(const element of document.querySelectorAll('[data-gallery-app]')){
- const original=model.apps.find(a=>a.id===element.dataset.galleryApp),app={...original,images:themedCaptures(original)};
+ const original=model.apps.find(a=>a.id===element.dataset.galleryApp),app={...original,images:galleryCaptures(original)};
  const card={element,original,app,index:0,theme:state.theme,positions:{},request:0,loading:false,pendingTheme:false,visible:false,paused:false,hovered:false,focused:false,imageButton:element.querySelector('.gallery-image'),progress:element.querySelector('.gallery-progress>span')};
  cards.push(card);
  element.querySelectorAll('button').forEach(b=>b.disabled=false);
@@ -150,7 +151,7 @@ function themeChanged(){
  galleryTheme=state.theme;
  stopTimer();
  for(const card of cards){
-  card.request++;card.theme=state.theme;card.app.images=themedCaptures(card.original);card.index=-1;card.loading=false;card.pendingTheme=true;
+  card.request++;card.theme=state.theme;card.app.images=galleryCaptures(card.original);card.index=-1;card.loading=false;card.pendingTheme=true;
   card.element.dataset.themeLoading='true';card.element.dataset.theme=state.theme;
   card.element.dataset.multiple=String(card.app.images.length>1);
   card.element.querySelector('.gallery-count').innerHTML=`${num((card.positions[card.theme]||0)+1)} <span>/ ${num(card.app.images.length)}</span>`;

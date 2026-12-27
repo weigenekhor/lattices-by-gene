@@ -21,7 +21,7 @@
   ],
   "captures": 362,
   "encoding": "Lossless WebP. Public derivatives may include neutral title marks or fictional display identifiers. Responsive WebP quality 94.",
-  "bytes": 209516778,
+  "bytes": 209890378,
   "records": [
     {
       "app": "altus-lotviewer",
@@ -97,10 +97,10 @@
       "app": "altus-anko-viewer",
       "theme": "diafano",
       "source": "diafano/altus_anko_viewer.webp",
-      "sourceSha256": "2349299c836dd85aa838e18fde855895980cd8e1a6c49ce96e4fa7c035455d59",
-      "displaySha256": "8bc9e1087dd231252d890194aa3bbffa84d99def564b684ebb5864c90ab0a29b",
-      "width": 1550,
-      "height": 1031,
+      "sourceSha256": "bf3b387f94feab6b85a15f69b273007f11b158064cca759ca46c2d38addea47d",
+      "displaySha256": "bf3b387f94feab6b85a15f69b273007f11b158064cca759ca46c2d38addea47d",
+      "width": 3076,
+      "height": 2050,
       "full": "assets/screens/altus-anko-viewer/diafano-1/full.webp"
     },
     {
@@ -148,7 +148,6 @@
       "theme": "imprimatura",
       "source": "original/topotracer.webp",
       "sourceSha256": "f82be1587632626d5b7c6f6fddf042cfb016dff6fc663de55f7c02bd26402de2",
-      "displaySha256": "f82be1587632626d5b7c6f6fddf042cfb016dff6fc663de55f7c02bd26402de2",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/topotracer/imprimatura-1/full.webp"
@@ -160,8 +159,7 @@
       "sourceSha256": "181a8b7ab52d9fc60f22fcbdb30431f4de6d2d3c7a13dcbc3d38943496180acb",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/topotracer/imprimatura-2/full.webp",
-      "displaySha256": "181a8b7ab52d9fc60f22fcbdb30431f4de6d2d3c7a13dcbc3d38943496180acb"
+      "full": "assets/screens/topotracer/imprimatura-2/full.webp"
     },
     {
       "app": "topotracer",
@@ -170,15 +168,13 @@
       "sourceSha256": "9503f5833723b6b464736429f720212c725d0e7358237f593c78ccd55b94132c",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/topotracer/imprimatura-3/full.webp",
-      "displaySha256": "9503f5833723b6b464736429f720212c725d0e7358237f593c78ccd55b94132c"
+      "full": "assets/screens/topotracer/imprimatura-3/full.webp"
     },
     {
       "app": "topotracer",
       "theme": "imprimatura",
       "source": "original/topotracer_initial.webp",
       "sourceSha256": "367a0c283a1951d1aaac5f1e55cbcb79fe30bf08e71407d0d38e03070f7101f1",
-      "displaySha256": "367a0c283a1951d1aaac5f1e55cbcb79fe30bf08e71407d0d38e03070f7101f1",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/topotracer/imprimatura-4/full.webp"
@@ -188,7 +184,6 @@
       "theme": "tenebrismo",
       "source": "void/topotracer.webp",
       "sourceSha256": "a8a96ca7862e4c958b2c34c3b439e5d82ecc7f75790f3d6a75ca540dee6a32ea",
-      "displaySha256": "a8a96ca7862e4c958b2c34c3b439e5d82ecc7f75790f3d6a75ca540dee6a32ea",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/topotracer/tenebrismo-1/full.webp"
@@ -200,8 +195,7 @@
       "sourceSha256": "038f9c35545f051ea86c0b34ac79630602ea2e3e92e9fdd498c8f7ad4bfd7179",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/topotracer/tenebrismo-2/full.webp",
-      "displaySha256": "038f9c35545f051ea86c0b34ac79630602ea2e3e92e9fdd498c8f7ad4bfd7179"
+      "full": "assets/screens/topotracer/tenebrismo-2/full.webp"
     },
     {
       "app": "topotracer",
@@ -210,15 +204,13 @@
       "sourceSha256": "89d1bd20931a4b85b92df16a99001b211e5e236e0dd844d2b6e2b932f7203af2",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/topotracer/tenebrismo-3/full.webp",
-      "displaySha256": "89d1bd20931a4b85b92df16a99001b211e5e236e0dd844d2b6e2b932f7203af2"
+      "full": "assets/screens/topotracer/tenebrismo-3/full.webp"
     },
     {
       "app": "topotracer",
       "theme": "tenebrismo",
       "source": "void/topotracer_initial.webp",
       "sourceSha256": "574a0055e5c83af5d10e908899beab87cdf8e3f4d546ed374301060f4de1f90f",
-      "displaySha256": "574a0055e5c83af5d10e908899beab87cdf8e3f4d546ed374301060f4de1f90f",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/topotracer/tenebrismo-4/full.webp"
@@ -228,7 +220,6 @@
       "theme": "pentimento",
       "source": "pentimento/topotracer.webp",
       "sourceSha256": "0d318ab915a714f30dfc8a94d74d39cf7f3154f0d6695f10fc881c82c51e9755",
-      "displaySha256": "0d318ab915a714f30dfc8a94d74d39cf7f3154f0d6695f10fc881c82c51e9755",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/topotracer/pentimento-1/full.webp"
@@ -240,8 +231,7 @@
       "sourceSha256": "9dccdf26dd0f8b0fae663e38c050bc85f93ef02242ff627e5c5e5e14a4709a1b",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/topotracer/pentimento-2/full.webp",
-      "displaySha256": "9dccdf26dd0f8b0fae663e38c050bc85f93ef02242ff627e5c5e5e14a4709a1b"
+      "full": "assets/screens/topotracer/pentimento-2/full.webp"
     },
     {
       "app": "topotracer",
@@ -250,15 +240,13 @@
       "sourceSha256": "f5bea4c29a396fedd0f8bd36f0b87e14577e414fe9d96c92f63df996f6f2f6c5",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/topotracer/pentimento-3/full.webp",
-      "displaySha256": "f5bea4c29a396fedd0f8bd36f0b87e14577e414fe9d96c92f63df996f6f2f6c5"
+      "full": "assets/screens/topotracer/pentimento-3/full.webp"
     },
     {
       "app": "topotracer",
       "theme": "pentimento",
       "source": "pentimento/topotracer_initial.webp",
       "sourceSha256": "75c6161ebacf9843e910447d7a0447ac9f3c982caa0421873e058b9cd801c96d",
-      "displaySha256": "75c6161ebacf9843e910447d7a0447ac9f3c982caa0421873e058b9cd801c96d",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/topotracer/pentimento-4/full.webp"
@@ -687,8 +675,7 @@
       "sourceSha256": "8f3c7611414f8bab411b3710bffd6623ee283bd74bb295c6c84e5e2d63bbe258",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/gan-temp-diagnoser/imprimatura-1/full.webp",
-      "displaySha256": "8f3c7611414f8bab411b3710bffd6623ee283bd74bb295c6c84e5e2d63bbe258"
+      "full": "assets/screens/gan-temp-diagnoser/imprimatura-1/full.webp"
     },
     {
       "app": "gan-temp-diagnoser",
@@ -697,8 +684,7 @@
       "sourceSha256": "a3fe05b68f3a1b00cd35b7df8e42920370142ab67cfa9c5ff47ce79a6304cb56",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/gan-temp-diagnoser/imprimatura-2/full.webp",
-      "displaySha256": "a3fe05b68f3a1b00cd35b7df8e42920370142ab67cfa9c5ff47ce79a6304cb56"
+      "full": "assets/screens/gan-temp-diagnoser/imprimatura-2/full.webp"
     },
     {
       "app": "gan-temp-diagnoser",
@@ -707,8 +693,7 @@
       "sourceSha256": "7a80862e2bd1741eac6ab74cf06aa816242d3898b3fc5307c3b2ec9607340099",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/gan-temp-diagnoser/tenebrismo-1/full.webp",
-      "displaySha256": "7a80862e2bd1741eac6ab74cf06aa816242d3898b3fc5307c3b2ec9607340099"
+      "full": "assets/screens/gan-temp-diagnoser/tenebrismo-1/full.webp"
     },
     {
       "app": "gan-temp-diagnoser",
@@ -717,8 +702,7 @@
       "sourceSha256": "bbae45caed9b8562ed8edfcfa229c0026aa6f89da185538f336af0cee3c39c2f",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/gan-temp-diagnoser/tenebrismo-2/full.webp",
-      "displaySha256": "bbae45caed9b8562ed8edfcfa229c0026aa6f89da185538f336af0cee3c39c2f"
+      "full": "assets/screens/gan-temp-diagnoser/tenebrismo-2/full.webp"
     },
     {
       "app": "gan-temp-diagnoser",
@@ -727,8 +711,7 @@
       "sourceSha256": "dea564366a6aa5486fa2502f912951a1349d7b6c1942a60d5206f07480f274af",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/gan-temp-diagnoser/pentimento-1/full.webp",
-      "displaySha256": "dea564366a6aa5486fa2502f912951a1349d7b6c1942a60d5206f07480f274af"
+      "full": "assets/screens/gan-temp-diagnoser/pentimento-1/full.webp"
     },
     {
       "app": "gan-temp-diagnoser",
@@ -737,8 +720,7 @@
       "sourceSha256": "8653eb4f7edfd26777763056c5693b780dc3b4106330f4a956ce5e1309e24c1e",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/gan-temp-diagnoser/pentimento-2/full.webp",
-      "displaySha256": "8653eb4f7edfd26777763056c5693b780dc3b4106330f4a956ce5e1309e24c1e"
+      "full": "assets/screens/gan-temp-diagnoser/pentimento-2/full.webp"
     },
     {
       "app": "gan-temp-diagnoser",
@@ -767,8 +749,7 @@
       "sourceSha256": "112ebbbf6f83cea2a19ae07f34b557ccf5fcc269108b41ecba4c009986a47811",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aix-dt-assistant/imprimatura-1/full.webp",
-      "displaySha256": "112ebbbf6f83cea2a19ae07f34b557ccf5fcc269108b41ecba4c009986a47811"
+      "full": "assets/screens/aix-dt-assistant/imprimatura-1/full.webp"
     },
     {
       "app": "aix-dt-assistant",
@@ -777,8 +758,7 @@
       "sourceSha256": "8e97406b217c0dc3c1b8858b15334c9fd7b344275f6506d576708550e7486246",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aix-dt-assistant/imprimatura-2/full.webp",
-      "displaySha256": "8e97406b217c0dc3c1b8858b15334c9fd7b344275f6506d576708550e7486246"
+      "full": "assets/screens/aix-dt-assistant/imprimatura-2/full.webp"
     },
     {
       "app": "aix-dt-assistant",
@@ -787,8 +767,7 @@
       "sourceSha256": "d46bc2ff17e43de037aad07902da5f6ec5b0002bf9cfedf218007ba9cf0b09e0",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aix-dt-assistant/tenebrismo-1/full.webp",
-      "displaySha256": "d46bc2ff17e43de037aad07902da5f6ec5b0002bf9cfedf218007ba9cf0b09e0"
+      "full": "assets/screens/aix-dt-assistant/tenebrismo-1/full.webp"
     },
     {
       "app": "aix-dt-assistant",
@@ -797,8 +776,7 @@
       "sourceSha256": "8b6d584480cd944b734ca8c127c540048e337548f614eee09dc5923e76a279fd",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aix-dt-assistant/tenebrismo-2/full.webp",
-      "displaySha256": "8b6d584480cd944b734ca8c127c540048e337548f614eee09dc5923e76a279fd"
+      "full": "assets/screens/aix-dt-assistant/tenebrismo-2/full.webp"
     },
     {
       "app": "aix-dt-assistant",
@@ -807,8 +785,7 @@
       "sourceSha256": "03ba306f159c45d97959390768f6220d71144255070bef28f723da3f82878c0f",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aix-dt-assistant/pentimento-1/full.webp",
-      "displaySha256": "03ba306f159c45d97959390768f6220d71144255070bef28f723da3f82878c0f"
+      "full": "assets/screens/aix-dt-assistant/pentimento-1/full.webp"
     },
     {
       "app": "aix-dt-assistant",
@@ -817,8 +794,7 @@
       "sourceSha256": "11ccb3135fff3d908e6fdb3f9753bce6290a73afb507432bcac89265fdc04e04",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aix-dt-assistant/pentimento-2/full.webp",
-      "displaySha256": "11ccb3135fff3d908e6fdb3f9753bce6290a73afb507432bcac89265fdc04e04"
+      "full": "assets/screens/aix-dt-assistant/pentimento-2/full.webp"
     },
     {
       "app": "aix-dt-assistant",
@@ -1444,7 +1420,6 @@
       "theme": "imprimatura",
       "source": "original/anko_helper.webp",
       "sourceSha256": "f6a9e100df1663fd992d5cefa92dea0082a669fdd32bcaf9827970940def6ef2",
-      "displaySha256": "f6a9e100df1663fd992d5cefa92dea0082a669fdd32bcaf9827970940def6ef2",
       "width": 3076,
       "height": 2050,
       "full": "assets/screens/anko-helper/imprimatura-1/full.webp"
@@ -1454,7 +1429,6 @@
       "theme": "tenebrismo",
       "source": "void/anko_helper.webp",
       "sourceSha256": "da9563c24d237ebdd4cf6aa1a9e765ee6ca7b99b3935821df55ecb51def45a72",
-      "displaySha256": "da9563c24d237ebdd4cf6aa1a9e765ee6ca7b99b3935821df55ecb51def45a72",
       "width": 3076,
       "height": 2050,
       "full": "assets/screens/anko-helper/tenebrismo-1/full.webp"
@@ -1464,7 +1438,6 @@
       "theme": "pentimento",
       "source": "pentimento/anko_helper.webp",
       "sourceSha256": "3556c1bef2c9589f7013e04321b1f21709be3c07af27cad3a992de0206bb9247",
-      "displaySha256": "3556c1bef2c9589f7013e04321b1f21709be3c07af27cad3a992de0206bb9247",
       "width": 3076,
       "height": 2050,
       "full": "assets/screens/anko-helper/pentimento-1/full.webp"
@@ -1574,7 +1547,6 @@
       "theme": "imprimatura",
       "source": "original/metria_spc.webp",
       "sourceSha256": "2a28faa6c5bb59495c16fdbfd0f9d535ff0423e5dbd746d6b0a9758afaaa785a",
-      "displaySha256": "2a28faa6c5bb59495c16fdbfd0f9d535ff0423e5dbd746d6b0a9758afaaa785a",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/metria-spc/imprimatura-1/full.webp"
@@ -1584,7 +1556,6 @@
       "theme": "imprimatura",
       "source": "original/metria_spc4.webp",
       "sourceSha256": "621288e24d4f53c313a2da8ba70f73f1519b1e2beaf9e91fe278a80aca5b0b6e",
-      "displaySha256": "621288e24d4f53c313a2da8ba70f73f1519b1e2beaf9e91fe278a80aca5b0b6e",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/metria-spc/imprimatura-4/full.webp"
@@ -1614,8 +1585,7 @@
       "sourceSha256": "f36d6cb7777d3270a1379b481862333ff6527d41ea7a00b5c7f7d2aba6f419f1",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/imprimatura-2/full.webp",
-      "displaySha256": "f36d6cb7777d3270a1379b481862333ff6527d41ea7a00b5c7f7d2aba6f419f1"
+      "full": "assets/screens/metria-spc/imprimatura-2/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1624,8 +1594,7 @@
       "sourceSha256": "627b875622200932b1acea0d0afa9415e9b04f74314d0bf93ec30a58acae0058",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/imprimatura-3/full.webp",
-      "displaySha256": "627b875622200932b1acea0d0afa9415e9b04f74314d0bf93ec30a58acae0058"
+      "full": "assets/screens/metria-spc/imprimatura-3/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1634,8 +1603,7 @@
       "sourceSha256": "d632ac874a1e04b23cee383757d812976c168f6ead492ac52a6cbc701fb65803",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/imprimatura-7/full.webp",
-      "displaySha256": "d632ac874a1e04b23cee383757d812976c168f6ead492ac52a6cbc701fb65803"
+      "full": "assets/screens/metria-spc/imprimatura-7/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1644,15 +1612,13 @@
       "sourceSha256": "8d5f87eef569b939821828baf70019cf59e5ea4560a883c3e56dbd5ad77241a8",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/imprimatura-8/full.webp",
-      "displaySha256": "8d5f87eef569b939821828baf70019cf59e5ea4560a883c3e56dbd5ad77241a8"
+      "full": "assets/screens/metria-spc/imprimatura-8/full.webp"
     },
     {
       "app": "metria-spc",
       "theme": "imprimatura",
       "source": "original/metria_spc_initial.webp",
       "sourceSha256": "28646ccd34bfa83c852fe508949bda0ff74557bd5b70be7b16385575772f4297",
-      "displaySha256": "28646ccd34bfa83c852fe508949bda0ff74557bd5b70be7b16385575772f4297",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/metria-spc/imprimatura-9/full.webp"
@@ -1662,7 +1628,6 @@
       "theme": "tenebrismo",
       "source": "void/metria_spc.webp",
       "sourceSha256": "f599c15cebf85f6610f8eed313bc73772cc3c31061a56a1b8d3d677d6e308a90",
-      "displaySha256": "f599c15cebf85f6610f8eed313bc73772cc3c31061a56a1b8d3d677d6e308a90",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/metria-spc/tenebrismo-1/full.webp"
@@ -1672,7 +1637,6 @@
       "theme": "tenebrismo",
       "source": "void/metria_spc4.webp",
       "sourceSha256": "ad95f0613829a6abb6b2490dc704a9befe4c08d7c51b7298d9a1b25a9ee00036",
-      "displaySha256": "ad95f0613829a6abb6b2490dc704a9befe4c08d7c51b7298d9a1b25a9ee00036",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/metria-spc/tenebrismo-4/full.webp"
@@ -1702,8 +1666,7 @@
       "sourceSha256": "61ce10b08fc1229d32954a77ea19133cf7675153b783b19ae03b87f1d4d40fc7",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/tenebrismo-2/full.webp",
-      "displaySha256": "61ce10b08fc1229d32954a77ea19133cf7675153b783b19ae03b87f1d4d40fc7"
+      "full": "assets/screens/metria-spc/tenebrismo-2/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1712,8 +1675,7 @@
       "sourceSha256": "1498f5952b47aeda5ee6b1634c5169034eed835247b9c9054f6071eebf0aea15",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/tenebrismo-3/full.webp",
-      "displaySha256": "1498f5952b47aeda5ee6b1634c5169034eed835247b9c9054f6071eebf0aea15"
+      "full": "assets/screens/metria-spc/tenebrismo-3/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1722,8 +1684,7 @@
       "sourceSha256": "d1e7cbd1965c2bd030bef9eb8402938fb8a2765ceb39d7c8c2a15392bb16e514",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/tenebrismo-7/full.webp",
-      "displaySha256": "d1e7cbd1965c2bd030bef9eb8402938fb8a2765ceb39d7c8c2a15392bb16e514"
+      "full": "assets/screens/metria-spc/tenebrismo-7/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1732,15 +1693,13 @@
       "sourceSha256": "8822218e9d14638d2b62a4b338e5fd92bf896b2fd83747e89ba2181f1b3e54c5",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/tenebrismo-8/full.webp",
-      "displaySha256": "8822218e9d14638d2b62a4b338e5fd92bf896b2fd83747e89ba2181f1b3e54c5"
+      "full": "assets/screens/metria-spc/tenebrismo-8/full.webp"
     },
     {
       "app": "metria-spc",
       "theme": "tenebrismo",
       "source": "void/metria_spc_initial.webp",
       "sourceSha256": "1411c8ad7f953b04d6bae6364718306d4a18e9ec44062dbf796bf2da9a6e145c",
-      "displaySha256": "1411c8ad7f953b04d6bae6364718306d4a18e9ec44062dbf796bf2da9a6e145c",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/metria-spc/tenebrismo-9/full.webp"
@@ -1750,7 +1709,6 @@
       "theme": "pentimento",
       "source": "pentimento/metria_spc.webp",
       "sourceSha256": "ef11bd4f92ab3fb87fcbbd29f0ee5fc99f2b72bd2b72614be7bb0ded80e95efd",
-      "displaySha256": "ef11bd4f92ab3fb87fcbbd29f0ee5fc99f2b72bd2b72614be7bb0ded80e95efd",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/metria-spc/pentimento-1/full.webp"
@@ -1760,7 +1718,6 @@
       "theme": "pentimento",
       "source": "pentimento/metria_spc4.webp",
       "sourceSha256": "4bb311cbe0f0e09d35eb2e4165bd4c9ec18dc739f88b8e8eee18b8e7864f82a4",
-      "displaySha256": "4bb311cbe0f0e09d35eb2e4165bd4c9ec18dc739f88b8e8eee18b8e7864f82a4",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/metria-spc/pentimento-4/full.webp"
@@ -1790,8 +1747,7 @@
       "sourceSha256": "8760e3ff13fe5a3b93637c71ace2a9181dba17f7d4f7dc8fdae80689a7b23247",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/pentimento-2/full.webp",
-      "displaySha256": "8760e3ff13fe5a3b93637c71ace2a9181dba17f7d4f7dc8fdae80689a7b23247"
+      "full": "assets/screens/metria-spc/pentimento-2/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1800,8 +1756,7 @@
       "sourceSha256": "c68c2116a8966c52047492479209276bf87cf15932f670f1caf742861153e745",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/pentimento-3/full.webp",
-      "displaySha256": "c68c2116a8966c52047492479209276bf87cf15932f670f1caf742861153e745"
+      "full": "assets/screens/metria-spc/pentimento-3/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1810,8 +1765,7 @@
       "sourceSha256": "d8df6e3f24c224d8d6b0633c5a30b8e6a4b7f562bcd20eb6be655ad4de0c8155",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/pentimento-7/full.webp",
-      "displaySha256": "d8df6e3f24c224d8d6b0633c5a30b8e6a4b7f562bcd20eb6be655ad4de0c8155"
+      "full": "assets/screens/metria-spc/pentimento-7/full.webp"
     },
     {
       "app": "metria-spc",
@@ -1820,15 +1774,13 @@
       "sourceSha256": "41f3960f0df8dc8f8d095cf045dc1884312d169c0ae9983be7f96512e949e6c6",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/metria-spc/pentimento-8/full.webp",
-      "displaySha256": "41f3960f0df8dc8f8d095cf045dc1884312d169c0ae9983be7f96512e949e6c6"
+      "full": "assets/screens/metria-spc/pentimento-8/full.webp"
     },
     {
       "app": "metria-spc",
       "theme": "pentimento",
       "source": "pentimento/metria_spc_initial.webp",
       "sourceSha256": "0ee0c7d7fc0346cafe3ef843bfb1c16f4fc2ea88a3098e2952ad81dd29477fe8",
-      "displaySha256": "0ee0c7d7fc0346cafe3ef843bfb1c16f4fc2ea88a3098e2952ad81dd29477fe8",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/metria-spc/pentimento-9/full.webp"
@@ -1908,7 +1860,6 @@
       "theme": "imprimatura",
       "source": "original/aperture_spc.webp",
       "sourceSha256": "8c340dbe80304c3fbcce12997c56ebe0751e2c374ddb97ff22d4d9b8d765f2ef",
-      "displaySha256": "8c340dbe80304c3fbcce12997c56ebe0751e2c374ddb97ff22d4d9b8d765f2ef",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aperture-spc/imprimatura-1/full.webp"
@@ -1918,7 +1869,6 @@
       "theme": "imprimatura",
       "source": "original/aperture_spc5.webp",
       "sourceSha256": "1d6549d2fe7d3c9dd48d9a80984e5467943d469e81e06f1c7bf8e4bb1d0b4883",
-      "displaySha256": "1d6549d2fe7d3c9dd48d9a80984e5467943d469e81e06f1c7bf8e4bb1d0b4883",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aperture-spc/imprimatura-5/full.webp"
@@ -1930,8 +1880,7 @@
       "sourceSha256": "2f170f16b9f7d5aa865b9f74c42371d2a29b3ecb7266423e55cd10c75576c272",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/imprimatura-2/full.webp",
-      "displaySha256": "2f170f16b9f7d5aa865b9f74c42371d2a29b3ecb7266423e55cd10c75576c272"
+      "full": "assets/screens/aperture-spc/imprimatura-2/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -1940,8 +1889,7 @@
       "sourceSha256": "0e9f198991dada6b01c0651919606b2258bb3fc679aa2c23b653b8711171abdc",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/imprimatura-3/full.webp",
-      "displaySha256": "0e9f198991dada6b01c0651919606b2258bb3fc679aa2c23b653b8711171abdc"
+      "full": "assets/screens/aperture-spc/imprimatura-3/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -1950,8 +1898,7 @@
       "sourceSha256": "87616b8906851905c446eedcb69475660d1fccf1911b07d13fc1efb739299522",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/imprimatura-4/full.webp",
-      "displaySha256": "87616b8906851905c446eedcb69475660d1fccf1911b07d13fc1efb739299522"
+      "full": "assets/screens/aperture-spc/imprimatura-4/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -1960,8 +1907,7 @@
       "sourceSha256": "a40ad96d2972198f5510844e23d7cf3bea0de18bc4d87e7c42a411b2d85fe059",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/imprimatura-6/full.webp",
-      "displaySha256": "a40ad96d2972198f5510844e23d7cf3bea0de18bc4d87e7c42a411b2d85fe059"
+      "full": "assets/screens/aperture-spc/imprimatura-6/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -1970,15 +1916,13 @@
       "sourceSha256": "8dc709a11e34b67aff4f955a1c91361912731d2529ad865c978a4182f442c8e4",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/imprimatura-7/full.webp",
-      "displaySha256": "8dc709a11e34b67aff4f955a1c91361912731d2529ad865c978a4182f442c8e4"
+      "full": "assets/screens/aperture-spc/imprimatura-7/full.webp"
     },
     {
       "app": "aperture-spc",
       "theme": "imprimatura",
       "source": "original/aperture_spc_initial.webp",
       "sourceSha256": "e0ba106817123359c31993d83ff3fa8d9369cc0d0ea2c3390d5330b0726a7730",
-      "displaySha256": "e0ba106817123359c31993d83ff3fa8d9369cc0d0ea2c3390d5330b0726a7730",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aperture-spc/imprimatura-8/full.webp"
@@ -1988,7 +1932,6 @@
       "theme": "tenebrismo",
       "source": "void/aperture_spc.webp",
       "sourceSha256": "560abcb2461d0a2ad7df3e3dfaf42d88c5c2964c5370d6bd5817e68c3b2eae66",
-      "displaySha256": "560abcb2461d0a2ad7df3e3dfaf42d88c5c2964c5370d6bd5817e68c3b2eae66",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aperture-spc/tenebrismo-1/full.webp"
@@ -1998,7 +1941,6 @@
       "theme": "tenebrismo",
       "source": "void/aperture_spc5.webp",
       "sourceSha256": "c7cd8a89944078d4fb473eff7a65ab160763d60bfdf23d256ad3ade32d8900d8",
-      "displaySha256": "c7cd8a89944078d4fb473eff7a65ab160763d60bfdf23d256ad3ade32d8900d8",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aperture-spc/tenebrismo-5/full.webp"
@@ -2010,8 +1952,7 @@
       "sourceSha256": "c4faab64ebe44cd7aa83d8e07fe1dc67d8c36b4330c2740dd23672b9e7f7bac3",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/tenebrismo-2/full.webp",
-      "displaySha256": "c4faab64ebe44cd7aa83d8e07fe1dc67d8c36b4330c2740dd23672b9e7f7bac3"
+      "full": "assets/screens/aperture-spc/tenebrismo-2/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -2020,8 +1961,7 @@
       "sourceSha256": "c1df74231c498da6b13274a1443c658a470d3ad6452dd2760a11d4fa1dc60b53",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/tenebrismo-3/full.webp",
-      "displaySha256": "c1df74231c498da6b13274a1443c658a470d3ad6452dd2760a11d4fa1dc60b53"
+      "full": "assets/screens/aperture-spc/tenebrismo-3/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -2030,8 +1970,7 @@
       "sourceSha256": "7a474bec1b6caa3a1fdab4d7ba7e38d1bc323def88411c43ee3df85f88cb1aad",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/tenebrismo-4/full.webp",
-      "displaySha256": "7a474bec1b6caa3a1fdab4d7ba7e38d1bc323def88411c43ee3df85f88cb1aad"
+      "full": "assets/screens/aperture-spc/tenebrismo-4/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -2040,8 +1979,7 @@
       "sourceSha256": "0670284c9ca917a9e365fcd5af681a4f96430a31c8e565742494599b51472269",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/tenebrismo-6/full.webp",
-      "displaySha256": "0670284c9ca917a9e365fcd5af681a4f96430a31c8e565742494599b51472269"
+      "full": "assets/screens/aperture-spc/tenebrismo-6/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -2050,15 +1988,13 @@
       "sourceSha256": "90259b65d806f41f904449542cc4f81f581243b88ce8429be4c276bd241b2dcf",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/tenebrismo-7/full.webp",
-      "displaySha256": "90259b65d806f41f904449542cc4f81f581243b88ce8429be4c276bd241b2dcf"
+      "full": "assets/screens/aperture-spc/tenebrismo-7/full.webp"
     },
     {
       "app": "aperture-spc",
       "theme": "tenebrismo",
       "source": "void/aperture_spc_initial.webp",
       "sourceSha256": "14187903d8c5c0fa6f246cb11671e341bce1c5ab12b8c96875893b6e1f6471ae",
-      "displaySha256": "14187903d8c5c0fa6f246cb11671e341bce1c5ab12b8c96875893b6e1f6471ae",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aperture-spc/tenebrismo-8/full.webp"
@@ -2068,7 +2004,6 @@
       "theme": "pentimento",
       "source": "pentimento/aperture_spc.webp",
       "sourceSha256": "ad5c43f6c21aaad328d2d4cd4ff0f018f4fb3b7a7b28d89e9319d3166975283c",
-      "displaySha256": "ad5c43f6c21aaad328d2d4cd4ff0f018f4fb3b7a7b28d89e9319d3166975283c",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aperture-spc/pentimento-1/full.webp"
@@ -2078,7 +2013,6 @@
       "theme": "pentimento",
       "source": "pentimento/aperture_spc5.webp",
       "sourceSha256": "f1999fa46a6772471b564853275311ef94b1d35ed253394f5e0d58c3dd87dff2",
-      "displaySha256": "f1999fa46a6772471b564853275311ef94b1d35ed253394f5e0d58c3dd87dff2",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aperture-spc/pentimento-5/full.webp"
@@ -2090,8 +2024,7 @@
       "sourceSha256": "4f306899d74c1394140b2669f0f890f8c2c9757616f7e7a50bff07329eeffab9",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/pentimento-2/full.webp",
-      "displaySha256": "4f306899d74c1394140b2669f0f890f8c2c9757616f7e7a50bff07329eeffab9"
+      "full": "assets/screens/aperture-spc/pentimento-2/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -2100,8 +2033,7 @@
       "sourceSha256": "2a275b4066186a32ed9e89b898620cd7df4d67645349ccc9d9e379906271f047",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/pentimento-3/full.webp",
-      "displaySha256": "2a275b4066186a32ed9e89b898620cd7df4d67645349ccc9d9e379906271f047"
+      "full": "assets/screens/aperture-spc/pentimento-3/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -2110,8 +2042,7 @@
       "sourceSha256": "050d7dae82a4f96e0b18b38dc8249fa02e353f837220710e4e0727e48de0ac24",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/pentimento-4/full.webp",
-      "displaySha256": "050d7dae82a4f96e0b18b38dc8249fa02e353f837220710e4e0727e48de0ac24"
+      "full": "assets/screens/aperture-spc/pentimento-4/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -2120,8 +2051,7 @@
       "sourceSha256": "fcbd1b1b476a184c6d7583c4f70de2b2c805c82895ea45a1728a75677f4af10a",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/pentimento-6/full.webp",
-      "displaySha256": "fcbd1b1b476a184c6d7583c4f70de2b2c805c82895ea45a1728a75677f4af10a"
+      "full": "assets/screens/aperture-spc/pentimento-6/full.webp"
     },
     {
       "app": "aperture-spc",
@@ -2130,15 +2060,13 @@
       "sourceSha256": "5d3da0122fbba5169b5ba49c2ff8eac0547c95f8080868bf60f26b4aa76ca2ed",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/aperture-spc/pentimento-7/full.webp",
-      "displaySha256": "5d3da0122fbba5169b5ba49c2ff8eac0547c95f8080868bf60f26b4aa76ca2ed"
+      "full": "assets/screens/aperture-spc/pentimento-7/full.webp"
     },
     {
       "app": "aperture-spc",
       "theme": "pentimento",
       "source": "pentimento/aperture_spc_initial.webp",
       "sourceSha256": "753add4f8620d076107c7fe56beadae925eb5288d8a881b030089aecc73d93c1",
-      "displaySha256": "753add4f8620d076107c7fe56beadae925eb5288d8a881b030089aecc73d93c1",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/aperture-spc/pentimento-8/full.webp"
@@ -2220,15 +2148,13 @@
       "sourceSha256": "34090813bd2a6e3b2eb4510541d7e5873d1143786e54bfd39124c419e8a1fa37",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/imprimatura-1/full.webp",
-      "displaySha256": "34090813bd2a6e3b2eb4510541d7e5873d1143786e54bfd39124c419e8a1fa37"
+      "full": "assets/screens/data-lens/imprimatura-1/full.webp"
     },
     {
       "app": "data-lens",
       "theme": "imprimatura",
       "source": "original/data_lens2.webp",
       "sourceSha256": "3046d9ec5057e620bf89c5190fd3fdbf1b2636dbfa7cbf9a8bf86e2514afb9fb",
-      "displaySha256": "3046d9ec5057e620bf89c5190fd3fdbf1b2636dbfa7cbf9a8bf86e2514afb9fb",
       "width": 3312,
       "height": 2204,
       "full": "assets/screens/data-lens/imprimatura-2/full.webp"
@@ -2238,7 +2164,6 @@
       "theme": "imprimatura",
       "source": "original/data_lens3.webp",
       "sourceSha256": "5663c792ec3c936028e57f60c8a456973436349579948496f996bb495a9c772e",
-      "displaySha256": "5663c792ec3c936028e57f60c8a456973436349579948496f996bb495a9c772e",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/data-lens/imprimatura-3/full.webp"
@@ -2248,7 +2173,6 @@
       "theme": "imprimatura",
       "source": "original/data_lens6.webp",
       "sourceSha256": "2ba83db3ffeb47266059a1c211711961078b087f89e0a623708db8a2ab602a73",
-      "displaySha256": "2ba83db3ffeb47266059a1c211711961078b087f89e0a623708db8a2ab602a73",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/data-lens/imprimatura-6/full.webp"
@@ -2260,8 +2184,7 @@
       "sourceSha256": "7d53cd864a2e161adf154e42af4bee725cf06a717e9149e815e9bfd559a18e6e",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/imprimatura-4/full.webp",
-      "displaySha256": "7d53cd864a2e161adf154e42af4bee725cf06a717e9149e815e9bfd559a18e6e"
+      "full": "assets/screens/data-lens/imprimatura-4/full.webp"
     },
     {
       "app": "data-lens",
@@ -2270,8 +2193,7 @@
       "sourceSha256": "068f1e0d2c8f84185b9f5aaae981d62062c92cba9e77414fce8b2daed9bb1cea",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/imprimatura-5/full.webp",
-      "displaySha256": "068f1e0d2c8f84185b9f5aaae981d62062c92cba9e77414fce8b2daed9bb1cea"
+      "full": "assets/screens/data-lens/imprimatura-5/full.webp"
     },
     {
       "app": "data-lens",
@@ -2280,8 +2202,7 @@
       "sourceSha256": "7dc2a2523c9ca06436c48c40cc38a27ccb5c0a953cf14409be85063d690385ee",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/imprimatura-7/full.webp",
-      "displaySha256": "7dc2a2523c9ca06436c48c40cc38a27ccb5c0a953cf14409be85063d690385ee"
+      "full": "assets/screens/data-lens/imprimatura-7/full.webp"
     },
     {
       "app": "data-lens",
@@ -2290,8 +2211,7 @@
       "sourceSha256": "fcee73771d04c7744dced023074e1c9106bb150bdece5d42c99923953e93a3f9",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/imprimatura-8/full.webp",
-      "displaySha256": "fcee73771d04c7744dced023074e1c9106bb150bdece5d42c99923953e93a3f9"
+      "full": "assets/screens/data-lens/imprimatura-8/full.webp"
     },
     {
       "app": "data-lens",
@@ -2300,8 +2220,7 @@
       "sourceSha256": "6ec0f0914ee50425efcdd431de49199310e0e60276059d14a8cc4c9857d699cc",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/imprimatura-9/full.webp",
-      "displaySha256": "6ec0f0914ee50425efcdd431de49199310e0e60276059d14a8cc4c9857d699cc"
+      "full": "assets/screens/data-lens/imprimatura-9/full.webp"
     },
     {
       "app": "data-lens",
@@ -2310,15 +2229,13 @@
       "sourceSha256": "4d7e4c81ae6e32c7ff693e87e9a20890f9a5cee54b235aba43ff833424d9b7b0",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/imprimatura-10/full.webp",
-      "displaySha256": "4d7e4c81ae6e32c7ff693e87e9a20890f9a5cee54b235aba43ff833424d9b7b0"
+      "full": "assets/screens/data-lens/imprimatura-10/full.webp"
     },
     {
       "app": "data-lens",
       "theme": "imprimatura",
       "source": "original/data_lens_initial.webp",
       "sourceSha256": "83e4df89c0695efff350d47161286f91d8b1429ebf1387bebec4e2de3b0ba617",
-      "displaySha256": "83e4df89c0695efff350d47161286f91d8b1429ebf1387bebec4e2de3b0ba617",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/data-lens/imprimatura-11/full.webp"
@@ -2330,15 +2247,13 @@
       "sourceSha256": "8723c78e463e1f2cad4463205da212cc083de93772ca04f1356c1b29cc88e8d2",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/tenebrismo-1/full.webp",
-      "displaySha256": "8723c78e463e1f2cad4463205da212cc083de93772ca04f1356c1b29cc88e8d2"
+      "full": "assets/screens/data-lens/tenebrismo-1/full.webp"
     },
     {
       "app": "data-lens",
       "theme": "tenebrismo",
       "source": "void/data_lens2.webp",
       "sourceSha256": "aac7370b4d0b3033ddbc7305cb424ec090232ec1e0bdf6224b1f226c9a3d5b4a",
-      "displaySha256": "aac7370b4d0b3033ddbc7305cb424ec090232ec1e0bdf6224b1f226c9a3d5b4a",
       "width": 3312,
       "height": 2204,
       "full": "assets/screens/data-lens/tenebrismo-2/full.webp"
@@ -2348,7 +2263,6 @@
       "theme": "tenebrismo",
       "source": "void/data_lens3.webp",
       "sourceSha256": "79d4ea6b983e9f98f64ddc0167c090c376963da78953b8a06a5f9d13b15c3bff",
-      "displaySha256": "79d4ea6b983e9f98f64ddc0167c090c376963da78953b8a06a5f9d13b15c3bff",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/data-lens/tenebrismo-3/full.webp"
@@ -2358,7 +2272,6 @@
       "theme": "tenebrismo",
       "source": "void/data_lens6.webp",
       "sourceSha256": "949ced60f344060d0f0e8509e9513ed9d2948e87d56acab07d1f26dc93ddc467",
-      "displaySha256": "949ced60f344060d0f0e8509e9513ed9d2948e87d56acab07d1f26dc93ddc467",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/data-lens/tenebrismo-6/full.webp"
@@ -2370,8 +2283,7 @@
       "sourceSha256": "2cb4b1c87e5174b3b3d89e35b72b452d3524104a21bb155c7d68c82193cd7161",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/tenebrismo-4/full.webp",
-      "displaySha256": "2cb4b1c87e5174b3b3d89e35b72b452d3524104a21bb155c7d68c82193cd7161"
+      "full": "assets/screens/data-lens/tenebrismo-4/full.webp"
     },
     {
       "app": "data-lens",
@@ -2380,8 +2292,7 @@
       "sourceSha256": "d6977de7c0c3a23d2ec74cf4c5c48acedfcbd546467fab0a6cc665392f9a0e31",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/tenebrismo-5/full.webp",
-      "displaySha256": "d6977de7c0c3a23d2ec74cf4c5c48acedfcbd546467fab0a6cc665392f9a0e31"
+      "full": "assets/screens/data-lens/tenebrismo-5/full.webp"
     },
     {
       "app": "data-lens",
@@ -2390,8 +2301,7 @@
       "sourceSha256": "a4f7cc53f570a9691cd7851f27fd51390b352246388ad7f7e1cd92e948d45e01",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/tenebrismo-7/full.webp",
-      "displaySha256": "a4f7cc53f570a9691cd7851f27fd51390b352246388ad7f7e1cd92e948d45e01"
+      "full": "assets/screens/data-lens/tenebrismo-7/full.webp"
     },
     {
       "app": "data-lens",
@@ -2400,8 +2310,7 @@
       "sourceSha256": "9649cab3b0f890601c75ab5ca454204bb14527c5bc0941c902b4986e0c804ba7",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/tenebrismo-8/full.webp",
-      "displaySha256": "9649cab3b0f890601c75ab5ca454204bb14527c5bc0941c902b4986e0c804ba7"
+      "full": "assets/screens/data-lens/tenebrismo-8/full.webp"
     },
     {
       "app": "data-lens",
@@ -2410,8 +2319,7 @@
       "sourceSha256": "ad02681d91c734c46742985027b2223cf8dacccbb32bc7d3c6e3878d065a1d32",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/tenebrismo-9/full.webp",
-      "displaySha256": "ad02681d91c734c46742985027b2223cf8dacccbb32bc7d3c6e3878d065a1d32"
+      "full": "assets/screens/data-lens/tenebrismo-9/full.webp"
     },
     {
       "app": "data-lens",
@@ -2420,15 +2328,13 @@
       "sourceSha256": "5678433f6bf804efffc64fadcfdde24825ec773a7c68933c358d228dd42a85b5",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/tenebrismo-10/full.webp",
-      "displaySha256": "5678433f6bf804efffc64fadcfdde24825ec773a7c68933c358d228dd42a85b5"
+      "full": "assets/screens/data-lens/tenebrismo-10/full.webp"
     },
     {
       "app": "data-lens",
       "theme": "tenebrismo",
       "source": "void/data_lens_initial.webp",
       "sourceSha256": "599e4b3b83573a28bca8e8088b9c2b3545680f08dda278ba31daffc7d8811b6d",
-      "displaySha256": "599e4b3b83573a28bca8e8088b9c2b3545680f08dda278ba31daffc7d8811b6d",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/data-lens/tenebrismo-11/full.webp"
@@ -2440,15 +2346,13 @@
       "sourceSha256": "5a7ce665613ddd19575bc8d1be7d122df4038231741a6d93eac78574a854fa9b",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/pentimento-1/full.webp",
-      "displaySha256": "5a7ce665613ddd19575bc8d1be7d122df4038231741a6d93eac78574a854fa9b"
+      "full": "assets/screens/data-lens/pentimento-1/full.webp"
     },
     {
       "app": "data-lens",
       "theme": "pentimento",
       "source": "pentimento/data_lens2.webp",
       "sourceSha256": "01ccdf24a19410b9d664a936d9dc0e8f25f517896cdb03867857c305883ebad7",
-      "displaySha256": "01ccdf24a19410b9d664a936d9dc0e8f25f517896cdb03867857c305883ebad7",
       "width": 3312,
       "height": 2204,
       "full": "assets/screens/data-lens/pentimento-2/full.webp"
@@ -2458,7 +2362,6 @@
       "theme": "pentimento",
       "source": "pentimento/data_lens3.webp",
       "sourceSha256": "d3bb85c75a952fa1fe3e42c156fd2fe744570437f52e2ab0c5eb518c317f235b",
-      "displaySha256": "d3bb85c75a952fa1fe3e42c156fd2fe744570437f52e2ab0c5eb518c317f235b",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/data-lens/pentimento-3/full.webp"
@@ -2468,7 +2371,6 @@
       "theme": "pentimento",
       "source": "pentimento/data_lens6.webp",
       "sourceSha256": "ca33bb8107b9d37fba802261017b088504c44183a309c8f18b0178a3e53f2e8a",
-      "displaySha256": "ca33bb8107b9d37fba802261017b088504c44183a309c8f18b0178a3e53f2e8a",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/data-lens/pentimento-6/full.webp"
@@ -2480,8 +2382,7 @@
       "sourceSha256": "3ef99217212517674b30bd27cb353c14bd49273ae6ad11566f75c31b5e337e70",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/pentimento-4/full.webp",
-      "displaySha256": "3ef99217212517674b30bd27cb353c14bd49273ae6ad11566f75c31b5e337e70"
+      "full": "assets/screens/data-lens/pentimento-4/full.webp"
     },
     {
       "app": "data-lens",
@@ -2490,8 +2391,7 @@
       "sourceSha256": "a492d107db75a74ab05f732c7f15ea8716fc2c161df1bb2b3815052d346ae141",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/pentimento-5/full.webp",
-      "displaySha256": "a492d107db75a74ab05f732c7f15ea8716fc2c161df1bb2b3815052d346ae141"
+      "full": "assets/screens/data-lens/pentimento-5/full.webp"
     },
     {
       "app": "data-lens",
@@ -2500,8 +2400,7 @@
       "sourceSha256": "ee7713c958c7d27823a3e58dbd7f0cd415c9688fbb3abb9da7a010c3c0393370",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/pentimento-7/full.webp",
-      "displaySha256": "ee7713c958c7d27823a3e58dbd7f0cd415c9688fbb3abb9da7a010c3c0393370"
+      "full": "assets/screens/data-lens/pentimento-7/full.webp"
     },
     {
       "app": "data-lens",
@@ -2510,8 +2409,7 @@
       "sourceSha256": "2d0fb508810ef356e400fe36f2a85c4877ab188e885de67bea5ce549af7e825f",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/pentimento-8/full.webp",
-      "displaySha256": "2d0fb508810ef356e400fe36f2a85c4877ab188e885de67bea5ce549af7e825f"
+      "full": "assets/screens/data-lens/pentimento-8/full.webp"
     },
     {
       "app": "data-lens",
@@ -2520,8 +2418,7 @@
       "sourceSha256": "f0e5b16fa32c81323e105e7801d8809c137829dae83d9cf36db431767f0cb45d",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/pentimento-9/full.webp",
-      "displaySha256": "f0e5b16fa32c81323e105e7801d8809c137829dae83d9cf36db431767f0cb45d"
+      "full": "assets/screens/data-lens/pentimento-9/full.webp"
     },
     {
       "app": "data-lens",
@@ -2530,15 +2427,13 @@
       "sourceSha256": "b62bf3a24de06f9889665d9b417097b39b5cdf7586c6b4072dd6a5fd71919497",
       "width": 3080,
       "height": 2050,
-      "full": "assets/screens/data-lens/pentimento-10/full.webp",
-      "displaySha256": "b62bf3a24de06f9889665d9b417097b39b5cdf7586c6b4072dd6a5fd71919497"
+      "full": "assets/screens/data-lens/pentimento-10/full.webp"
     },
     {
       "app": "data-lens",
       "theme": "pentimento",
       "source": "pentimento/data_lens_initial.webp",
       "sourceSha256": "8825f5689a6aa18a219ba31836f81755c0df01784a0174cbda3d3e0e12a843fb",
-      "displaySha256": "8825f5689a6aa18a219ba31836f81755c0df01784a0174cbda3d3e0e12a843fb",
       "width": 3080,
       "height": 2050,
       "full": "assets/screens/data-lens/pentimento-11/full.webp"

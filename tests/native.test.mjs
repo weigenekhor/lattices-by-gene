@@ -297,6 +297,21 @@ test('Gallery body clicks advance while the dedicated expand control remains sep
  assert.match(source,/positions:\{\}/);
 });
 
+test('Empty workspace captures are omitted from every gallery and the no-script links',()=>{
+ let hidden=0;
+ for(const app of model.apps){
+  const start=html.indexOf(`data-gallery-app="${app.id}"`);
+  const article=html.slice(start,html.indexOf('</article>',start));
+  for(const capture of app.images){
+   if(capture.gallery!==false)continue;
+   hidden++;
+   assert.ok(!article.includes(capture.base+'/'),capture.base);
+  }
+  for(const theme of model.themes)assert.ok(app.images.some(c=>c.theme===theme.id&&c.gallery!==false),app.id);
+ }
+ assert.ok(hidden>0);
+});
+
 test('Thinking graphics use one coordinated motion controller and native windows remain pointer-active',async()=>{
  const source=await fs.readFile('experience-motion.js','utf8');
  const motion=await fs.readFile('thinking-motion.js','utf8');

@@ -1,4 +1,4 @@
-import {desktopWorkspace} from './desktop-workspace.js?v=20261227-current-previews';
+import {desktopWorkspace} from './desktop-workspace.js?v=20261227-native-epi';
 import {model,state,modes,themes,setEdition,setTheme} from './state.js?v=20261223-diafano';
 import {appearanceMenu} from './appearance-menu.js';
 import {maintainApplicationAge} from './application-age.js?v=20261213-previews';

@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import {nodeMarkup,layoutVariant,desktopWorkspace} from '../desktop-workspace.js';
 const model=JSON.parse(await fs.readFile('content/apps.json','utf8'));
 const layouts=Object.fromEntries(await Promise.all(model.apps.map(async app=>[app.id,JSON.parse(await fs.readFile(`content/desktop-layouts/${app.id}.json`,'utf8'))])));
-const flatten=node=>[node,...(node.children||[]).flatMap(flatten)];
+const flatten=node=>[node,...[...(node.children||[]),...(node.overlays||[])].flatMap(flatten)];
 
 test('Every exported scroll area has one browser scroll owner and hides only its duplicate Qt rails',async()=>{
  let areas=0,rails=0;
@@ -188,13 +188,26 @@ test('Every registered app has source-provenanced layouts for all themes and sid
  }
 });
 
-test('Workspace markup retains measured widgets, text and coordinates without screenshots or invented results',()=>{
+test('Workspace markup retains measured widgets, text and coordinates without screenshots or invented results',async()=>{
+ const clips=new Set();
  for(const [id,data] of Object.entries(layouts))for(const variants of Object.values(data.states.initial))for(const [theme,variant] of Object.entries(variants)){
   const html=nodeMarkup(variant.tree,id+'-'+theme),nodes=flatten(variant.tree);
-  assert.doesNotMatch(html,/<img\b|<(?:\w+:)?image\b|<iframe\b|<canvas\b|data:image|Interactive demo|Sample data|Reset sample|demo-footer|NaN/);
+  const sprites=nodes.filter(node=>node.kind==='epi');
+  for(const node of sprites){
+   assert.match(node.clip,/^[a-z][a-z-]+$/);
+   clips.add(node.clip);
+  }
+  const spriteMarkup=/<picture><source media="\(prefers-reduced-motion: reduce\)" srcset="assets\/native\/epi\/([a-z-]+)-still\.webp"><img src="assets\/native\/epi\/\1\.webp" alt="" decoding="async"><\/picture>/g;
+  assert.equal([...html.matchAll(spriteMarkup)].length,sprites.length);
+  assert.doesNotMatch(html.replace(spriteMarkup,''),/<img\b|<(?:\w+:)?image\b|<iframe\b|<canvas\b|data:image|Interactive demo|Sample data|Reset sample|demo-footer|NaN/);
   assert.equal([...html.matchAll(/data-native-id=/g)].length,nodes.length);
   for(const n of nodes){assert.ok(html.includes(`left:${n.x}px;top:${n.y}px;width:${n.width}px;height:${n.height}px`),`${id}/${n.id}`);}
   const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size,`${id} vector IDs`);
+ }
+ assert.ok(clips.has('anko-queue')&&clips.has('anko-plan'));
+ for(const clip of clips){
+  await fs.access(`assets/native/epi/${clip}.webp`);
+  await fs.access(`assets/native/epi/${clip}-still.webp`);
  }
 });
 

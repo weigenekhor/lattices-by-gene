@@ -79,7 +79,7 @@ html.js:not(.native-ready) .product-rig{opacity:0!important}
  border-radius:5px;padding:8px 12px;background:var(--raised);color:var(--accent);font-size:13px;
 }
 
-/* Keep the native tiles and wafer readable at the edges of the closing credit. */
+/* Wafer artwork frames the closing credit without crossing the copy. */
 .authorship{position:relative;width:100%;max-width:none;margin-inline:0;overflow:hidden;isolation:isolate;padding:clamp(112px,15vh,180px) var(--gutter);min-height:0;background:var(--panel)}
 .author-ghost{
  position:absolute;z-index:0;inset:0;display:grid;place-items:center;pointer-events:none;
@@ -90,9 +90,15 @@ html.js:not(.native-ready) .product-rig{opacity:0!important}
  transform:translate3d(var(--ghost-x,0px),calc(var(--ghost-y,0px) + var(--ghost-rise,0px)),0)
 }
 .author-ghost-window>img{position:absolute;display:block;max-width:none;pointer-events:none;user-select:none}
-.author-ghost-content{
- top:11%;left:clamp(-108px,-3.8vw,-38px);width:clamp(650px,86%,1440px);height:auto;
- opacity:.48;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 47%,transparent 66%)
+.author-ghost-contours{
+ position:absolute;left:-16%;top:-34%;width:64%;height:172%;transform:rotate(-16deg);
+ --etch:color-mix(in srgb,var(--border-hover) 58%,transparent);
+ background:radial-gradient(ellipse at 10% 52%,
+  transparent 43%,var(--etch) 43.12%,transparent 43.34%,
+  transparent 51.6%,var(--etch) 51.72%,transparent 51.94%,
+  transparent 61.8%,var(--etch) 61.92%,transparent 62.14%,
+  transparent 74.1%,var(--etch) 74.22%,transparent 74.44%);
+ mask-image:linear-gradient(90deg,#000 38%,transparent 98%)
 }
 .author-ghost-wafer{
  top:50%;right:clamp(-260px,-13vw,-95px);width:clamp(490px,51vw,940px);height:auto;
@@ -122,7 +128,7 @@ html.js:not(.native-ready) .product-rig{opacity:0!important}
 .author-credit{position:relative;z-index:1}.author-identity{gap:12px}.author-divider{color:var(--border-hover);font-size:13px}.author-domain{font-size:14px;color:var(--muted);line-height:1.5}.author-links a,.author-links a:first-child{width:132px;min-width:132px;padding-inline:14px;gap:20px}.ending{position:relative;z-index:1}
 @media(max-width:760px){
  .authorship{padding-block:92px}
- .author-ghost-content{top:4%;left:-78px;width:555px;opacity:.35}
+ .author-ghost-contours{left:-49%;top:-24%;width:114%;height:143%;opacity:.72}
  .author-ghost-wafer{top:62%;right:-156px;width:365px;opacity:.86}
  .author-ghost-veil{
   background:

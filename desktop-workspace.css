@@ -49,5 +49,13 @@
 .desktop-progress{display:flex;align-items:center;justify-content:center}.desktop-progress progress{position:absolute;inset:0;width:100%;height:100%;accent-color:var(--accent)}.desktop-progress span{z-index:1}
 .desktop-tabs{overflow:hidden}.desktop-tabs button{position:absolute;border:1px solid var(--border);background:var(--panel);border-radius:4px 4px 0 0;padding:0}.desktop-tabs button[aria-selected=true]{background:var(--raised)}
 .desktop-table{overflow:auto;scrollbar-width:thin}.desktop-table table{border-collapse:collapse;table-layout:fixed;width:100%;font:inherit;color:inherit}.desktop-table th{font-weight:inherit;text-align:left;background:var(--raised);border:1px solid var(--border);padding:4px 6px;white-space:nowrap}.desktop-table td{padding:4px 6px;border:1px solid var(--border);white-space:nowrap}
+.desktop-workspace[aria-label^="Altus ANKO Viewer"] .desktop-table[data-native-name=dataSummaryTable] th{text-align:center}
+.app-shell[data-theme=diafano] .desktop-workspace[aria-label^="Altus ANKO Viewer"] .desktop-table[data-native-name=dataSummaryTable] th{background:#dbe4eb;font-weight:600}
 .desktop-list{overflow:auto;scrollbar-width:thin}.desktop-list-item{display:flex;align-items:center;padding:4px 8px;white-space:pre-wrap}.desktop-list-item[aria-current=true]{background:var(--selection)}
 .desktop-group-title{position:absolute;left:10px;top:0}.desktop-load-error{margin:30px;color:var(--muted)}
+.desktop-epi{pointer-events:none}
+.desktop-epi picture,.desktop-epi img{display:block;width:100%;height:100%}
+.desktop-epi img{object-fit:contain;object-position:center bottom}
+.desktop-editor-guide{text-align:center;padding-inline:8px;color:var(--text);white-space:pre-line}
+.desktop-editor-guide p{margin:0;color:var(--muted);font-size:13.33px}
+.desktop-editor-guide p:first-child{margin-bottom:6px;color:var(--heading);font-size:20px;font-weight:650}
