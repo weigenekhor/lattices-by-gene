@@ -52,15 +52,17 @@ const controller={product:shell,theme:shell.dataset.theme,mode:shell.dataset.mod
 let expanded=false,info=false,layoutTimer,lastScale=0,bounds=null,lastWarmed='',homeKey='';
 function closeDetails(){clearTimeout(timer);request++;details.hidden=true;movies.hide();trigger?.removeAttribute('aria-describedby');trigger=null;activeKey='';}
 function placeDetails(target){
+ const ref=panels[activeKey];
  const zoom=Number.parseFloat(getComputedStyle(document.documentElement).zoom)||1;
  const {left,right,top,height:anchorHeight}=target.getBoundingClientRect();
  const anchor={left:left/zoom,right:right/zoom,top:top/zoom,height:anchorHeight/zoom};
  const viewWidth=innerWidth/zoom,viewHeight=innerHeight/zoom;
- const scale=Math.min(1,(viewWidth-32)/372),width=372*scale,height=Math.min(565*scale,viewHeight-32);
+ const scale=Math.min(1,(viewWidth-32)/ref.width),width=ref.width*scale;
+ const bodyHeight=ref.height*scale,height=Math.min(bodyHeight,viewHeight-32);
  const position=panelPosition(anchor,{left:0,top:0,right:viewWidth,bottom:viewHeight},width,height);
- details.querySelector('.module-details-body').style.height=`${565*scale}px`;
+ details.querySelector('.module-details-body').style.height=`${bodyHeight}px`;
  Object.assign(details.style,{width:`${width}px`,height:`${height}px`,left:`${position.x}px`,top:`${position.y}px`});
- const ref=panels[activeKey];if(ref)layoutPanelText(details.querySelector('[data-panel-live]'),ref,scale);
+ layoutPanelText(details.querySelector('[data-panel-live]'),ref,scale);
 }
 function panelKey(app){const mode=model.expeditions.some(e=>e.mode===controller.mode&&e.apps.includes(app.id))?controller.mode:model.expeditions.find(e=>e.apps.includes(app.id)).mode;return `${controller.theme}-${mode}-${app.sourceKey}`;}
 async function showDetails(target,id){
@@ -75,7 +77,7 @@ async function showDetails(target,id){
  details.querySelector('.module-details-scroll').scrollTop=0;details.querySelector('[data-panel-text]').textContent=`${app.name}. ${app.description} Version ${app.metadata.version}. Release ${app.metadata.release}.`;details.setAttribute('aria-label',`${app.name} information`);trigger.setAttribute('aria-describedby','module-details');
  const live=details.querySelector('[data-panel-live]');live.replaceChildren(...(ref?.text||[]).map(t=>{const span=document.createElement('span');span.innerHTML=nativeText(t.text,{...t,wrap:t.top||t.size>=17,lineHeight:1.2});return span;}));
  placeDetails(target);details.hidden=false;
- if(ref?.motion)movies.show(key,{left:`${ref.motion.x/372*100}%`,top:`${ref.motion.y/565*100}%`,width:`${ref.motion.width/372*100}%`,height:`${ref.motion.height/565*100}%`});
+ if(ref.motion)movies.show(key,{left:`${ref.motion.x/ref.width*100}%`,top:`${ref.motion.y/ref.height*100}%`,width:`${ref.motion.width/ref.width*100}%`,height:`${ref.motion.height/ref.height*100}%`});
  const members=controller.reference().cards||[],index=members.findIndex(card=>card.key===app.sourceKey);for(const adjacent of [members[index-1],members[index+1]])if(adjacent)cache.warm(`${controller.theme}-${controller.mode}-${adjacent.key}`);
 }
 function scheduleClose(){clearTimeout(timer);timer=setTimeout(()=>{if(trigger===document.activeElement||details.contains(document.activeElement))return;closeDetails();},150);}

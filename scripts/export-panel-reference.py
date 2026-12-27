@@ -29,22 +29,23 @@ motion_file=site/'content/panel-motion-manifest.json'
 motion_manifest=json.loads(motion_file.read_text(encoding='utf-8')) if motion_file.exists() else {}
 previous_refs=json.loads(reference_file.read_text(encoding='utf-8')) if reference_file.exists() else {}
 only=os.environ.get('LATTICES_EXPORT_THEME')
+panels_only='--panels-only' in sys.argv[2:]
 refs=previous_refs.copy() if only else {}
 info_refs=json.loads(info_file.read_text(encoding='utf-8')) if only else {}
 catalog=json.loads((site/'content/apps.json').read_text(encoding='utf-8'))['apps']
 descriptions={app['sourceKey']:app['description'] for app in catalog}
 public_previews={}
+themes_by_appearance={'diafano':'diafano','original':'imprimatura','void':'tenebrismo','pentimento':'pentimento'}
 for item in catalog:
     preview=home_widget.PREVIEW_IMAGES[item['sourceKey']]
-    public_previews[preview]=[(str(site/capture['base']/'full.webp'),Path(capture['sourceFilename']).name)
-                             for capture in item['images'] if capture['theme']=='diafano']
-native_sequence=home_widget.discover_preview_sequence
+    public_previews[preview]={theme:[(str(site/capture['base']/'full.webp'),Path(capture['sourceFilename']).name)
+                                    for capture in item['images'] if capture['theme']==theme]
+                              for theme in themes_by_appearance.values()}
 def preview_sequence(preview, appearance=None):
-    if (appearance or home_widget.current_appearance())=='diafano':
-        # Use the same reviewed capture as the public gallery.
-        frames=public_previews.get(preview,[])
-        return frames,frames[0][1] if frames else preview
-    return native_sequence(preview,appearance)
+    # Source the public hero from its reviewed gallery capture set.
+    theme=themes_by_appearance[appearance or home_widget.current_appearance()]
+    frames=public_previews.get(preview,{}).get(theme,[])
+    return frames,frames[0][1] if frames else preview
 home_widget.discover_preview_sequence=preview_sequence
 def raster(widget):
     for child in [widget,*widget.findChildren(QWidget)]:child.setAttribute(Qt.WA_UnderMouse,False)
@@ -57,7 +58,7 @@ def bounds(widget,host):
     return dict(x=point.x(),y=point.y(),width=widget.width(),height=widget.height())
 
 navigation=site/'assets/native/navigation';navigation.mkdir(exist_ok=True)
-for key,title in ({} if only else {**TITLES,'application-info':'Application Info','home':'Home','menu':'Hide'}).items():
+for key,title in ({} if only or panels_only else {**TITLES,'application-info':'Application Info','home':'Home','menu':'Hide'}).items():
     body=GLYPHS[title]
     renderer=QSvgRenderer(('<svg xmlns="http://www.w3.org/2000/svg"><g id="glyph">'+body+'</g></svg>').encode())
     box=renderer.boundsOnElement('glyph');scale=GLYPH_EXTENT/max(box.width(),box.height());center=box.center()
@@ -69,17 +70,18 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
     if only and theme!=only:continue
     app.setProperty('lattices_appearance',appearance);app.setProperty('lattices_pentimento',appearance=='pentimento')
     app.setStyleSheet(application_stylesheet())
-    appearance_icon(appearance, theme=='diafano').pixmap(QSize(128,128)).save(str(navigation/f'{theme}-suture.png'))
-    host=QWidget();host.setProperty('latticesEdition',edition_name());host.resize(240,820);layout=QVBoxLayout(host);layout.setContentsMargins(0,0,0,0);layout.setSpacing(0)
-    colors=info_panel_colors(appearance=='pentimento')
-    header=QLabel('Application Info',host);header.setFixedHeight(44)
-    header.setStyleSheet(f'background:{colors["top"]};color:{colors["title"]};font:600 12px "Segoe UI";padding-left:24px;border:0')
-    layout.addWidget(header)
-    info=ApplicationInfoPanel(host,pentimento=appearance=='pentimento');layout.addWidget(info)
-    host.show();app.processEvents();info.age_value.setText('');info._metadata_timer.stop()
-    raster(host).save(out/f'{theme}-info.webp',quality=96)
-    info_refs[theme]={'age':bounds(info.age_value,host),'ageColor':colors['link'],'website':bounds(info.website,host),'support':bounds(info.support,host)}
-    host.hide()
+    if not panels_only:
+        appearance_icon(appearance, theme=='diafano').pixmap(QSize(128,128)).save(str(navigation/f'{theme}-suture.png'))
+        host=QWidget();host.setProperty('latticesEdition',edition_name());host.resize(240,820);layout=QVBoxLayout(host);layout.setContentsMargins(0,0,0,0);layout.setSpacing(0)
+        colors=info_panel_colors(appearance=='pentimento')
+        header=QLabel('Application Info',host);header.setFixedHeight(44)
+        header.setStyleSheet(f'background:{colors["top"]};color:{colors["title"]};font:600 12px "Segoe UI";padding-left:24px;border:0')
+        layout.addWidget(header)
+        info=ApplicationInfoPanel(host,pentimento=appearance=='pentimento');layout.addWidget(info)
+        host.show();app.processEvents();info.age_value.setText('');info._metadata_timer.stop()
+        raster(host).save(out/f'{theme}-info.webp',quality=96)
+        info_refs[theme]={'age':bounds(info.age_value,host),'ageColor':colors['link'],'website':bounds(info.website,host),'support':bounds(info.support,host)}
+        host.hide();host.deleteLater()
     for mode in ('legacy','pentimento'):
         parent=QWidget();parent.setObjectName('pagesContainer');parent.setProperty('latticesEdition',edition_name());parent.resize(1161,750)
         parent._load_legacy_mode_preference=lambda:mode=='legacy'
@@ -92,7 +94,7 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
             key=f'{theme}-{mode}-{card.tab_key}'
             panel.set_module(card.tab_key,card.letters);panel.show();panel.ensurePolished();app.processEvents()
             panel.motion.setPaused(True);panel.preview_frame._timer.stop();panel.motion._phase=.45
-            motion=panel.motion;refs[key]={'width':panel.width(),'height':panel.height(),'motion':bounds(motion,panel),'text':[]}
+            motion=panel.motion;refs[key]={'width':panel.width(),'height':panel.height(),'motion':bounds(motion,panel),'preview':bounds(panel.preview_frame,panel),'text':[]}
             if version:=previous_refs.get(key,{}).get('motionVersion'):
                 refs[key]['motionVersion']=version
             styles=[]
@@ -112,14 +114,14 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
             for label,css in styles:original_style(label,css)
             # A still export preserves the audited movie and its playback metadata.
             movie_path=out/f'{key}-motion.webp'
-            if not movie_path.exists():
+            if not panels_only and not movie_path.exists():
                 entry=render_panel_motion(motion,movie_path,appearance)
                 motion_manifest[key]=entry
                 refs[key]['motionVersion']=entry['sha256'][:12]
             panel.hide()
         home.hide();home.deleteLater();parent.deleteLater();app.processEvents()
-    host.deleteLater();app.processEvents()
 reference_file.write_text(json.dumps(refs,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
-info_file.write_text(json.dumps(info_refs,indent=2)+'\n',encoding='utf-8')
-motion_file.write_text(json.dumps(motion_manifest,indent=2)+'\n',encoding='utf-8')
-print(f'Saved {len(refs)} native panels and {len(info_refs)} Application Info drawers.',flush=True)
+if not panels_only:
+    info_file.write_text(json.dumps(info_refs,indent=2)+'\n',encoding='utf-8')
+    motion_file.write_text(json.dumps(motion_manifest,indent=2)+'\n',encoding='utf-8')
+print(f'Saved {len(refs)} native panel references.',flush=True)

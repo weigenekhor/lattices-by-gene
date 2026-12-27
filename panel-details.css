@@ -3,7 +3,8 @@
 .module-details{container-type:normal;background:#101213}
 .module-details[data-theme=diafano]{background:var(--surface)}
 .native-panel{position:absolute;inset:0;z-index:0;object-fit:fill}
-.native-panel-motion{z-index:1}
+/* The still supplies the strip outline. Animate only inside that edge. */
+.native-panel-motion{z-index:1;clip-path:inset(2px round 10px)}
 .native-panel-text{z-index:2}
 .native-panel-text .native-text{width:100%!important;height:100%!important;max-width:none!important}
 .module-details [data-close-details]{z-index:3}

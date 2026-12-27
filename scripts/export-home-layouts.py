@@ -18,7 +18,8 @@ app.setFont(QFont('Segoe UI',9))
 out=site/'assets/native/layouts';out.mkdir(parents=True,exist_ok=True)
 reference_file=site/'content/home-layouts.json'
 only=os.environ.get('LATTICES_EXPORT_THEME')
-refs=json.loads(reference_file.read_text(encoding='utf-8')) if only else {}
+cards_only='--cards-only' in sys.argv[2:]
+refs=json.loads(reference_file.read_text(encoding='utf-8')) if only or cards_only else {}
 RENDER_DENSITY=4
 def save(widget,path):
  image=QImage(widget.width()*RENDER_DENSITY,widget.height()*RENDER_DENSITY,QImage.Format_RGBA8888);image.setDevicePixelRatio(RENDER_DENSITY);image.fill(Qt.transparent);widget.render(image)
@@ -40,6 +41,7 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
    # Current AnimatedIconLabel paints native paths at the target device scale.
    # Preserve its logical optical-reference pixmap; replacing it with a 4x
    # bitmap changes the reference used for glyph bounds and hover alignment.
+   wafer=refs[key]['wafer'] if cards_only else None
    refs[key]={'width':home.width(),'height':750,'contentWidth':area.width(),'contentHeight':area.height(),'renderDensity':RENDER_DENSITY,'materialDensity':2,'cards':[],'headings':[]}
    # Text is drawn by the browser at the actual display density. Preserve all
    # measured Qt geometry and rasterize only the native card surfaces/glyphs.
@@ -56,6 +58,10 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
     card.setHoverAmount(1);save(card,out/f'{key}-{card.tab_key}.webp');card.setHoverAmount(0)
    save(area,out/f'{key}-content.webp')
    for label,text in labels:label.setText(text)
+   if cards_only:
+    refs[key]['wafer']=wafer
+    home.hide();home.deleteLater();parent.deleteLater();app.processEvents()
+    continue
    scroll.hide();app.processEvents()
    layer=home._wafer_layer
    layer.devicePixelRatioF=lambda:2.0

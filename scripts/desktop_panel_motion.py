@@ -32,13 +32,12 @@ def render_panel_motion(widget, path, appearance):
     data = path.read_bytes()
     with Image.open(path) as movie:
         duration = 0
-        if movie.is_animated:
-            for frame in range(movie.n_frames):
-                movie.seek(frame)
-                movie.load()
-                duration += movie.info['duration']
-            if duration != frame_count * HOVER_PANEL_TICK_MS:
-                raise ValueError(f'{path.name} did not retain native playback timing')
+        for frame in range(movie.n_frames):
+            movie.seek(frame)
+            movie.load()
+            duration += movie.info.get('duration', 0)
+        if movie.is_animated and duration != frame_count * HOVER_PANEL_TICK_MS:
+            raise ValueError(f'{path.name} did not retain native playback timing')
         return dict(frames=movie.n_frames, duration_ms=duration, frame_ms=HOVER_PANEL_TICK_MS,
                     native_appearance=appearance, width=movie.width, height=movie.height,
                     bytes=len(data), sha256=sha256(data).hexdigest(), baseline_phase_rmse=None)

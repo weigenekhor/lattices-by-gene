@@ -234,9 +234,13 @@ test('Native details assets match all available tools and retain readable, bound
  for(const {id:theme} of model.themes)for(const mode of model.modes){
   for(const id of model.expeditions.filter(e=>e.mode===mode.id).flatMap(e=>e.apps)){
    const key=`${theme}-${mode.id}-${model.apps.find(a=>a.id===id).sourceKey}`,ref=references[key];
-   assert.ok(ref,key);assert.equal(ref.width,372);assert.equal(ref.height,565);
+   assert.ok(ref,key);assert.equal(ref.width,372);
+   assert.equal(ref.preview.width,336);assert.equal(ref.preview.height,227);
+   const metadataBottom=Math.max(...ref.text.map(label=>label.y+label.height));
+   assert.equal(ref.preview.y-metadataBottom,6,key);
+   assert.equal(ref.height-ref.preview.y-ref.preview.height,12,key);
    const meta=await sharp(`assets/native/panels/${key}.webp`).metadata();
-   assert.equal(meta.width,744);assert.equal(meta.height,1130);
+   assert.equal(meta.width,ref.width*2);assert.equal(meta.height,ref.height*2);
    const motion=await sharp(`assets/native/panels/${key}-motion.webp`,{animated:true}).metadata();
    assert.equal(motion.pages||1,motionManifest[key].frames);
    if(motionManifest[key].native_appearance){
@@ -248,18 +252,23 @@ test('Native details assets match all available tools and retain readable, bound
    }
    if(motion.delay)assert.equal(motion.delay.reduce((sum,time)=>sum+time,0),motionManifest[key].duration_ms);
    assert.equal(motion.width,ref.motion.width*2);
-   assert.ok(ref.motion.x>=0&&ref.motion.y>=0&&ref.motion.x+ref.motion.width<=372&&ref.motion.y+ref.motion.height<=565,key);
+   assert.ok(ref.motion.x>=0&&ref.motion.y>=0&&ref.motion.x+ref.motion.width<=ref.width&&ref.motion.y+ref.motion.height<=ref.height,key);
   }
  }
 });
 
 test('Hover positioning keeps full panels inside small, landscape and desktop viewports',async()=>{
  const {panelPosition}=await import('../native-home.js');
+ const references=JSON.parse(await fs.readFile('content/panel-reference.json','utf8'));
+ const heights=new Set(Object.values(references).map(ref=>ref.height));
  for(const [vw,vh] of [[390,844],[844,390],[1280,900],[2560,1440]]){
-  const scale=Math.min(1,(vw-32)/372),w=372*scale,h=Math.min(565*scale,vh-32);
-  for(const [x,y] of [[0,0],[vw/2,vh/2],[vw-40,vh-40]]){
-   const point=panelPosition({left:x,right:x+40,top:y,height:40},{left:0,top:0,right:vw,bottom:vh},w,h);
-   assert.ok(point.x>=12&&point.y>=12&&point.x+w<=vw-12+.001&&point.y+h<=vh-12+.001);
+  const scale=Math.min(1,(vw-32)/372),w=372*scale;
+  for(const height of heights){
+   const h=Math.min(height*scale,vh-32);
+   for(const [x,y] of [[0,0],[vw/2,vh/2],[vw-40,vh-40]]){
+    const point=panelPosition({left:x,right:x+40,top:y,height:40},{left:0,top:0,right:vw,bottom:vh},w,h);
+    assert.ok(point.x>=12&&point.y>=12&&point.x+w<=vw-12+.001&&point.y+h<=vh-12+.001);
+   }
   }
  }
 });

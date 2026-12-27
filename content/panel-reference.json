@@ -1,17 +1,23 @@
 {
   "imprimatura-legacy-parser_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -23,7 +29,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus Lot Viewer",
@@ -35,7 +41,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore a demonstration of lot histories and reactor results in a clear chronological view.",
@@ -47,7 +53,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -59,7 +65,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -71,7 +77,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -83,7 +89,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-08-02",
@@ -93,21 +99,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "6d924bc355b0"
   },
   "imprimatura-legacy-altusanko_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -119,7 +132,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus ANKO Viewer",
@@ -131,7 +144,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review a demonstration of reactor ANKO schedules and upcoming due dates.",
@@ -143,7 +156,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -155,7 +168,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -167,7 +180,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -179,7 +192,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-09-20",
@@ -189,21 +202,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "af29dd95fcd5"
   },
   "imprimatura-legacy-wafercount_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -215,7 +235,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus WaferCount",
@@ -227,7 +247,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore a demonstration of wafer counts and loading across reactors.",
@@ -239,7 +259,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -251,7 +271,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.3",
@@ -263,7 +283,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -275,7 +295,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-09-28",
@@ -285,21 +305,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "0087089f9994"
   },
   "imprimatura-legacy-topotracer_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -311,7 +338,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Topo Tracer",
@@ -323,7 +350,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Turn surface measurements into readable topography maps and contours.",
@@ -335,7 +362,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -347,7 +374,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v7.0.0",
@@ -359,7 +386,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -371,7 +398,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-11-15",
@@ -381,21 +408,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "7c404377ca07"
   },
   "imprimatura-legacy-xml_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -407,7 +441,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Papyrus Reader",
@@ -419,7 +453,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Read Aixtron XML and EPI recipes, explore their structure and inspect supporting documents.",
@@ -431,7 +465,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -443,7 +477,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -455,7 +489,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -467,7 +501,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-06-06",
@@ -477,21 +511,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "dca927ebb51b"
   },
   "imprimatura-legacy-path_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -503,7 +544,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "SPC Pathfinder",
@@ -515,7 +556,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Organize SPC chart locations and open the right chart in one click.",
@@ -527,7 +568,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -539,7 +580,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -551,7 +592,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -563,7 +604,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-10-28",
@@ -573,21 +614,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "f2ea4097ea57"
   },
   "imprimatura-legacy-metro_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -599,7 +647,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Met Compiler",
@@ -611,7 +659,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Bring metrology and Growth Plan data into a validated master workbook, with controlled updates and clear conflict checks.",
@@ -623,7 +671,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -635,7 +683,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v8.0.2",
@@ -647,7 +695,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -659,7 +707,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2025-03-15",
@@ -669,21 +717,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "c85dc9724260"
   },
   "imprimatura-legacy-pyra_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -695,7 +750,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Temp Diagnoser",
@@ -707,7 +762,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate temperature drift and compare the inputs that may explain it.",
@@ -719,7 +774,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -731,7 +786,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v5.0.2",
@@ -743,7 +798,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -755,7 +810,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-07-07",
@@ -765,21 +820,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "486180e6f0e9"
   },
   "imprimatura-legacy-dt_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -791,7 +853,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX ΔT Assistant",
@@ -803,7 +865,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate wafer-to-wafer temperature differences with focused diagnostic calculations.",
@@ -815,7 +877,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -827,7 +889,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -839,7 +901,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -851,7 +913,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-08-28",
@@ -861,21 +923,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "c6fd9c2d02e4"
   },
   "imprimatura-legacy-laytec_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -887,7 +956,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Zone Assistant",
@@ -899,7 +968,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Visualize where LayTec temperature measurements fall on the wafer.",
@@ -911,7 +980,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -923,7 +992,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -935,7 +1004,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -947,7 +1016,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-12-25",
@@ -957,21 +1026,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "b8cea27db4db"
   },
   "imprimatura-legacy-xmlll_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -983,7 +1059,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX XML Assistant",
@@ -995,7 +1071,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare Devices.XML files and pinpoint changes in device constants and settings.",
@@ -1007,7 +1083,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1019,7 +1095,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.2",
@@ -1031,7 +1107,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1043,7 +1119,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-03",
@@ -1053,21 +1129,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "7f9cbdfe0177"
   },
   "imprimatura-legacy-dnd_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -1079,7 +1162,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Magus SPC (GaN)",
@@ -1091,7 +1174,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review GaN SPC results against process limits and assess production-release readiness.",
@@ -1103,7 +1186,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1115,7 +1198,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v4.0.1",
@@ -1127,7 +1210,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1139,7 +1222,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-22",
@@ -1149,21 +1232,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "d02b1b7022ff"
   },
   "imprimatura-legacy-dnd2_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -1175,7 +1265,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Magus SPC (Legacy)",
@@ -1187,7 +1277,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review non-GaN SPC results against process limits and assess production-release readiness.",
@@ -1199,7 +1289,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1211,7 +1301,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v4.0.1",
@@ -1223,7 +1313,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1235,7 +1325,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-24",
@@ -1245,21 +1335,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "aebf1edf4692"
   },
   "imprimatura-legacy-ankohelper_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -1271,7 +1368,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "ANKO Helper",
@@ -1283,7 +1380,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Check each reactor’s ANKO status and see when its next ANKO is due.",
@@ -1295,7 +1392,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1307,7 +1404,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.1",
@@ -1319,7 +1416,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1331,7 +1428,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-02-01",
@@ -1341,21 +1438,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "462b0a7e32c9"
   },
   "imprimatura-legacy-sap_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -1367,7 +1471,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Report Compiler",
@@ -1379,7 +1483,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Bring LayTec analysis reports into a consistent Excel workbook with configurable output fields.",
@@ -1391,7 +1495,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1403,7 +1507,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -1415,7 +1519,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1427,7 +1531,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-03-06",
@@ -1437,21 +1541,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "43eecdcc887a"
   },
   "imprimatura-pentimento-topotracer_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -1463,7 +1574,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "TopoTracer",
@@ -1475,7 +1586,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Turn surface measurements into readable topography maps and contours.",
@@ -1487,7 +1598,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1499,7 +1610,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v7.0.0",
@@ -1511,7 +1622,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1523,7 +1634,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-11-15",
@@ -1533,21 +1644,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "7c404377ca07"
   },
   "imprimatura-pentimento-xml_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -1559,7 +1677,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Papyrus Reader",
@@ -1571,7 +1689,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Read Aixtron XML and EPI recipes, explore their structure and inspect supporting documents.",
@@ -1583,7 +1701,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1595,7 +1713,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -1607,7 +1725,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1619,7 +1737,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-06-06",
@@ -1629,21 +1747,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "dca927ebb51b"
   },
   "imprimatura-pentimento-pyra_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -1655,7 +1780,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Temp Diagnoser",
@@ -1667,7 +1792,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate temperature drift and compare the inputs that may explain it.",
@@ -1679,7 +1804,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1691,7 +1816,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v5.0.2",
@@ -1703,7 +1828,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1715,7 +1840,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-07-07",
@@ -1725,21 +1850,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "486180e6f0e9"
   },
   "imprimatura-pentimento-dt_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -1751,7 +1883,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX ΔT Assistant",
@@ -1763,7 +1895,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate wafer-to-wafer temperature differences with focused diagnostic calculations.",
@@ -1775,7 +1907,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1787,7 +1919,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -1799,7 +1931,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1811,7 +1943,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-08-28",
@@ -1821,21 +1953,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "c6fd9c2d02e4"
   },
   "imprimatura-pentimento-laytec_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -1847,7 +1986,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Zone Assistant",
@@ -1859,7 +1998,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Visualize where LayTec temperature measurements fall on the wafer.",
@@ -1871,7 +2010,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1883,7 +2022,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -1895,7 +2034,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -1907,7 +2046,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-12-25",
@@ -1917,21 +2056,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "b8cea27db4db"
   },
   "imprimatura-pentimento-xmlll_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -1943,7 +2089,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX XML Assistant",
@@ -1955,7 +2101,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare Devices.XML files and pinpoint changes in device constants and settings.",
@@ -1967,7 +2113,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -1979,7 +2125,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.2",
@@ -1991,7 +2137,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2003,7 +2149,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-03",
@@ -2013,21 +2159,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "7f9cbdfe0177"
   },
   "imprimatura-pentimento-metro_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -2039,7 +2192,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Met Compiler",
@@ -2051,7 +2204,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Bring metrology and Growth Plan data into a validated master workbook, with controlled updates and clear conflict checks.",
@@ -2063,7 +2216,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2075,7 +2228,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v8.0.2",
@@ -2087,7 +2240,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2099,7 +2252,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2025-03-15",
@@ -2109,21 +2262,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "c85dc9724260"
   },
   "imprimatura-pentimento-plessey_spc_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -2135,7 +2295,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Metria SPC",
@@ -2147,7 +2307,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare process parameters across reactors and run types using aligned SPC charts.",
@@ -2159,7 +2319,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2171,7 +2331,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -2183,7 +2343,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2195,7 +2355,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-09-10",
@@ -2205,21 +2365,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "381fe3a7dfdc"
   },
   "imprimatura-pentimento-aperture_spc_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -2231,7 +2398,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Aperture SPC",
@@ -2243,7 +2410,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore fab metrology by time, lot or run, with process limits tailored to the selected context.",
@@ -2255,7 +2422,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2267,7 +2434,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -2279,7 +2446,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2291,7 +2458,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-10-05",
@@ -2301,21 +2468,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "1b0172c8936c"
   },
   "imprimatura-pentimento-datalens_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -2327,7 +2501,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Data Lens",
@@ -2339,7 +2513,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Explore engineering measurements through interactive charts, wafer maps, and comparisons, then share clear reports.",
@@ -2351,7 +2525,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2363,7 +2537,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -2375,7 +2549,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2387,7 +2561,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2026-09-28",
@@ -2397,21 +2571,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "8294170447a6"
   },
   "imprimatura-pentimento-sentry_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -2423,7 +2604,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Telemetry",
@@ -2435,7 +2616,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Follow equipment signals over time, investigate changes, and support maintenance planning.",
@@ -2447,7 +2628,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2459,7 +2640,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.2.6",
@@ -2471,7 +2652,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2483,7 +2664,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-10-06",
@@ -2494,21 +2675,27 @@
         "top": false
       }
     ],
-    "motionVersion": "fb8f5299e148"
+    "motionVersion": "a84cf81db51d"
   },
   "imprimatura-pentimento-manufacts_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -2520,7 +2707,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "ManuFacts",
@@ -2532,7 +2719,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Understand wafer progression, checkpoint yield, losses, and holds, then follow the evidence into each lot’s manufacturing history.",
@@ -2544,7 +2731,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2556,7 +2743,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -2568,7 +2755,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2580,7 +2767,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2026-11-05",
@@ -2590,21 +2777,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "60be217d793e"
   },
   "tenebrismo-legacy-parser_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -2616,7 +2810,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus Lot Viewer",
@@ -2628,7 +2822,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore a demonstration of lot histories and reactor results in a clear chronological view.",
@@ -2640,7 +2834,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2652,7 +2846,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -2664,7 +2858,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2676,7 +2870,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-08-02",
@@ -2686,21 +2880,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "4dee90159018"
   },
   "tenebrismo-legacy-altusanko_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -2712,7 +2913,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus ANKO Viewer",
@@ -2724,7 +2925,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review a demonstration of reactor ANKO schedules and upcoming due dates.",
@@ -2736,7 +2937,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2748,7 +2949,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -2760,7 +2961,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2772,7 +2973,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-09-20",
@@ -2782,21 +2983,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "28c6d0f22a41"
   },
   "tenebrismo-legacy-wafercount_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -2808,7 +3016,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus WaferCount",
@@ -2820,7 +3028,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore a demonstration of wafer counts and loading across reactors.",
@@ -2832,7 +3040,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2844,7 +3052,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.3",
@@ -2856,7 +3064,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2868,7 +3076,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-09-28",
@@ -2878,21 +3086,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "3a5514863eda"
   },
   "tenebrismo-legacy-topotracer_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -2904,7 +3119,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Topo Tracer",
@@ -2916,7 +3131,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Turn surface measurements into readable topography maps and contours.",
@@ -2928,7 +3143,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -2940,7 +3155,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v7.0.0",
@@ -2952,7 +3167,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -2964,7 +3179,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-11-15",
@@ -2974,21 +3189,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "2d0b485feff7"
   },
   "tenebrismo-legacy-xml_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -3000,7 +3222,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Papyrus Reader",
@@ -3012,7 +3234,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Read Aixtron XML and EPI recipes, explore their structure and inspect supporting documents.",
@@ -3024,7 +3246,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3036,7 +3258,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -3048,7 +3270,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3060,7 +3282,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-06-06",
@@ -3070,21 +3292,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "09c81bf18a1c"
   },
   "tenebrismo-legacy-path_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -3096,7 +3325,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "SPC Pathfinder",
@@ -3108,7 +3337,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Organize SPC chart locations and open the right chart in one click.",
@@ -3120,7 +3349,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3132,7 +3361,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -3144,7 +3373,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3156,7 +3385,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-10-28",
@@ -3166,21 +3395,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "7d56f03300cd"
   },
   "tenebrismo-legacy-metro_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -3192,7 +3428,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Met Compiler",
@@ -3204,7 +3440,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Bring metrology and Growth Plan data into a validated master workbook, with controlled updates and clear conflict checks.",
@@ -3216,7 +3452,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3228,7 +3464,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v8.0.2",
@@ -3240,7 +3476,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3252,7 +3488,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2025-03-15",
@@ -3262,21 +3498,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "39e27067bdc4"
   },
   "tenebrismo-legacy-pyra_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -3288,7 +3531,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Temp Diagnoser",
@@ -3300,7 +3543,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate temperature drift and compare the inputs that may explain it.",
@@ -3312,7 +3555,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3324,7 +3567,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v5.0.2",
@@ -3336,7 +3579,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3348,7 +3591,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-07-07",
@@ -3358,21 +3601,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "e889d16225dc"
   },
   "tenebrismo-legacy-dt_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -3384,7 +3634,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX ΔT Assistant",
@@ -3396,7 +3646,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate wafer-to-wafer temperature differences with focused diagnostic calculations.",
@@ -3408,7 +3658,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3420,7 +3670,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -3432,7 +3682,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3444,7 +3694,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-08-28",
@@ -3454,21 +3704,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "e312415655f8"
   },
   "tenebrismo-legacy-laytec_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -3480,7 +3737,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Zone Assistant",
@@ -3492,7 +3749,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Visualize where LayTec temperature measurements fall on the wafer.",
@@ -3504,7 +3761,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3516,7 +3773,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -3528,7 +3785,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3540,7 +3797,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-12-25",
@@ -3550,21 +3807,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "e0657a94b965"
   },
   "tenebrismo-legacy-xmlll_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -3576,7 +3840,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX XML Assistant",
@@ -3588,7 +3852,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare Devices.XML files and pinpoint changes in device constants and settings.",
@@ -3600,7 +3864,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3612,7 +3876,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.2",
@@ -3624,7 +3888,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3636,7 +3900,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-03",
@@ -3646,21 +3910,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "fffae92adb90"
   },
   "tenebrismo-legacy-dnd_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -3672,7 +3943,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Magus SPC (GaN)",
@@ -3684,7 +3955,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review GaN SPC results against process limits and assess production-release readiness.",
@@ -3696,7 +3967,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3708,7 +3979,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v4.0.1",
@@ -3720,7 +3991,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3732,7 +4003,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-22",
@@ -3742,21 +4013,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "3212e5868612"
   },
   "tenebrismo-legacy-dnd2_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -3768,7 +4046,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Magus SPC (Legacy)",
@@ -3780,7 +4058,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review non-GaN SPC results against process limits and assess production-release readiness.",
@@ -3792,7 +4070,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3804,7 +4082,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v4.0.1",
@@ -3816,7 +4094,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3828,7 +4106,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-24",
@@ -3838,21 +4116,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "4db47f450f49"
   },
   "tenebrismo-legacy-ankohelper_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -3864,7 +4149,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "ANKO Helper",
@@ -3876,7 +4161,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Check each reactor’s ANKO status and see when its next ANKO is due.",
@@ -3888,7 +4173,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3900,7 +4185,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.1",
@@ -3912,7 +4197,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -3924,7 +4209,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-02-01",
@@ -3934,21 +4219,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "7db550bc1f54"
   },
   "tenebrismo-legacy-sap_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -3960,7 +4252,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Report Compiler",
@@ -3972,7 +4264,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Bring LayTec analysis reports into a consistent Excel workbook with configurable output fields.",
@@ -3984,7 +4276,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -3996,7 +4288,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -4008,7 +4300,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4020,7 +4312,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-03-06",
@@ -4030,21 +4322,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "2e0900e27278"
   },
   "tenebrismo-pentimento-topotracer_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -4056,7 +4355,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "TopoTracer",
@@ -4068,7 +4367,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Turn surface measurements into readable topography maps and contours.",
@@ -4080,7 +4379,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4092,7 +4391,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v7.0.0",
@@ -4104,7 +4403,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4116,7 +4415,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-11-15",
@@ -4126,21 +4425,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "2d0b485feff7"
   },
   "tenebrismo-pentimento-xml_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -4152,7 +4458,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Papyrus Reader",
@@ -4164,7 +4470,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Read Aixtron XML and EPI recipes, explore their structure and inspect supporting documents.",
@@ -4176,7 +4482,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4188,7 +4494,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -4200,7 +4506,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4212,7 +4518,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-06-06",
@@ -4222,21 +4528,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "09c81bf18a1c"
   },
   "tenebrismo-pentimento-pyra_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -4248,7 +4561,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Temp Diagnoser",
@@ -4260,7 +4573,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate temperature drift and compare the inputs that may explain it.",
@@ -4272,7 +4585,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4284,7 +4597,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v5.0.2",
@@ -4296,7 +4609,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4308,7 +4621,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-07-07",
@@ -4318,21 +4631,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "e889d16225dc"
   },
   "tenebrismo-pentimento-dt_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -4344,7 +4664,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX ΔT Assistant",
@@ -4356,7 +4676,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate wafer-to-wafer temperature differences with focused diagnostic calculations.",
@@ -4368,7 +4688,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4380,7 +4700,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -4392,7 +4712,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4404,7 +4724,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-08-28",
@@ -4414,21 +4734,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "e312415655f8"
   },
   "tenebrismo-pentimento-laytec_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -4440,7 +4767,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Zone Assistant",
@@ -4452,7 +4779,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Visualize where LayTec temperature measurements fall on the wafer.",
@@ -4464,7 +4791,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4476,7 +4803,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -4488,7 +4815,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4500,7 +4827,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-12-25",
@@ -4510,21 +4837,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "e0657a94b965"
   },
   "tenebrismo-pentimento-xmlll_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -4536,7 +4870,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX XML Assistant",
@@ -4548,7 +4882,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare Devices.XML files and pinpoint changes in device constants and settings.",
@@ -4560,7 +4894,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4572,7 +4906,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.2",
@@ -4584,7 +4918,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4596,7 +4930,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-03",
@@ -4606,21 +4940,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "fffae92adb90"
   },
   "tenebrismo-pentimento-metro_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -4632,7 +4973,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Met Compiler",
@@ -4644,7 +4985,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Bring metrology and Growth Plan data into a validated master workbook, with controlled updates and clear conflict checks.",
@@ -4656,7 +4997,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4668,7 +5009,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v8.0.2",
@@ -4680,7 +5021,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4692,7 +5033,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2025-03-15",
@@ -4702,21 +5043,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "39e27067bdc4"
   },
   "tenebrismo-pentimento-plessey_spc_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -4728,7 +5076,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Metria SPC",
@@ -4740,7 +5088,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare process parameters across reactors and run types using aligned SPC charts.",
@@ -4752,7 +5100,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4764,7 +5112,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -4776,7 +5124,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4788,7 +5136,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-09-10",
@@ -4798,21 +5146,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "b0677e9c5e96"
   },
   "tenebrismo-pentimento-aperture_spc_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -4824,7 +5179,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Aperture SPC",
@@ -4836,7 +5191,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore fab metrology by time, lot or run, with process limits tailored to the selected context.",
@@ -4848,7 +5203,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4860,7 +5215,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -4872,7 +5227,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4884,7 +5239,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-10-05",
@@ -4894,21 +5249,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "f0d36100b6b1"
   },
   "tenebrismo-pentimento-datalens_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -4920,7 +5282,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Data Lens",
@@ -4932,7 +5294,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Explore engineering measurements through interactive charts, wafer maps, and comparisons, then share clear reports.",
@@ -4944,7 +5306,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -4956,7 +5318,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -4968,7 +5330,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -4980,7 +5342,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2026-09-28",
@@ -4990,21 +5352,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "de4a184f69a6"
   },
   "tenebrismo-pentimento-sentry_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -5016,7 +5385,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Telemetry",
@@ -5028,7 +5397,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Follow equipment signals over time, investigate changes, and support maintenance planning.",
@@ -5040,7 +5409,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5052,7 +5421,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.2.6",
@@ -5064,7 +5433,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5076,7 +5445,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-10-06",
@@ -5087,21 +5456,27 @@
         "top": false
       }
     ],
-    "motionVersion": "9dc7e8da23c7"
+    "motionVersion": "5d8164d645ad"
   },
   "tenebrismo-pentimento-manufacts_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -5113,7 +5488,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "ManuFacts",
@@ -5125,7 +5500,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Understand wafer progression, checkpoint yield, losses, and holds, then follow the evidence into each lot’s manufacturing history.",
@@ -5137,7 +5512,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5149,7 +5524,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -5161,7 +5536,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5173,7 +5548,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2026-11-05",
@@ -5183,21 +5558,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "3ad677ff6e73"
   },
   "pentimento-legacy-parser_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -5209,7 +5591,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus Lot Viewer",
@@ -5221,7 +5603,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore a demonstration of lot histories and reactor results in a clear chronological view.",
@@ -5233,7 +5615,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5245,7 +5627,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -5257,7 +5639,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5269,7 +5651,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-08-02",
@@ -5279,21 +5661,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "0e744edce99d"
   },
   "pentimento-legacy-altusanko_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -5305,7 +5694,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus ANKO Viewer",
@@ -5317,7 +5706,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review a demonstration of reactor ANKO schedules and upcoming due dates.",
@@ -5329,7 +5718,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5341,7 +5730,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -5353,7 +5742,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5365,7 +5754,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-09-20",
@@ -5375,21 +5764,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "bed00aff1da6"
   },
   "pentimento-legacy-wafercount_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -5401,7 +5797,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus WaferCount",
@@ -5413,7 +5809,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore a demonstration of wafer counts and loading across reactors.",
@@ -5425,7 +5821,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5437,7 +5833,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.3",
@@ -5449,7 +5845,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5461,7 +5857,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-09-28",
@@ -5471,21 +5867,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "466619d4844c"
   },
   "pentimento-legacy-topotracer_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -5497,7 +5900,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Topo Tracer",
@@ -5509,7 +5912,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Turn surface measurements into readable topography maps and contours.",
@@ -5521,7 +5924,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5533,7 +5936,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v7.0.0",
@@ -5545,7 +5948,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5557,7 +5960,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-11-15",
@@ -5567,21 +5970,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "169f217a5060"
   },
   "pentimento-legacy-xml_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -5593,7 +6003,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Papyrus Reader",
@@ -5605,7 +6015,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Read Aixtron XML and EPI recipes, explore their structure and inspect supporting documents.",
@@ -5617,7 +6027,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5629,7 +6039,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -5641,7 +6051,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5653,7 +6063,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-06-06",
@@ -5663,21 +6073,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "ff0eb72dee06"
   },
   "pentimento-legacy-path_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -5689,7 +6106,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "SPC Pathfinder",
@@ -5701,7 +6118,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Organize SPC chart locations and open the right chart in one click.",
@@ -5713,7 +6130,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5725,7 +6142,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -5737,7 +6154,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5749,7 +6166,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-10-28",
@@ -5759,21 +6176,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "1de868f62330"
   },
   "pentimento-legacy-metro_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -5785,7 +6209,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Met Compiler",
@@ -5797,7 +6221,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Bring metrology and Growth Plan data into a validated master workbook, with controlled updates and clear conflict checks.",
@@ -5809,7 +6233,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5821,7 +6245,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v8.0.2",
@@ -5833,7 +6257,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5845,7 +6269,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2025-03-15",
@@ -5855,21 +6279,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "fcb2aa697087"
   },
   "pentimento-legacy-pyra_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -5881,7 +6312,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Temp Diagnoser",
@@ -5893,7 +6324,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate temperature drift and compare the inputs that may explain it.",
@@ -5905,7 +6336,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -5917,7 +6348,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v5.0.2",
@@ -5929,7 +6360,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -5941,7 +6372,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-07-07",
@@ -5951,21 +6382,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "d10985239aab"
   },
   "pentimento-legacy-dt_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -5977,7 +6415,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX ΔT Assistant",
@@ -5989,7 +6427,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate wafer-to-wafer temperature differences with focused diagnostic calculations.",
@@ -6001,7 +6439,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6013,7 +6451,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -6025,7 +6463,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6037,7 +6475,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-08-28",
@@ -6047,21 +6485,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "57f47117efeb"
   },
   "pentimento-legacy-laytec_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -6073,7 +6518,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Zone Assistant",
@@ -6085,7 +6530,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Visualize where LayTec temperature measurements fall on the wafer.",
@@ -6097,7 +6542,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6109,7 +6554,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -6121,7 +6566,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6133,7 +6578,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-12-25",
@@ -6143,21 +6588,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "da0a87b476e0"
   },
   "pentimento-legacy-xmlll_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -6169,7 +6621,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX XML Assistant",
@@ -6181,7 +6633,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare Devices.XML files and pinpoint changes in device constants and settings.",
@@ -6193,7 +6645,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6205,7 +6657,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.2",
@@ -6217,7 +6669,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6229,7 +6681,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-03",
@@ -6239,21 +6691,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "77ccd38a4cc9"
   },
   "pentimento-legacy-dnd_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -6265,7 +6724,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Magus SPC (GaN)",
@@ -6277,7 +6736,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review GaN SPC results against process limits and assess production-release readiness.",
@@ -6289,7 +6748,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6301,7 +6760,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v4.0.1",
@@ -6313,7 +6772,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6325,7 +6784,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-22",
@@ -6335,21 +6794,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "a1ce42fffa07"
   },
   "pentimento-legacy-dnd2_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -6361,7 +6827,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Magus SPC (Legacy)",
@@ -6373,7 +6839,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review non-GaN SPC results against process limits and assess production-release readiness.",
@@ -6385,7 +6851,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6397,7 +6863,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v4.0.1",
@@ -6409,7 +6875,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6421,7 +6887,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-24",
@@ -6431,21 +6897,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "2d07e73719b5"
   },
   "pentimento-legacy-ankohelper_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -6457,7 +6930,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "ANKO Helper",
@@ -6469,7 +6942,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Check each reactor’s ANKO status and see when its next ANKO is due.",
@@ -6481,7 +6954,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6493,7 +6966,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.1",
@@ -6505,7 +6978,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6517,7 +6990,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-02-01",
@@ -6527,21 +7000,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "922d0b79a8f7"
   },
   "pentimento-legacy-sap_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -6553,7 +7033,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Report Compiler",
@@ -6565,7 +7045,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Bring LayTec analysis reports into a consistent Excel workbook with configurable output fields.",
@@ -6577,7 +7057,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6589,7 +7069,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -6601,7 +7081,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6613,7 +7093,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-03-06",
@@ -6623,21 +7103,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "72fd00927017"
   },
   "pentimento-pentimento-topotracer_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -6649,7 +7136,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "TopoTracer",
@@ -6661,7 +7148,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Turn surface measurements into readable topography maps and contours.",
@@ -6673,7 +7160,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6685,7 +7172,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v7.0.0",
@@ -6697,7 +7184,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6709,7 +7196,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-11-15",
@@ -6719,21 +7206,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "169f217a5060"
   },
   "pentimento-pentimento-xml_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -6745,7 +7239,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Papyrus Reader",
@@ -6757,7 +7251,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Read Aixtron XML and EPI recipes, explore their structure and inspect supporting documents.",
@@ -6769,7 +7263,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6781,7 +7275,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -6793,7 +7287,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6805,7 +7299,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-06-06",
@@ -6815,21 +7309,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "ff0eb72dee06"
   },
   "pentimento-pentimento-pyra_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -6841,7 +7342,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Temp Diagnoser",
@@ -6853,7 +7354,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate temperature drift and compare the inputs that may explain it.",
@@ -6865,7 +7366,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6877,7 +7378,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v5.0.2",
@@ -6889,7 +7390,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6901,7 +7402,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-07-07",
@@ -6911,21 +7412,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "d10985239aab"
   },
   "pentimento-pentimento-dt_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -6937,7 +7445,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX ΔT Assistant",
@@ -6949,7 +7457,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate wafer-to-wafer temperature differences with focused diagnostic calculations.",
@@ -6961,7 +7469,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -6973,7 +7481,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -6985,7 +7493,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -6997,7 +7505,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-08-28",
@@ -7007,21 +7515,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "57f47117efeb"
   },
   "pentimento-pentimento-laytec_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -7033,7 +7548,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Zone Assistant",
@@ -7045,7 +7560,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Visualize where LayTec temperature measurements fall on the wafer.",
@@ -7057,7 +7572,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7069,7 +7584,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -7081,7 +7596,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7093,7 +7608,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-12-25",
@@ -7103,21 +7618,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "da0a87b476e0"
   },
   "pentimento-pentimento-xmlll_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -7129,7 +7651,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX XML Assistant",
@@ -7141,7 +7663,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare Devices.XML files and pinpoint changes in device constants and settings.",
@@ -7153,7 +7675,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7165,7 +7687,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.2",
@@ -7177,7 +7699,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7189,7 +7711,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-03",
@@ -7199,21 +7721,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "77ccd38a4cc9"
   },
   "pentimento-pentimento-metro_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -7225,7 +7754,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Met Compiler",
@@ -7237,7 +7766,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Bring metrology and Growth Plan data into a validated master workbook, with controlled updates and clear conflict checks.",
@@ -7249,7 +7778,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7261,7 +7790,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v8.0.2",
@@ -7273,7 +7802,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7285,7 +7814,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2025-03-15",
@@ -7295,21 +7824,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "fcb2aa697087"
   },
   "pentimento-pentimento-plessey_spc_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -7321,7 +7857,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Metria SPC",
@@ -7333,7 +7869,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare process parameters across reactors and run types using aligned SPC charts.",
@@ -7345,7 +7881,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7357,7 +7893,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -7369,7 +7905,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7381,7 +7917,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-09-10",
@@ -7391,21 +7927,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "277039501ada"
   },
   "pentimento-pentimento-aperture_spc_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -7417,7 +7960,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Aperture SPC",
@@ -7429,7 +7972,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore fab metrology by time, lot or run, with process limits tailored to the selected context.",
@@ -7441,7 +7984,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7453,7 +7996,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -7465,7 +8008,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7477,7 +8020,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-10-05",
@@ -7487,21 +8030,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "625055b8b31c"
   },
   "pentimento-pentimento-datalens_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -7513,7 +8063,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Data Lens",
@@ -7525,7 +8075,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Explore engineering measurements through interactive charts, wafer maps, and comparisons, then share clear reports.",
@@ -7537,7 +8087,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7549,7 +8099,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -7561,7 +8111,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7573,7 +8123,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2026-09-28",
@@ -7583,21 +8133,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "6d1cdbebf2d9"
   },
   "pentimento-pentimento-sentry_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -7609,7 +8166,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Telemetry",
@@ -7621,7 +8178,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Follow equipment signals over time, investigate changes, and support maintenance planning.",
@@ -7633,7 +8190,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7645,7 +8202,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.2.6",
@@ -7657,7 +8214,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7669,7 +8226,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-10-06",
@@ -7680,21 +8237,27 @@
         "top": false
       }
     ],
-    "motionVersion": "b0f37b3e119a"
+    "motionVersion": "114abf1372f2"
   },
   "pentimento-pentimento-manufacts_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -7706,7 +8269,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "ManuFacts",
@@ -7718,7 +8281,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Understand wafer progression, checkpoint yield, losses, and holds, then follow the evidence into each lot’s manufacturing history.",
@@ -7730,7 +8293,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7742,7 +8305,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -7754,7 +8317,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7766,7 +8329,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2026-11-05",
@@ -7776,21 +8339,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "f550d1571d5b"
   },
   "imprimatura-pentimento-aix_recipe_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -7802,7 +8372,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Recipe Analyzer",
@@ -7814,7 +8384,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Check Aixtron recipes for reactor trip risks, see how long each layer may take, and spot changes between drafts.",
@@ -7826,7 +8396,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7838,7 +8408,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -7850,7 +8420,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7862,7 +8432,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-12-19",
@@ -7873,21 +8443,27 @@
         "top": false
       }
     ],
-    "motionVersion": "7205f800d4eb"
+    "motionVersion": "84e6e2586085"
   },
   "tenebrismo-pentimento-aix_recipe_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -7899,7 +8475,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Recipe Analyzer",
@@ -7911,7 +8487,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Check Aixtron recipes for reactor trip risks, see how long each layer may take, and spot changes between drafts.",
@@ -7923,7 +8499,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -7935,7 +8511,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -7947,7 +8523,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -7959,7 +8535,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-12-19",
@@ -7970,21 +8546,27 @@
         "top": false
       }
     ],
-    "motionVersion": "322d5938251d"
+    "motionVersion": "808b3db8f221"
   },
   "pentimento-pentimento-aix_recipe_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -7996,7 +8578,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Recipe Analyzer",
@@ -8008,7 +8590,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Check Aixtron recipes for reactor trip risks, see how long each layer may take, and spot changes between drafts.",
@@ -8020,7 +8602,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8032,7 +8614,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -8044,7 +8626,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8056,7 +8638,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-12-19",
@@ -8067,21 +8649,27 @@
         "top": false
       }
     ],
-    "motionVersion": "be0059f355c3"
+    "motionVersion": "a7f11d787199"
   },
   "diafano-legacy-parser_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -8093,7 +8681,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus Lot Viewer",
@@ -8105,7 +8693,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore a demonstration of lot histories and reactor results in a clear chronological view.",
@@ -8117,7 +8705,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8129,7 +8717,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -8141,7 +8729,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8153,7 +8741,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-08-02",
@@ -8163,21 +8751,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "7b0f3d17d095"
   },
   "diafano-legacy-altusanko_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -8189,7 +8784,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus ANKO Viewer",
@@ -8201,7 +8796,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review a demonstration of reactor ANKO schedules and upcoming due dates.",
@@ -8213,7 +8808,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8225,7 +8820,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -8237,7 +8832,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8249,7 +8844,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-09-20",
@@ -8259,21 +8854,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "81c1e75270f9"
   },
   "diafano-legacy-wafercount_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 137,
         "height": 28,
         "text": "Expedition I - Altus",
@@ -8285,7 +8887,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Altus WaferCount",
@@ -8297,7 +8899,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore a demonstration of wafer counts and loading across reactors.",
@@ -8309,7 +8911,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8321,7 +8923,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.3",
@@ -8333,7 +8935,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8345,7 +8947,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-09-28",
@@ -8355,21 +8957,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "acc813e63207"
   },
   "diafano-legacy-topotracer_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -8381,7 +8990,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Topo Tracer",
@@ -8393,7 +9002,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Turn surface measurements into readable topography maps and contours.",
@@ -8405,7 +9014,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8417,7 +9026,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v7.0.0",
@@ -8429,7 +9038,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8441,7 +9050,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-11-15",
@@ -8451,21 +9060,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "c91b9a8afb57"
   },
   "diafano-legacy-xml_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -8477,7 +9093,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Papyrus Reader",
@@ -8489,7 +9105,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Read Aixtron XML and EPI recipes, explore their structure and inspect supporting documents.",
@@ -8501,7 +9117,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8513,7 +9129,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -8525,7 +9141,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8537,7 +9153,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-06-06",
@@ -8547,21 +9163,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "be164dc48ad6"
   },
   "diafano-legacy-path_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 166,
         "height": 28,
         "text": "Expedition II - Interstice",
@@ -8573,7 +9196,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "SPC Pathfinder",
@@ -8585,7 +9208,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Organize SPC chart locations and open the right chart in one click.",
@@ -8597,7 +9220,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8609,7 +9232,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -8621,7 +9244,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8633,7 +9256,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-10-28",
@@ -8644,21 +9267,27 @@
         "top": false
       }
     ],
-    "motionVersion": "3c356b331d77"
+    "motionVersion": "e10aebeef296"
   },
   "diafano-legacy-metro_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -8670,7 +9299,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Met Compiler",
@@ -8682,7 +9311,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Bring metrology and Growth Plan data into a validated master workbook, with controlled updates and clear conflict checks.",
@@ -8694,7 +9323,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8706,7 +9335,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v8.0.2",
@@ -8718,7 +9347,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8730,7 +9359,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2025-03-15",
@@ -8740,21 +9369,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "ef42da948d87"
   },
   "diafano-legacy-pyra_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -8766,7 +9402,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Temp Diagnoser",
@@ -8778,7 +9414,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate temperature drift and compare the inputs that may explain it.",
@@ -8790,7 +9426,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8802,7 +9438,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v5.0.2",
@@ -8814,7 +9450,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8826,7 +9462,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-07-07",
@@ -8836,21 +9472,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "f491f935e56b"
   },
   "diafano-legacy-dt_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -8862,7 +9505,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX ΔT Assistant",
@@ -8874,7 +9517,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate wafer-to-wafer temperature differences with focused diagnostic calculations.",
@@ -8886,7 +9529,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8898,7 +9541,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -8910,7 +9553,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -8922,7 +9565,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-08-28",
@@ -8932,21 +9575,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "08adb9195dd5"
   },
   "diafano-legacy-laytec_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -8958,7 +9608,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Zone Assistant",
@@ -8970,7 +9620,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Visualize where LayTec temperature measurements fall on the wafer.",
@@ -8982,7 +9632,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -8994,7 +9644,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -9006,7 +9656,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9018,7 +9668,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-12-25",
@@ -9028,21 +9678,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "25924ceea08c"
   },
   "diafano-legacy-xmlll_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 158,
         "height": 28,
         "text": "Expedition III - Epitaxy",
@@ -9054,7 +9711,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX XML Assistant",
@@ -9066,7 +9723,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare Devices.XML files and pinpoint changes in device constants and settings.",
@@ -9078,7 +9735,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9090,7 +9747,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.2",
@@ -9102,7 +9759,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9114,7 +9771,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-03",
@@ -9124,21 +9781,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "371639098bb2"
   },
   "diafano-legacy-dnd_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -9150,7 +9814,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Magus SPC (GaN)",
@@ -9162,7 +9826,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review GaN SPC results against process limits and assess production-release readiness.",
@@ -9174,7 +9838,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9186,7 +9850,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v4.0.1",
@@ -9198,7 +9862,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9210,7 +9874,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-22",
@@ -9221,21 +9885,27 @@
         "top": false
       }
     ],
-    "motionVersion": "e47e6b9463bc"
+    "motionVersion": "d7326b454915"
   },
   "diafano-legacy-dnd2_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -9247,7 +9917,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Magus SPC (Legacy)",
@@ -9259,7 +9929,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Review non-GaN SPC results against process limits and assess production-release readiness.",
@@ -9271,7 +9941,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9283,7 +9953,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v4.0.1",
@@ -9295,7 +9965,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9307,7 +9977,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-24",
@@ -9317,21 +9987,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "bdefc9edcbb4"
   },
   "diafano-legacy-ankohelper_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -9343,7 +10020,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "ANKO Helper",
@@ -9355,7 +10032,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Check each reactor’s ANKO status and see when its next ANKO is due.",
@@ -9367,7 +10044,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9379,7 +10056,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.1",
@@ -9391,7 +10068,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9403,7 +10080,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-02-01",
@@ -9413,21 +10090,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "c24f4432ac4a"
   },
   "diafano-legacy-sap_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 169,
         "height": 28,
         "text": "Expedition IV - Monolith",
@@ -9439,7 +10123,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Report Compiler",
@@ -9451,7 +10135,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Bring LayTec analysis reports into a consistent Excel workbook with configurable output fields.",
@@ -9463,7 +10147,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9475,7 +10159,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -9487,7 +10171,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9499,7 +10183,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-03-06",
@@ -9509,21 +10193,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "2e0e38bc6394"
   },
   "diafano-pentimento-topotracer_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -9535,7 +10226,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "TopoTracer",
@@ -9547,7 +10238,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Turn surface measurements into readable topography maps and contours.",
@@ -9559,7 +10250,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9571,7 +10262,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v7.0.0",
@@ -9583,7 +10274,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9595,7 +10286,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2023-11-15",
@@ -9605,21 +10296,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "c91b9a8afb57"
   },
   "diafano-pentimento-xml_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -9631,7 +10329,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Papyrus Reader",
@@ -9643,7 +10341,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Read Aixtron XML and EPI recipes, explore their structure and inspect supporting documents.",
@@ -9655,7 +10353,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9667,7 +10365,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v6.0.3",
@@ -9679,7 +10377,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9691,7 +10389,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2024-06-06",
@@ -9701,21 +10399,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "be164dc48ad6"
   },
   "diafano-pentimento-pyra_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -9727,7 +10432,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Temp Diagnoser",
@@ -9739,7 +10444,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate temperature drift and compare the inputs that may explain it.",
@@ -9751,7 +10456,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9763,7 +10468,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v5.0.2",
@@ -9775,7 +10480,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9787,7 +10492,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-07-07",
@@ -9797,21 +10502,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "f491f935e56b"
   },
   "diafano-pentimento-dt_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -9823,7 +10535,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX ΔT Assistant",
@@ -9835,7 +10547,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Investigate wafer-to-wafer temperature differences with focused diagnostic calculations.",
@@ -9847,7 +10559,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9859,7 +10571,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.1",
@@ -9871,7 +10583,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9883,7 +10595,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-08-28",
@@ -9893,21 +10605,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "08adb9195dd5"
   },
   "diafano-pentimento-laytec_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -9919,7 +10638,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "LT Zone Assistant",
@@ -9931,7 +10650,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Visualize where LayTec temperature measurements fall on the wafer.",
@@ -9943,7 +10662,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -9955,7 +10674,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.2",
@@ -9967,7 +10686,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -9979,7 +10698,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2025-12-25",
@@ -9989,21 +10708,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "25924ceea08c"
   },
   "diafano-pentimento-xmlll_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 165,
         "height": 28,
         "text": "Expedition V - Planetfall",
@@ -10015,7 +10741,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX XML Assistant",
@@ -10027,7 +10753,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare Devices.XML files and pinpoint changes in device constants and settings.",
@@ -10039,7 +10765,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -10051,7 +10777,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v2.0.2",
@@ -10063,7 +10789,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -10075,7 +10801,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-01-03",
@@ -10085,21 +10811,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "371639098bb2"
   },
   "diafano-pentimento-metro_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -10111,7 +10844,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Met Compiler",
@@ -10123,7 +10856,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Bring metrology and Growth Plan data into a validated master workbook, with controlled updates and clear conflict checks.",
@@ -10135,7 +10868,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -10147,7 +10880,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v8.0.2",
@@ -10159,7 +10892,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -10171,7 +10904,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2025-03-15",
@@ -10181,21 +10914,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "ef42da948d87"
   },
   "diafano-pentimento-plessey_spc_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -10207,7 +10947,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Metria SPC",
@@ -10219,7 +10959,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Compare process parameters across reactors and run types using aligned SPC charts.",
@@ -10231,7 +10971,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -10243,7 +10983,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -10255,7 +10995,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -10267,7 +11007,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-09-10",
@@ -10277,21 +11017,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "66f549f2480d"
   },
   "diafano-pentimento-aperture_spc_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -10303,7 +11050,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Aperture SPC",
@@ -10315,7 +11062,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Explore fab metrology by time, lot or run, with process limits tailored to the selected context.",
@@ -10327,7 +11074,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -10339,7 +11086,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -10351,7 +11098,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -10363,7 +11110,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-10-05",
@@ -10373,21 +11120,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "391363a64130"
   },
   "diafano-pentimento-datalens_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -10399,7 +11153,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Data Lens",
@@ -10411,7 +11165,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Explore engineering measurements through interactive charts, wafer maps, and comparisons, then share clear reports.",
@@ -10423,7 +11177,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -10435,7 +11189,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -10447,7 +11201,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -10459,7 +11213,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2026-09-28",
@@ -10469,21 +11223,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "72cdf5e66763"
   },
   "diafano-pentimento-sentry_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -10495,7 +11256,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "Telemetry",
@@ -10507,7 +11268,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Follow equipment signals over time, investigate changes, and support maintenance planning.",
@@ -10519,7 +11280,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -10531,7 +11292,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.2.6",
@@ -10543,7 +11304,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -10555,7 +11316,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-10-06",
@@ -10566,21 +11327,27 @@
         "top": false
       }
     ],
-    "motionVersion": "2b000711f55b"
+    "motionVersion": "44d02502733b"
   },
   "diafano-pentimento-manufacts_tab": {
     "width": 372,
     "height": 565,
     "motion": {
       "x": 19,
-      "y": 173,
+      "y": 167,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 326,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -10592,7 +11359,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "ManuFacts",
@@ -10604,7 +11371,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 51,
         "text": "Understand wafer progression, checkpoint yield, losses, and holds, then follow the evidence into each lot’s manufacturing history.",
@@ -10616,7 +11383,7 @@
       },
       {
         "x": 19,
-        "y": 292,
+        "y": 284,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -10628,7 +11395,7 @@
       },
       {
         "x": 70,
-        "y": 292,
+        "y": 284,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -10640,7 +11407,7 @@
       },
       {
         "x": 19,
-        "y": 311,
+        "y": 303,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -10652,7 +11419,7 @@
       },
       {
         "x": 72,
-        "y": 311,
+        "y": 303,
         "width": 281,
         "height": 17,
         "text": "2026-11-05",
@@ -10662,21 +11429,28 @@
         "align": "right",
         "top": false
       }
-    ]
+    ],
+    "motionVersion": "03d7f7c16764"
   },
   "diafano-pentimento-aix_recipe_tab": {
     "width": 372,
-    "height": 565,
+    "height": 548,
     "motion": {
       "x": 19,
-      "y": 156,
+      "y": 150,
       "width": 334,
       "height": 104
+    },
+    "preview": {
+      "x": 19,
+      "y": 309,
+      "width": 336,
+      "height": 227
     },
     "text": [
       {
         "x": 19,
-        "y": 15,
+        "y": 12,
         "width": 184,
         "height": 28,
         "text": "Expedition VI - Moonstone",
@@ -10688,7 +11462,7 @@
       },
       {
         "x": 91,
-        "y": 68,
+        "y": 64,
         "width": 262,
         "height": 22,
         "text": "AIX Recipe Analyzer",
@@ -10700,7 +11474,7 @@
       },
       {
         "x": 19,
-        "y": 115,
+        "y": 110,
         "width": 334,
         "height": 34,
         "text": "Check Aixtron recipes for reactor trip risks, see how long each layer may take, and spot changes between drafts.",
@@ -10712,7 +11486,7 @@
       },
       {
         "x": 19,
-        "y": 275,
+        "y": 267,
         "width": 43,
         "height": 17,
         "text": "Version",
@@ -10724,7 +11498,7 @@
       },
       {
         "x": 70,
-        "y": 275,
+        "y": 267,
         "width": 283,
         "height": 17,
         "text": "v1.0.0",
@@ -10736,7 +11510,7 @@
       },
       {
         "x": 19,
-        "y": 294,
+        "y": 286,
         "width": 45,
         "height": 17,
         "text": "Release",
@@ -10748,7 +11522,7 @@
       },
       {
         "x": 72,
-        "y": 294,
+        "y": 286,
         "width": 281,
         "height": 17,
         "text": "2026-12-19",
@@ -10759,6 +11533,6 @@
         "top": false
       }
     ],
-    "motionVersion": "7482b23f5a0b"
+    "motionVersion": "9421efd0a87f"
   }
 }

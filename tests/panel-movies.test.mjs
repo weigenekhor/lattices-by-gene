@@ -57,7 +57,7 @@ test('Hero keeps geometry, low-motion fallback, visibility cleanup and current a
  const source=await fs.readFile('native-shell.js','utf8');
  assert.match(source,/allowed:\(\)=>!reduced.matches&&!document.hidden/);
  assert.match(source,/motion\.webp\?v=\$\{panels\[key\]\.motionVersion\|\|'20261025-fluid-movies'\}/);
- assert.match(source,/movies.show\(key,\{left:`\$\{ref.motion.x\/372\*100\}%`/);
+ assert.match(source,/movies.show\(key,\{left:`\$\{ref.motion.x\/ref.width\*100\}%`,top:`\$\{ref.motion.y\/ref.height\*100\}%`/);
  assert.match(source,/if\(document.hidden\)\{closeDetails\(\);movies.clear\(\);\}/);
  assert.match(source,/reduced.addEventListener\('change',\(\)=>\{closeDetails\(\);movies.clear\(\);\}\)/);
  assert.doesNotMatch(source,/motionCache|warmMotion|motionReady/);

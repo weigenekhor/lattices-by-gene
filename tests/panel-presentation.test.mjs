@@ -52,7 +52,7 @@ test('Published hover styles receive content hashes and have explicit, opaque la
  const css=await fs.readFile('panel-details.css','utf8');
  assert.match(css,/\.module-details\{container-type:normal;background:#[a-f0-9]{6}\}/);
  assert.match(css,/\.native-panel\{position:absolute;inset:0;z-index:0/);
- assert.match(css,/\.native-panel-motion\{z-index:1\}/);
+ assert.match(css,/\.native-panel-motion\{z-index:1;clip-path:inset\(2px round 10px\)\}/);
  assert.match(css,/\.native-panel-text\{z-index:2\}/);
  const shell=await fs.readFile('native-shell.js','utf8');
  assert.doesNotMatch(shell,/details\.animate\(/,'The panel must not expose underlying content during an opacity animation');

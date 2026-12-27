@@ -3,401 +3,276 @@
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 399174,
-    "sha256": "52911649cd17980ded27766e3ce7a96920809f15f7fbdb68673536c4c890b8c1",
-    "baseline_phase_rmse": [
-      1.3845488594138162,
-      1.5463467193781453,
-      1.4752261681641552,
-      1.3777210994240634
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 389726,
+    "sha256": "6d924bc355b02e7de3e21b79ec27db0942dd6bd500b8f7bb81f066e4ae439548",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-altusanko_tab": {
-    "frames": 14,
+    "frames": 15,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 81540,
-    "sha256": "3232eca334ed7edde78294987433f399e6c190644855972b1ed24b3e0302b36a",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 28818,
+    "sha256": "af29dd95fcd58074c2348452102a2253b416d39c03f16348bea4fe806e7caced",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-wafercount_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 555074,
-    "sha256": "b683d51a5b94ebb4a88bd48b3715b7b233edd67eb03c86147e0193b33750d220",
-    "baseline_phase_rmse": [
-      1.4061439580776653,
-      1.5553550364781437,
-      1.6134523974620676,
-      1.6605178395982791
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 547778,
+    "sha256": "0087089f9994ace8c6cf25865b3738cedb2acb2fffe33ee842186d5bf6cbd045",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-topotracer_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 645078,
-    "sha256": "2acbf8a2c6f2b3dffe7fc3da16e90bf907155ef2761e8a16728e8473233fefc2",
-    "baseline_phase_rmse": [
-      1.337669384488239,
-      1.3833657663486172,
-      1.5197200962312076,
-      1.5054533192923658
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 636726,
+    "sha256": "7c404377ca077cc57303cf55595ea876d5d122a60350904964e061fe836c0288",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-xml_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 144356,
-    "sha256": "596853c02fa4c56af0cb4819e47bca4a2f25cf6b1ea300dbe9023c60d807a951",
-    "baseline_phase_rmse": [
-      1.3697918354209873,
-      1.4042527336154347,
-      1.3933764794872232,
-      1.4090520154825121
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 137830,
+    "sha256": "dca927ebb51bed603ba639b4e3b5bf272f495a7c0c2cb7b2a0150779ddf849da",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-path_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 172500,
-    "sha256": "67fa6146d1c4f3fee669df063086f81184cca9e157d24de17afd06d72dedaabe",
-    "baseline_phase_rmse": [
-      1.292653768627095,
-      1.316794125868465,
-      1.2933613723363884,
-      1.302757291417268
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 165952,
+    "sha256": "f2ea4097ea57cb6aff25bf257ea71e533c0b8759b1ad148bccf0dc2a4c358b98",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-metro_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 221986,
-    "sha256": "c8e2ea46dee2d0154b7afa4237f87095173a6cf1e7fdd4a9708ac9add6a6e9b7",
-    "baseline_phase_rmse": [
-      1.3379229099748116,
-      1.425220543835966,
-      1.4028432235489499,
-      1.3835907619221366
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 214580,
+    "sha256": "c85dc9724260da580f996d5d998ee23d67fedee6f341320aafabf956a46b7565",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-pyra_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 747920,
-    "sha256": "7628e2257368b519c4ea6920db4b188509000439880c6277378e9e5730020f97",
-    "baseline_phase_rmse": [
-      1.6019939633367788,
-      1.5775923570727728,
-      1.6709970205605538,
-      1.4997000890105832
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 734442,
+    "sha256": "486180e6f0e99131843206de97b85cc1988d22f65ecd49965ebdb2a6c9e0dbf9",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-dt_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 419158,
-    "sha256": "e39cdb70ddfc2ee723b679e655b2101952baadaf9d70c7ee5acfd6607a3a7030",
-    "baseline_phase_rmse": [
-      1.3201962013782569,
-      1.5124729718055105,
-      1.4861571930456319,
-      1.3751275798188483
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 409510,
+    "sha256": "c6fd9c2d02e4cf7b896764e1abf6e00ed11c85cc6fd31ddf51b5334a590ca42f",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-laytec_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 337498,
-    "sha256": "fb5d694d444a50192aa64434738e4c89057d7545761dcbed92bfb2bd04625e8b",
-    "baseline_phase_rmse": [
-      1.515440571234129,
-      1.6114069803253812,
-      1.5573978189194122,
-      1.4938415966608791
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 326142,
+    "sha256": "b8cea27db4db532017727a655b243212dd8b57cc1babb432afac50c64b1a27f3",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-xmlll_tab": {
     "frames": 1,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 17984,
-    "sha256": "4c16bf342f3aeda06ff9eeb34a94b924790bcd1031b1db495963c955d4c1a3d9",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 2756,
+    "sha256": "7f9cbdfe0177d5ce3b58e9dc8ea2b09bf21229828c3a125167cb0e344f5ff925",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-dnd_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 355140,
-    "sha256": "4bd347357ccf5cf71c57e5b0680d063aa86ad48a8e70953d70f85c7a0d2a6242",
-    "baseline_phase_rmse": [
-      1.2608187107572881,
-      1.4033862993259847,
-      1.3257268208510085,
-      1.3742192153184096
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 344642,
+    "sha256": "d02b1b7022ff4cb0c290c79f13fedacfe7354d95c965f47aaf7df2a4ad0806de",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-dnd2_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 383608,
-    "sha256": "6ae6455c3308d1ca100c473f432b99e07c55874e7bc0ff79447bf24fac0de048",
-    "baseline_phase_rmse": [
-      1.3348187911060514,
-      1.3714072025983215,
-      1.3806408048902696,
-      1.360300758684072
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 375420,
+    "sha256": "aebf1edf46922b73d4bc90f3ed8d12eeaea99f051217580b8dfcb6d979359f6d",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-ankohelper_tab": {
-    "frames": 7,
+    "frames": 8,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 47360,
-    "sha256": "0c8125eaa8bf16bd1118eebeea71e6e2e8f17ccf88bc249d274749b3400bcc1f",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 12856,
+    "sha256": "462b0a7e32c9f791deb522e5df48788d5251a589308a5e736708ecb67c6f55ca",
+    "baseline_phase_rmse": null
   },
   "imprimatura-legacy-sap_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 127262,
-    "sha256": "180f9f1c75034fed27b26b2e52f7546de22682bc60dd189805e042eea916b182",
-    "baseline_phase_rmse": [
-      1.3844169491296001,
-      1.4423464604032774,
-      1.3818216736339575,
-      1.394629781370057
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 120422,
+    "sha256": "43eecdcc887a4ebc3a96ece7928e96103a8c67edcde090c20ba4533f95f20d67",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-topotracer_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 645078,
-    "sha256": "2acbf8a2c6f2b3dffe7fc3da16e90bf907155ef2761e8a16728e8473233fefc2",
-    "baseline_phase_rmse": [
-      1.337669384488239,
-      1.3833657663486172,
-      1.5197200962312076,
-      1.5054533192923658
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 636726,
+    "sha256": "7c404377ca077cc57303cf55595ea876d5d122a60350904964e061fe836c0288",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-xml_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 144356,
-    "sha256": "596853c02fa4c56af0cb4819e47bca4a2f25cf6b1ea300dbe9023c60d807a951",
-    "baseline_phase_rmse": [
-      1.3697918354209873,
-      1.4042527336154347,
-      1.3933764794872232,
-      1.4090520154825121
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 137830,
+    "sha256": "dca927ebb51bed603ba639b4e3b5bf272f495a7c0c2cb7b2a0150779ddf849da",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-pyra_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 747920,
-    "sha256": "7628e2257368b519c4ea6920db4b188509000439880c6277378e9e5730020f97",
-    "baseline_phase_rmse": [
-      1.6017973993150088,
-      1.5775923570727728,
-      1.6711972885121478,
-      1.4997000890105832
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 734442,
+    "sha256": "486180e6f0e99131843206de97b85cc1988d22f65ecd49965ebdb2a6c9e0dbf9",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-dt_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 419158,
-    "sha256": "e39cdb70ddfc2ee723b679e655b2101952baadaf9d70c7ee5acfd6607a3a7030",
-    "baseline_phase_rmse": [
-      1.3201962013782569,
-      1.5124729718055105,
-      1.4861571930456319,
-      1.3751275798188483
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 409510,
+    "sha256": "c6fd9c2d02e4cf7b896764e1abf6e00ed11c85cc6fd31ddf51b5334a590ca42f",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-laytec_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 337498,
-    "sha256": "fb5d694d444a50192aa64434738e4c89057d7545761dcbed92bfb2bd04625e8b",
-    "baseline_phase_rmse": [
-      1.515440571234129,
-      1.6114069803253812,
-      1.5573978189194122,
-      1.4938415966608791
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 326142,
+    "sha256": "b8cea27db4db532017727a655b243212dd8b57cc1babb432afac50c64b1a27f3",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-xmlll_tab": {
     "frames": 1,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 17984,
-    "sha256": "4c16bf342f3aeda06ff9eeb34a94b924790bcd1031b1db495963c955d4c1a3d9",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 2756,
+    "sha256": "7f9cbdfe0177d5ce3b58e9dc8ea2b09bf21229828c3a125167cb0e344f5ff925",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-metro_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 221986,
-    "sha256": "c8e2ea46dee2d0154b7afa4237f87095173a6cf1e7fdd4a9708ac9add6a6e9b7",
-    "baseline_phase_rmse": [
-      1.3379229099748116,
-      1.425220543835966,
-      1.4028432235489499,
-      1.3835907619221366
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 214580,
+    "sha256": "c85dc9724260da580f996d5d998ee23d67fedee6f341320aafabf956a46b7565",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-plessey_spc_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 512964,
-    "sha256": "74a75f549feca80d2c8f60cdba6bab263acf1095e3f5b54213bd6d80d4f33d9d",
-    "baseline_phase_rmse": [
-      1.3082282263575418,
-      1.360177079496036,
-      1.3335153486811187,
-      1.3722092559699148
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 505270,
+    "sha256": "381fe3a7dfdce21a832a54cde375c1dd97810d958cb001878a039bb8837ce27e",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-aperture_spc_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 295786,
-    "sha256": "c1a16a0f67335d87f6b428f68a0c1436c1499877f8fbc7832af4172afa3a757e",
-    "baseline_phase_rmse": [
-      1.413217010248672,
-      1.4452657080795608,
-      1.4915682381168505,
-      1.4481977077197934
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 287204,
+    "sha256": "1b0172c8936cfacd46d7bcc2d523f19e7c081c69157d361a374b48ddc9fb00df",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-datalens_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 374678,
-    "sha256": "f92cd2a51ac8650ea7017f5e00b606834040f693025728d7905d21a21965a0db",
-    "baseline_phase_rmse": [
-      1.3602610767473517,
-      1.5330985502523355,
-      1.4083974276250824,
-      1.3801591791319052
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 368452,
+    "sha256": "8294170447a64c7e68d69fdfc1182f9cec4abeae367a49fb13c09eef9b6c37b9",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-sentry_tab": {
     "frames": 265,
@@ -406,409 +281,284 @@
     "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 688286,
-    "sha256": "fb8f5299e1487993bf501f1f3bed4d6991e36015e61ed62ed6ada73d2a0e8a96",
+    "bytes": 668390,
+    "sha256": "a84cf81db51d1871f1bd5b65b55259eaa869e5a0b438962f7ddfe3738411c656",
     "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-parser_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 355582,
-    "sha256": "54a5be7015a6f368c13b9f0e22008c3f6e368913d80bd60eea9fde244a96e747",
-    "baseline_phase_rmse": [
-      1.1155778667820477,
-      1.2937995167950649,
-      1.234083663486625,
-      1.2317756884796913
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 346334,
+    "sha256": "4dee90159018d650f7bb16ab5138dcd8d0a98dc6124b121515d976c6a8df3d22",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-altusanko_tab": {
-    "frames": 14,
+    "frames": 15,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 72642,
-    "sha256": "bb55618a7d8b7479ef8f241ef09497b0b78323ae331bd4516a7e9230511bad04",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 22196,
+    "sha256": "28c6d0f22a41b0d7909ac3a9e113b725887511d29cdbd19997d5077de9c24593",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-wafercount_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 500588,
-    "sha256": "29b0cc73ce79e1e6702f0de49070282b9ba353fde6379baa13e2b71cab8ed996",
-    "baseline_phase_rmse": [
-      1.2486404398185467,
-      1.4032946259541117,
-      1.4176978820120478,
-      1.5008052642352203
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 492228,
+    "sha256": "3a5514863edadedd43fb8ff9bb5badb709bb09eaf54e72f7a9248ed2a4d40d37",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-topotracer_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 632192,
-    "sha256": "0ac9ee2af46e1cdca03b924924abd0c5290da49825396b6528f6dbf093ba2b20",
-    "baseline_phase_rmse": [
-      1.2657254450448538,
-      1.3179304920585695,
-      1.4179675529538214,
-      1.4742147167141253
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 624660,
+    "sha256": "2d0b485feff7bd58e3d3fb2cc38b1b897367a1fa25ce3c2dcfff388422a17b0e",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-xml_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 138584,
-    "sha256": "25cf74f58f1d03db981b3dcf83ee6884d6e7ff82bba7e99df1d3dcf41833c406",
-    "baseline_phase_rmse": [
-      1.175668807178787,
-      1.2117046698958636,
-      1.1884239054196206,
-      1.1854633556916474
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 129232,
+    "sha256": "09c81bf18a1c45d1421cfe2400adc418e6488aee0ac3ab3ed7d40cffc464f3fc",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-path_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 156776,
-    "sha256": "b9dd63e7a730b2a767fc4bc21f46960079f8895de6b1827ef0e7381ca48873eb",
-    "baseline_phase_rmse": [
-      1.2067258946611252,
-      1.2356063274016778,
-      1.2341798873107133,
-      1.239339473327384
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 147486,
+    "sha256": "7d56f03300cd21a7e424f4abaf79efc7f41b13f5e1d3280f1045d6dad38090b0",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-metro_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 204606,
-    "sha256": "fe4ebfffd1d2bb14736cc06ac85263abad17c58a7685ba502f88ff5d5808d03d",
-    "baseline_phase_rmse": [
-      1.0925066549500224,
-      1.2042317762328776,
-      1.1537132389283262,
-      1.1535299759686846
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 196070,
+    "sha256": "39e27067bdc4c8725b0a02f6ca259e1519d3d2d18633923e3c3e3e793310c613",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-pyra_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 614046,
-    "sha256": "852d2dd523eb7027f03b9797b54ef94281aceee283424f240b4039e68c25c0dc",
-    "baseline_phase_rmse": [
-      1.2551110387069777,
-      1.496508921104136,
-      1.3407843493940095,
-      1.3482784116290132
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 602640,
+    "sha256": "e889d16225dccc2a051eb2695c99116f80965728102e77265f8c0f4c73b509a6",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-dt_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 363628,
-    "sha256": "5aaa790a9b26574f5ea38709eb890121fbac432f1db564d5d6f7becfae68c11f",
-    "baseline_phase_rmse": [
-      1.0951936169525196,
-      1.2706557127069924,
-      1.2472303493940333,
-      1.2054697786127944
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 355954,
+    "sha256": "e312415655f8b2bb434d01a39866e775bd75b7f7ca11a7909ceb603f3e7a2cc4",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-laytec_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 301464,
-    "sha256": "6c87103cde71f4e6050f86344ecf8b76ef56739f852cb420ea4a7f8ad29d3667",
-    "baseline_phase_rmse": [
-      1.33902589274163,
-      1.4323740039912745,
-      1.389377353137156,
-      1.3490181924225013
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 289032,
+    "sha256": "e0657a94b9657d71629cbde903f68f5fba451e250af47158ddf3974edf36293e",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-xmlll_tab": {
     "frames": 1,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 17424,
-    "sha256": "d4b22886d9c9589bc63545324578cadfdde5b41b36013247a9e20b19b706cbe0",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 2564,
+    "sha256": "fffae92adb9011f9addf2e3272407d58d3c70fc61463f909198ef522046409ec",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-dnd_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 321542,
-    "sha256": "53115b5802c35ee3dfb808f5f24e57c79e205bab6604c1a8ef679dc9c520e34e",
-    "baseline_phase_rmse": [
-      1.0897750944340034,
-      1.1814412153097638,
-      1.1714187561880456,
-      1.2029049996413421
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 313446,
+    "sha256": "3212e58686123ec653bc82ea3110c7d201ca3e2eee9037b14f6979c853d63764",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-dnd2_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 373488,
-    "sha256": "3198feaf28a98e12b30a0692b5c1f702df9fcd840d8b85e62d1de3270215514a",
-    "baseline_phase_rmse": [
-      1.1343795621475046,
-      1.2076298765831417,
-      1.2328196647407657,
-      1.1820441530581265
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 365134,
+    "sha256": "4db47f450f4941620e1f4b90b710e02cc143d1f8830011b3deffbc94546615d6",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-ankohelper_tab": {
     "frames": 9,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 44528,
-    "sha256": "769e512449e4affdea5849b5218dcead054b8aa45b815e86aa90484547052bd5",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 10748,
+    "sha256": "7db550bc1f547bfa74d4679065c1cd70c58c8756581b91f5ef1e5e07fb8fb90f",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-legacy-sap_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 113072,
-    "sha256": "296d8667721ebb6859e6bdd6b0f5b3344c7f152aaf2ffcf4314a97d8286d1a4b",
-    "baseline_phase_rmse": [
-      1.1111522340322415,
-      1.1445778124877508,
-      1.2194955068491404,
-      1.123305796053033
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 102614,
+    "sha256": "2e0900e2727851f5ad6648a70993490974166522fd3499baa4b63d877b7b95fe",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-topotracer_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 632192,
-    "sha256": "0ac9ee2af46e1cdca03b924924abd0c5290da49825396b6528f6dbf093ba2b20",
-    "baseline_phase_rmse": [
-      1.2657254450448538,
-      1.3179304920585695,
-      1.4179675529538214,
-      1.4742147167141253
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 624660,
+    "sha256": "2d0b485feff7bd58e3d3fb2cc38b1b897367a1fa25ce3c2dcfff388422a17b0e",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-xml_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 138584,
-    "sha256": "25cf74f58f1d03db981b3dcf83ee6884d6e7ff82bba7e99df1d3dcf41833c406",
-    "baseline_phase_rmse": [
-      1.175668807178787,
-      1.2117046698958636,
-      1.1884239054196206,
-      1.1854633556916474
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 129232,
+    "sha256": "09c81bf18a1c45d1421cfe2400adc418e6488aee0ac3ab3ed7d40cffc464f3fc",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-pyra_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 614046,
-    "sha256": "852d2dd523eb7027f03b9797b54ef94281aceee283424f240b4039e68c25c0dc",
-    "baseline_phase_rmse": [
-      1.2551110387069777,
-      1.496508921104136,
-      1.3407843493940095,
-      1.3482784116290132
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 602640,
+    "sha256": "e889d16225dccc2a051eb2695c99116f80965728102e77265f8c0f4c73b509a6",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-dt_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 363628,
-    "sha256": "5aaa790a9b26574f5ea38709eb890121fbac432f1db564d5d6f7becfae68c11f",
-    "baseline_phase_rmse": [
-      1.0951936169525196,
-      1.2706557127069924,
-      1.2472303493940333,
-      1.2054697786127944
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 355954,
+    "sha256": "e312415655f8b2bb434d01a39866e775bd75b7f7ca11a7909ceb603f3e7a2cc4",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-laytec_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 301464,
-    "sha256": "6c87103cde71f4e6050f86344ecf8b76ef56739f852cb420ea4a7f8ad29d3667",
-    "baseline_phase_rmse": [
-      1.33902589274163,
-      1.4323740039912745,
-      1.389377353137156,
-      1.3490181924225013
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 289032,
+    "sha256": "e0657a94b9657d71629cbde903f68f5fba451e250af47158ddf3974edf36293e",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-xmlll_tab": {
     "frames": 1,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 17424,
-    "sha256": "d4b22886d9c9589bc63545324578cadfdde5b41b36013247a9e20b19b706cbe0",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 2564,
+    "sha256": "fffae92adb9011f9addf2e3272407d58d3c70fc61463f909198ef522046409ec",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-metro_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 204606,
-    "sha256": "fe4ebfffd1d2bb14736cc06ac85263abad17c58a7685ba502f88ff5d5808d03d",
-    "baseline_phase_rmse": [
-      1.0925066549500224,
-      1.2042317762328776,
-      1.1537132389283262,
-      1.1535299759686846
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 196070,
+    "sha256": "39e27067bdc4c8725b0a02f6ca259e1519d3d2d18633923e3c3e3e793310c613",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-plessey_spc_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 460622,
-    "sha256": "19b2f5272a094711e5abc598f42de2111e81fbee89b127f91c49efc0f90f758a",
-    "baseline_phase_rmse": [
-      1.1828977887879764,
-      1.2956644910621558,
-      1.2497574327058065,
-      1.2154268477661843
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 451132,
+    "sha256": "b0677e9c5e966ef2bdc107a9261f4b9e465725f47a2449bca71e8f498326fb08",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-aperture_spc_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 276456,
-    "sha256": "dd38c771617e08b1f609e07c6b6814660d46d23edaab76c0130a5c0b22d8953d",
-    "baseline_phase_rmse": [
-      1.2454365975961872,
-      1.3085232080292557,
-      1.284472549994925,
-      1.276303738203051
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 266498,
+    "sha256": "f0d36100b6b1983ef19efacd93a37be77b3a08fd900063ccde3479ac66b7d7d5",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-datalens_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 319672,
-    "sha256": "1f1b78b3e4bb88e4f78de779c7069138b79a7ef43249e6e2b17d314e5859bc20",
-    "baseline_phase_rmse": [
-      1.203339446437826,
-      1.3377326022360427,
-      1.2053488718249854,
-      1.2360802285973387
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 311982,
+    "sha256": "de4a184f69a6e68bf209d6bc765e93601b20c7d0cfddb1951569057f56f69c95",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-sentry_tab": {
     "frames": 265,
@@ -817,409 +567,284 @@
     "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 636358,
-    "sha256": "9dc7e8da23c70cc420189edcd4496cf785523e45dc2f7e715831aa549255057b",
+    "bytes": 613216,
+    "sha256": "5d8164d645ad44d46766d6f43ccf30a7dec47d5c21a62f6774609ee9a767c9a1",
     "baseline_phase_rmse": null
   },
   "pentimento-legacy-parser_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 376306,
-    "sha256": "6b43e5a4e55491ba91ab4e851ba45e676a13b973cb6ade38e371902e21da33bd",
-    "baseline_phase_rmse": [
-      1.3169860930548438,
-      1.4155964987044058,
-      1.4636438616921756,
-      1.4145691219937622
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 362052,
+    "sha256": "0e744edce99db05e316f83d2fb5f4c4e845e79fc3c28e436eb2eca356345e4ed",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-altusanko_tab": {
     "frames": 14,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 71420,
-    "sha256": "be57aa622e43e2a1008f94417c6103e66d3890865a7f788dc069aa483699f4dd",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 18280,
+    "sha256": "bed00aff1da6601d787fc8c9f3c57c9fc2060469380e96f9b134e794954623f2",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-wafercount_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 520400,
-    "sha256": "73b6d2ac69f257f3f2c2a2001402f8b520d986c88392dd66beaadbd97c6a9e45",
-    "baseline_phase_rmse": [
-      1.3396485657046988,
-      1.4777170664850896,
-      1.5155907575303358,
-      1.5203042676430685
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 508784,
+    "sha256": "466619d4844c8acf7bac4bcaba623154c9928b3754348886d10dcaffc274b459",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-topotracer_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 674088,
-    "sha256": "c24c4012378a8b0979af77a051e005c6019dec8680758076d9b5ee4d886f0d13",
-    "baseline_phase_rmse": [
-      1.4287838056503883,
-      1.4637372869978296,
-      1.5926467616495839,
-      1.6250160550884585
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 664216,
+    "sha256": "169f217a506028f92d4c38a151b1b6b8c301435e2be52eb8538ae0f4f36ee325",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-xml_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 145394,
-    "sha256": "3864619d9dfdc5b0d010ea76643fc295a8aeaccfc9441b194824cb4978ab1acd",
-    "baseline_phase_rmse": [
-      1.3370242581500238,
-      1.352598626812715,
-      1.3750124313746486,
-      1.3505158567103768
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 136146,
+    "sha256": "ff0eb72dee06982eaecb0515aa5d70b4df717b71940fd7c86fdd4e4d99e8fe89",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-path_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 169382,
-    "sha256": "af5bc376c1a660f5cc4d3a51020e1d997d6e757c43c6ba88d690c0696888d985",
-    "baseline_phase_rmse": [
-      1.3213160244198816,
-      1.3617860146938479,
-      1.3504099350735237,
-      1.3565178333502086
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 157020,
+    "sha256": "1de868f62330010bc3cdd3bdb6dc28355e4a99f8901dbb4014730fcc5a59ede7",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-metro_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 218366,
-    "sha256": "5ed94f1cfbd1b84e0f0d257311b9ba4490c80dc4ca4bcf740f1b6967d2f80c5f",
-    "baseline_phase_rmse": [
-      1.247192840572504,
-      1.369652592355017,
-      1.3795013157385414,
-      1.3222423623124808
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 207130,
+    "sha256": "fcb2aa697087a63c416ac322e41be91856d71cecab0419ce5f4689c83f40679d",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-pyra_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 656314,
-    "sha256": "63ad86816cc9107cc2741b80b35bdbc93be316786a03647306af1e55702a6956",
-    "baseline_phase_rmse": [
-      1.4867987239862588,
-      1.733371680769635,
-      1.6709049538525056,
-      1.4734553672027686
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 643658,
+    "sha256": "d10985239aab9c12a2c375d1b55f0d291a89f3267fd02764fca46d7810e2ab6f",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-dt_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 392642,
-    "sha256": "089aecc985d0614f4a049dbfa9625a84ae52de9398428f601e8b09406a68f6b4",
-    "baseline_phase_rmse": [
-      1.3385749962170466,
-      1.4443341839858046,
-      1.4752109222362795,
-      1.4041335665321757
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 378940,
+    "sha256": "57f47117efeb65ddb9451d75921341e96e36d6239bd669085e78ca79708be0dd",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-laytec_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 320954,
-    "sha256": "265ee408402a9e0fbeaa95ce0ad10d83af871c8d56027994f57c4c97be64d7af",
-    "baseline_phase_rmse": [
-      1.5106332769015645,
-      1.5724653425655473,
-      1.4922140745588004,
-      1.4830339450511958
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 305910,
+    "sha256": "da0a87b476e0cb75ac5490c85dc989cd349d3c4583635cc434cb0630cfe6b131",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-xmlll_tab": {
     "frames": 1,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 17988,
-    "sha256": "2a3e976328fe49f168ef9abf1cb55b12235f0bf7e59c1688171126d52997de7f",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 2908,
+    "sha256": "77ccd38a4cc9508843398155923ee828accc506b43055935a9108c4bc8a0a241",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-dnd_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 343512,
-    "sha256": "04a6a281c1cf11aa917800c16cbe86294ea32a6e2293742b98b048380b3e9f0a",
-    "baseline_phase_rmse": [
-      1.2947281706261702,
-      1.3638482758045398,
-      1.3305916262650566,
-      1.4051500060894144
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 331438,
+    "sha256": "a1ce42fffa0782a901dec0b1118b811141a54dc588b3e5549b9b720903a609f6",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-dnd2_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 396492,
-    "sha256": "bbe6ebcc0b616ce7acf8bdc7a5a09048c4b1abc66273774046715678b28914ac",
-    "baseline_phase_rmse": [
-      1.3669378082678234,
-      1.3860477251134,
-      1.4441566530358125,
-      1.3434475185246129
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 383288,
+    "sha256": "2d07e73719b518c787747a4270bd1bb5b841abf79595c8640b9e2b1f475fa0cc",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-ankohelper_tab": {
-    "frames": 7,
+    "frames": 8,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 44502,
-    "sha256": "617419bf443948612b63650b6f2ea11665ba3b3ca4f7f12aaeaf0b9442febc8a",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 11258,
+    "sha256": "922d0b79a8f7c4b8f5574a20cbec4c814cc66838cb7534350c4b84b4980dd9ed",
+    "baseline_phase_rmse": null
   },
   "pentimento-legacy-sap_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 123780,
-    "sha256": "12e2cfbf1825670275aaf2de6583224194e8f1576dda526ec13626de83cc2769",
-    "baseline_phase_rmse": [
-      1.4039182713220237,
-      1.423490552866261,
-      1.4427936096098108,
-      1.3795397921049328
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 110608,
+    "sha256": "72fd00927017fc771286c11aaa890646dc1d05b19450f1981eebecd922102a5d",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-topotracer_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 674088,
-    "sha256": "c24c4012378a8b0979af77a051e005c6019dec8680758076d9b5ee4d886f0d13",
-    "baseline_phase_rmse": [
-      1.4287838056503883,
-      1.4637372869978296,
-      1.5926467616495839,
-      1.6250160550884585
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 664216,
+    "sha256": "169f217a506028f92d4c38a151b1b6b8c301435e2be52eb8538ae0f4f36ee325",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-xml_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 145394,
-    "sha256": "3864619d9dfdc5b0d010ea76643fc295a8aeaccfc9441b194824cb4978ab1acd",
-    "baseline_phase_rmse": [
-      1.3370242581500238,
-      1.352598626812715,
-      1.3750124313746486,
-      1.3505158567103768
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 136146,
+    "sha256": "ff0eb72dee06982eaecb0515aa5d70b4df717b71940fd7c86fdd4e4d99e8fe89",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-pyra_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 656314,
-    "sha256": "63ad86816cc9107cc2741b80b35bdbc93be316786a03647306af1e55702a6956",
-    "baseline_phase_rmse": [
-      1.4867987239862588,
-      1.733371680769635,
-      1.6709049538525056,
-      1.4734553672027686
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 643658,
+    "sha256": "d10985239aab9c12a2c375d1b55f0d291a89f3267fd02764fca46d7810e2ab6f",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-dt_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 392642,
-    "sha256": "089aecc985d0614f4a049dbfa9625a84ae52de9398428f601e8b09406a68f6b4",
-    "baseline_phase_rmse": [
-      1.3385749962170466,
-      1.4443341839858046,
-      1.4752109222362795,
-      1.4041335665321757
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 378940,
+    "sha256": "57f47117efeb65ddb9451d75921341e96e36d6239bd669085e78ca79708be0dd",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-laytec_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 320954,
-    "sha256": "265ee408402a9e0fbeaa95ce0ad10d83af871c8d56027994f57c4c97be64d7af",
-    "baseline_phase_rmse": [
-      1.5106332769015645,
-      1.5724653425655473,
-      1.4922140745588004,
-      1.4830339450511958
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 305910,
+    "sha256": "da0a87b476e0cb75ac5490c85dc989cd349d3c4583635cc434cb0630cfe6b131",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-xmlll_tab": {
     "frames": 1,
     "duration_ms": 1792,
-    "frame_ms": null,
+    "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 17988,
-    "sha256": "2a3e976328fe49f168ef9abf1cb55b12235f0bf7e59c1688171126d52997de7f",
-    "baseline_phase_rmse": [
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ],
-    "preserved_discrete_or_static": true
+    "bytes": 2908,
+    "sha256": "77ccd38a4cc9508843398155923ee828accc506b43055935a9108c4bc8a0a241",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-metro_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 218366,
-    "sha256": "5ed94f1cfbd1b84e0f0d257311b9ba4490c80dc4ca4bcf740f1b6967d2f80c5f",
-    "baseline_phase_rmse": [
-      1.247192840572504,
-      1.369652592355017,
-      1.3795013157385414,
-      1.3222423623124808
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 207130,
+    "sha256": "fcb2aa697087a63c416ac322e41be91856d71cecab0419ce5f4689c83f40679d",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-plessey_spc_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 491836,
-    "sha256": "d7b7c64bce32dfbbe549b77d567fce7e9a016e0c972e0f9c54424b8b20387351",
-    "baseline_phase_rmse": [
-      1.2885054188097793,
-      1.4229658979341548,
-      1.4087269947506829,
-      1.4351236039978326
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 480100,
+    "sha256": "277039501adac5fc717385ef5bcf012c8e93c4b7049c4d55a100c1cc27a030c2",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-aperture_spc_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 289812,
-    "sha256": "3fc0823ee00dd018d9b2ff6f42639e33b973b80c5561bd357a6a0d62a08cdd03",
-    "baseline_phase_rmse": [
-      1.462450935568502,
-      1.4201946602842703,
-      1.4788277200574507,
-      1.4384284446882487
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 276612,
+    "sha256": "625055b8b31c1db52642d8f217b56c5d9757a9c5b4f6e713338035e61b24374c",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-datalens_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 330694,
-    "sha256": "e75baeb0d9f75f6159f80213d8927cd70e43004c4fe8ffaa497306a05b6fd8c3",
-    "baseline_phase_rmse": [
-      1.3678516659295268,
-      1.4783482635049832,
-      1.386095106467515,
-      1.3706073054131054
-    ],
-    "preserved_discrete_or_static": false
+    "bytes": 321220,
+    "sha256": "6d1cdbebf2d9270ab508621a4565b7ada8022cca676d3ab8f7b540c6e0809b0b",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-sentry_tab": {
     "frames": 265,
@@ -1228,42 +853,42 @@
     "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 682502,
-    "sha256": "b0f37b3e119aea2403cfc9a1ed0c7cfe3e3c04bad7078a4a62904cfa49b0031b",
+    "bytes": 652352,
+    "sha256": "114abf1372f207ecb5b72f7f2ccc2467593dd1d3d2e5f4b54f9dde16690c3db1",
     "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-manufacts_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 1288778,
-    "sha256": "5fa34a0e04e122338de08abd58e87a8432031354aaa3d073baf95531082bb08c",
-    "baseline_phase_rmse": null,
-    "preserved_discrete_or_static": false
+    "bytes": 749092,
+    "sha256": "60be217d793e42d4cc58a243ca6e0caf8b42929595fd48316da5e865871d7b7d",
+    "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-manufacts_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 1295708,
-    "sha256": "6acd281ef84ed4da410a9c87d1978bff120e0a3b0b6b2febe0281c3f3bbcb789",
-    "baseline_phase_rmse": null,
-    "preserved_discrete_or_static": false
+    "bytes": 724172,
+    "sha256": "3ad677ff6e73f9a2eb5114118cf7bbf5d2eabfbef10f9aacae3532edc3e139df",
+    "baseline_phase_rmse": null
   },
   "pentimento-pentimento-manufacts_tab": {
     "frames": 112,
     "duration_ms": 1792,
     "frame_ms": 16,
+    "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 1274656,
-    "sha256": "93e5713c8b5988f320e082cad7dd2899fd9e89aebe87a8bd71c43b38533b7ed9",
-    "baseline_phase_rmse": null,
-    "preserved_discrete_or_static": false
+    "bytes": 705352,
+    "sha256": "f550d1571d5b93984c372328741d0ca27c98ca80e19fff52a247a59dbd11413a",
+    "baseline_phase_rmse": null
   },
   "imprimatura-pentimento-aix_recipe_tab": {
     "frames": 109,
@@ -1272,8 +897,8 @@
     "native_appearance": "original",
     "width": 668,
     "height": 208,
-    "bytes": 147330,
-    "sha256": "7205f800d4ebc99485b302d9336b5197e418590c257417171d0d27e726d5adf0",
+    "bytes": 140370,
+    "sha256": "84e6e2586085ab406b863c9025663816774febd6b1e739f5a5c78378aba205a9",
     "baseline_phase_rmse": null
   },
   "tenebrismo-pentimento-aix_recipe_tab": {
@@ -1283,8 +908,8 @@
     "native_appearance": "void",
     "width": 668,
     "height": 208,
-    "bytes": 136670,
-    "sha256": "322d5938251dfdbe40585cc856787524f47bc774e55e1a70e1985ce5aeb1dea9",
+    "bytes": 129444,
+    "sha256": "808b3db8f221b6a126a0d8504bc59755e77d84858e18a0a5928a7c5e150c3f35",
     "baseline_phase_rmse": null
   },
   "pentimento-pentimento-aix_recipe_tab": {
@@ -1294,8 +919,8 @@
     "native_appearance": "pentimento",
     "width": 668,
     "height": 208,
-    "bytes": 147894,
-    "sha256": "be0059f355c3117ffd6cfd6d32ea21171f7c018ab8f4430f042d0ac5a6c6ce90",
+    "bytes": 137832,
+    "sha256": "a7f11d787199d4599772bb9f00114b4d62da7e668eaf5d1c5d4eca581e3b953f",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-parser_tab": {
@@ -1305,8 +930,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 980644,
-    "sha256": "774b82fb3c4c174bfcc87b577ff461e59092e8c4e36be92b846f4d539d99f4cc",
+    "bytes": 415686,
+    "sha256": "7b0f3d17d095ed52b163b295f337fcbe977fdfde285c9ec566099cb0ca1a762f",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-altusanko_tab": {
@@ -1316,8 +941,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 92256,
-    "sha256": "9435d7082e747ce4d088e9aec1410076f87a65e1ce771bda9cc386a00b113cfe",
+    "bytes": 23640,
+    "sha256": "81c1e75270f99b98b793856fbfc88f7abe73e90af427def3262ebcd00e685cd3",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-wafercount_tab": {
@@ -1327,8 +952,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 1189220,
-    "sha256": "f05d4aa96d78a2ce13229b0b0cd650c53885ac61f47ed86248b20c802cba7b23",
+    "bytes": 555044,
+    "sha256": "acc813e6320744beaa09c0e73774c8d0dbfa7c476bba5f9a6571e1c11404f927",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-topotracer_tab": {
@@ -1338,8 +963,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 1560332,
-    "sha256": "257456c7c77cff0483569b40dd9fef5dd7e9b4f71e87a430edac32711cda6201",
+    "bytes": 905340,
+    "sha256": "c91b9a8afb576928bd688a6b84014f833eb5c24ff3cfd7ee792a714e92fc7ac6",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-xml_tab": {
@@ -1349,8 +974,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 508578,
-    "sha256": "7fd0136424a672ceb4f1faf31cbbef201b049a18536b0c763d59c192fa6227c0",
+    "bytes": 141940,
+    "sha256": "be164dc48ad6b3f5fab23d30f33f1ea56cbedf4da8f4143d9d7b8e1563c38544",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-path_tab": {
@@ -1360,8 +985,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 178458,
-    "sha256": "3c356b331d7777616cfcab9b850d61db1d07c3821ba825f7e94cc1e99e16de94",
+    "bytes": 170004,
+    "sha256": "e10aebeef296f9dadb57207d235b489704c6a6a68219afa10431adf905936a48",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-metro_tab": {
@@ -1371,8 +996,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 655990,
-    "sha256": "cf9215eab1a116286cf314fddf22799ef37cdda92c075f7710136a1dbc32652d",
+    "bytes": 234714,
+    "sha256": "ef42da948d875de2efd49ba5b9cb1fcbd029d19355fc4b0999b90ad699bc1116",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-pyra_tab": {
@@ -1382,8 +1007,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 1334988,
-    "sha256": "81fb6a815deb9af2a2aac8d6ce361e4cd22d14140240dd1d8a79e912f9caa50e",
+    "bytes": 729462,
+    "sha256": "f491f935e56b39748dc9391e6357f36c7ae2cc18c693639bcc6cd9c7b8993923",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-dt_tab": {
@@ -1393,8 +1018,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 950632,
-    "sha256": "be7e5b40ef9e058a2b38c5c775dc6a016b3570a4ddebd34186215aee660db699",
+    "bytes": 408952,
+    "sha256": "08adb9195dd560011c10c0d300ad729b76b809da7de989b657959511d3d61646",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-laytec_tab": {
@@ -1404,8 +1029,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 841538,
-    "sha256": "c682db835c94d3a36b363c505fc50737031ece6a2143e8eb912f6bd02b44e899",
+    "bytes": 313006,
+    "sha256": "25924ceea08c0ff18a5d7ee6c660fb4d494973c0313fe3a57f428eb9bbfe8eb7",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-xmlll_tab": {
@@ -1415,8 +1040,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 17860,
-    "sha256": "f7cc60ec702ed18c961dc78e4515a4117074bb5b1ef2ff7f686d97739b44142e",
+    "bytes": 2820,
+    "sha256": "371639098bb22ce33f56bbeb24c6a0e30dc2844a6dc5b3b3cc5da71ee22c64a1",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-dnd_tab": {
@@ -1426,8 +1051,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 375518,
-    "sha256": "e47e6b9463bca76566c9ac057bc742f64c5c0b56302a264a4a8f9aa50e8517ff",
+    "bytes": 367816,
+    "sha256": "d7326b454915b63bdea958ed2cecd2751b1db8481ec102b7c342022db4abd489",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-dnd2_tab": {
@@ -1437,8 +1062,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 1013904,
-    "sha256": "4799a88ceffe87333980eb40e41d822610340ae7903bd46bfc750f00de54a5d5",
+    "bytes": 389846,
+    "sha256": "bdefc9edcbb489e4015a22d58c2ae02db073dd4b551908ef2e372deb7f80c7cc",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-ankohelper_tab": {
@@ -1448,8 +1073,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 71686,
-    "sha256": "777104204e244fd1d422809ff433b48a33d362ba5316f38f10b23705faaed2c3",
+    "bytes": 19502,
+    "sha256": "c24f4432ac4a4684ad6778ab3a8659f3fd348fba1ee461d7c2d6654f81701e40",
     "baseline_phase_rmse": null
   },
   "diafano-legacy-sap_tab": {
@@ -1459,8 +1084,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 487738,
-    "sha256": "e9b017015d3afaa0d4b61649a30806c2d96cb855ac228e0833650bf27f402eca",
+    "bytes": 121398,
+    "sha256": "2e0e38bc6394d5b14ef6e2cda01bcb85215bb61b00df70ab28eb8a6b5c453fdb",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-topotracer_tab": {
@@ -1470,8 +1095,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 1560332,
-    "sha256": "257456c7c77cff0483569b40dd9fef5dd7e9b4f71e87a430edac32711cda6201",
+    "bytes": 905340,
+    "sha256": "c91b9a8afb576928bd688a6b84014f833eb5c24ff3cfd7ee792a714e92fc7ac6",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-xml_tab": {
@@ -1481,8 +1106,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 508578,
-    "sha256": "7fd0136424a672ceb4f1faf31cbbef201b049a18536b0c763d59c192fa6227c0",
+    "bytes": 141940,
+    "sha256": "be164dc48ad6b3f5fab23d30f33f1ea56cbedf4da8f4143d9d7b8e1563c38544",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-pyra_tab": {
@@ -1492,8 +1117,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 1334990,
-    "sha256": "4f1c252361ea3e169d69ce15a174f1d17a7f539de4428abdd75af181cd45a2a7",
+    "bytes": 729462,
+    "sha256": "f491f935e56b39748dc9391e6357f36c7ae2cc18c693639bcc6cd9c7b8993923",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-dt_tab": {
@@ -1503,8 +1128,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 950632,
-    "sha256": "be7e5b40ef9e058a2b38c5c775dc6a016b3570a4ddebd34186215aee660db699",
+    "bytes": 408952,
+    "sha256": "08adb9195dd560011c10c0d300ad729b76b809da7de989b657959511d3d61646",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-laytec_tab": {
@@ -1514,8 +1139,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 841538,
-    "sha256": "c682db835c94d3a36b363c505fc50737031ece6a2143e8eb912f6bd02b44e899",
+    "bytes": 313006,
+    "sha256": "25924ceea08c0ff18a5d7ee6c660fb4d494973c0313fe3a57f428eb9bbfe8eb7",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-xmlll_tab": {
@@ -1525,8 +1150,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 17860,
-    "sha256": "f7cc60ec702ed18c961dc78e4515a4117074bb5b1ef2ff7f686d97739b44142e",
+    "bytes": 2820,
+    "sha256": "371639098bb22ce33f56bbeb24c6a0e30dc2844a6dc5b3b3cc5da71ee22c64a1",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-metro_tab": {
@@ -1536,8 +1161,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 655990,
-    "sha256": "cf9215eab1a116286cf314fddf22799ef37cdda92c075f7710136a1dbc32652d",
+    "bytes": 234714,
+    "sha256": "ef42da948d875de2efd49ba5b9cb1fcbd029d19355fc4b0999b90ad699bc1116",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-plessey_spc_tab": {
@@ -1547,8 +1172,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 1050428,
-    "sha256": "7b20cb4f67d0317fa8e37bac77c083137ace353b60fd294be05a46d780a33d3c",
+    "bytes": 518248,
+    "sha256": "66f549f2480df382c906d3c70b56c49c68d6cd992f8494220e57bfa7410ccdf4",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-aperture_spc_tab": {
@@ -1558,8 +1183,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 825360,
-    "sha256": "408fb48e75ba30f1f39ed55d7391f0b4716f5c4c3c9272ee65fadbf7ef2203b0",
+    "bytes": 313694,
+    "sha256": "391363a64130eb6ed14cd947959016064ca5919a296fced7023b476888b2b11f",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-datalens_tab": {
@@ -1569,8 +1194,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 864146,
-    "sha256": "4d7c07ad637340da73f73a292a4487a45b83d9e928db345ae35d14888e8a6e03",
+    "bytes": 361900,
+    "sha256": "72cdf5e667637608af6a2b466bbe2eb69f6afc39fc10df251fd3ecaef27aa46e",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-sentry_tab": {
@@ -1580,8 +1205,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 899566,
-    "sha256": "2b000711f55b70553b61bf00fb225d7b612a18bbee338c93c64809c62d79ce1e",
+    "bytes": 880060,
+    "sha256": "44d02502733b2db9dc5400a7ec71edade4dda164a8612ffd0567aa6eb7ad3f61",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-manufacts_tab": {
@@ -1591,8 +1216,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 1433754,
-    "sha256": "027133fdadeb0eb5e41928fe38b820c13b9015c8ec0a015f1d84ae2f09f0bbbb",
+    "bytes": 795110,
+    "sha256": "03d7f7c167641a88b7d52b681618406189b300eb0c6af4f0dd210bdfa513474a",
     "baseline_phase_rmse": null
   },
   "diafano-pentimento-aix_recipe_tab": {
@@ -1602,8 +1227,8 @@
     "native_appearance": "diafano",
     "width": 668,
     "height": 208,
-    "bytes": 159068,
-    "sha256": "7482b23f5a0b13bba64e6b4210dd7bb719d573cc7000c85db6af279ec05e19ec",
+    "bytes": 152566,
+    "sha256": "9421efd0a87f45d6f69580572fdca305b28e806ccac5d9dd594b89a9cefc90c0",
     "baseline_phase_rmse": null
   }
 }

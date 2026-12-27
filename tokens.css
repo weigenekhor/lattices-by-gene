@@ -20,8 +20,8 @@
 .app-shell[data-theme="diafano"] {
  color-scheme:light;
  --title:var(--chrome);--heading:var(--text);
- --nav:var(--navigation);--nav-active:var(--selected-fill);
- --nav-current-ink:var(--selected-ink);--divider:var(--edge);
+ --nav:var(--navigation);--nav-active:#c0d0dc;--nav-stripe:var(--accent);
+ --nav-current-ink:var(--text);--divider:var(--edge);
  --control:var(--raised);--control-hover:var(--hover);--control-border:var(--border);
  --switch-top:#fdfefe;--switch-bottom:var(--surface);--switch-hover:var(--hover);
  --chip:#dce5eb;--chip-text:var(--text);--chip-edge:#9caab5;--chip-hover:#cbdce7;
@@ -56,7 +56,7 @@
  --focus:#b9a2c8; --chip:#563e68; --chip-text:#f4ecf8; --divider:#72647b;
  --card-top:#1b181f; --card-mid:#111116; --card-bottom:#0d0e12; --card-edge:#35313b;
  --card-text:#ece7e1; --geometry:#3c333e; --geometry-edge:#62566a;
- --nav:#17161c; --nav-active:#29232e; --wafer-filter:grayscale(.45) sepia(.08) hue-rotate(205deg);
+ --nav:#17161c; --nav-active:#2c252e; --wafer-filter:grayscale(.45) sepia(.08) hue-rotate(205deg);
  --font:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
  --ease:cubic-bezier(.22,.61,.36,1); --quick:150ms; --change:250ms; --gallery:420ms;
  --gutter:clamp(22px,5vw,100px);
@@ -70,7 +70,7 @@
  --focus:#a6c2b7; --chip:#2f544a; --chip-text:#e6f0eb; --divider:#56736a;
  --card-top:#151d1e; --card-mid:#111819; --card-bottom:#0e1415; --card-edge:#28332f;
  --card-text:#d4c6a8; --geometry:#333d48; --geometry-edge:#5b657c;
- --nav:#1b2024; --nav-active:#2a3834; --wafer-filter:none;
+ --nav:#1b2024; --nav-active:#22302e;--nav-stripe:#a6bdb4; --wafer-filter:none;
 }
 .app-shell[data-theme="pentimento"]{--zone-inner:#c1af96;--zone-outer:#ADA3BC}
 .app-shell[data-theme="imprimatura"]{--zone-inner:#A8BCCE;--zone-outer:#C7AD8D}
