@@ -1,8 +1,15 @@
 """Render current desktop panels and glyphs without opening processing apps."""
-import os,sys,json
+import argparse,os,sys,json
 from pathlib import Path
 os.environ['QT_QPA_PLATFORM']='offscreen';sys.dont_write_bytecode=True
-site=Path.cwd();source=Path(sys.argv[1]).resolve();sys.path.insert(0,str(source));os.chdir(source)
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('source', type=Path)
+parser.add_argument('--panels-only', action='store_true')
+parser.add_argument('--app', action='append', default=[], help='Export only this app ID; repeat to select several.')
+args=parser.parse_args()
+if args.app and not args.panels_only:
+    parser.error('--app requires --panels-only')
+site=Path.cwd();source=args.source.resolve();sys.path.insert(0,str(source));os.chdir(source)
 # Use the lightweight package initializer so grouped source paths are registered.
 import application_code
 from PySide6.QtCore import Qt,QPoint,QSize
@@ -29,18 +36,30 @@ motion_file=site/'content/panel-motion-manifest.json'
 motion_manifest=json.loads(motion_file.read_text(encoding='utf-8')) if motion_file.exists() else {}
 previous_refs=json.loads(reference_file.read_text(encoding='utf-8')) if reference_file.exists() else {}
 only=os.environ.get('LATTICES_EXPORT_THEME')
-panels_only='--panels-only' in sys.argv[2:]
-refs=previous_refs.copy() if only else {}
+panels_only=args.panels_only
+refs=previous_refs.copy() if only or args.app else {}
 info_refs=json.loads(info_file.read_text(encoding='utf-8')) if only else {}
 catalog=json.loads((site/'content/apps.json').read_text(encoding='utf-8'))['apps']
 descriptions={app['sourceKey']:app['description'] for app in catalog}
+selected_keys={item['sourceKey'] for item in catalog if item['id'] in args.app}
+if len(selected_keys)!=len(set(args.app)):
+    parser.error('Unknown --app ID')
 public_previews={}
 themes_by_appearance={'diafano':'diafano','original':'imprimatura','void':'tenebrismo','pentimento':'pentimento'}
 for item in catalog:
     preview=home_widget.PREVIEW_IMAGES[item['sourceKey']]
-    public_previews[preview]={theme:[(str(site/capture['base']/'full.webp'),Path(capture['sourceFilename']).name)
-                                    for capture in item['images'] if capture['theme']==theme]
-                              for theme in themes_by_appearance.values()}
+    preferred=item.get('heroPreview')
+    if preferred and not any(capture['base']==preferred for capture in item['images']):
+        parser.error(f"{item['id']} heroPreview is missing from its gallery")
+    public_previews[preview]={}
+    for theme in themes_by_appearance.values():
+        captures=[capture for capture in item['images'] if capture['theme']==theme]
+        if preferred:
+            captures.sort(key=lambda capture: capture['base']!=preferred)
+        public_previews[preview][theme]=[
+            (str(site/capture['base']/'full.webp'), Path(capture['sourceFilename']).name)
+            for capture in captures
+        ]
 def preview_sequence(preview, appearance=None):
     # Source the public hero from its reviewed gallery capture set.
     theme=themes_by_appearance[appearance or home_widget.current_appearance()]
@@ -91,6 +110,7 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
         # cache too; otherwise Qt first downsamples it for a 1x hidden screen.
         panel.preview_frame.devicePixelRatioF=lambda:2.0
         for card in home._cards:
+            if selected_keys and card.tab_key not in selected_keys:continue
             key=f'{theme}-{mode}-{card.tab_key}'
             panel.set_module(card.tab_key,card.letters);panel.show();panel.ensurePolished();app.processEvents()
             panel.motion.setPaused(True);panel.preview_frame._timer.stop();panel.motion._phase=.45

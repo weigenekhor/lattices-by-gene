@@ -5693,6 +5693,7 @@
     },
     {
       "id": "aperture-spc",
+      "heroPreview": "assets/screens/aperture-spc/diafano-loading",
       "sourceKey": "aperture_spc_tab",
       "purpose": "Context-aware metrology SPC, analysis, and distributions.",
       "featured": false,
@@ -7652,6 +7653,7 @@
     },
     {
       "id": "telemetry",
+      "heroPreview": "assets/screens/telemetry/diafano-loading",
       "sourceKey": "sentry_tab",
       "purpose": "Production-tool signals, equipment history, and sensor analysis.",
       "featured": false,
@@ -8579,6 +8581,7 @@
     },
     {
       "id": "manufacts",
+      "heroPreview": "assets/screens/manufacts/diafano-loading",
       "sourceKey": "manufacts_tab",
       "purpose": "Track checkpoint yield, wafer losses, holds, and the recorded history of each lot.",
       "featured": true,
