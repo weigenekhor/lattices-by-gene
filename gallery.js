@@ -1,4 +1,5 @@
 import {model,state,setTheme,themedCaptures} from './state.js?v=20261223-diafano';
+import {heroPreviews} from './hero-previews.js';
 
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const viewer=document.querySelector('#capture-viewer');
@@ -6,7 +7,7 @@ const num=n=>String(n).padStart(2,'0');
 const cards=[];
 const galleryPicker=document.querySelector('[data-gallery-theme]');
 let galleryTheme=model.defaultTheme;
-let central=null,timer=null,progressAnimation=null,selectionFrame=0,viewerCard=null,viewerIndex=0,viewerRequest=0,returnFocus=null;
+let central=null,timer=null,progressAnimation=null,selectionFrame=0,viewerCard=null,viewerPreview=null,viewerIndex=0,viewerRequest=0,returnFocus=null;
 const INTERVAL=3600;
 const caption=c=>c.caption;
 const asset=(c,path)=>`${path}?v=${c.sha256.slice(0,12)}`;
@@ -156,7 +157,7 @@ function themeChanged(){
   card.imageButton.disabled=true;card.element.querySelector('[data-lightbox]').disabled=true;
   if(card.visible)changeSlide(card,card.positions[card.theme]||0).then(schedule);
  }
- if(viewer.open)showViewerSlide(0);
+ if(viewer.open&&viewerCard)showViewerSlide(0);
 }
 if(galleryPicker){
  galleryPicker.closest('label').hidden=false;
@@ -172,15 +173,28 @@ function reducedChanged(){
 }
 reduced.addEventListener('change',reducedChanged);reducedChanged();
 
-async function openViewer(card,trigger){
- stopTimer();viewerCard=card;viewerIndex=card.index;returnFocus=trigger;
+for(const link of document.querySelectorAll('[data-hero-preview]')){
+ link.addEventListener('click',event=>{
+  if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  const app=model.apps.find(app=>app.id===link.dataset.heroPreview);
+  if(!app)return;
+  const images=heroPreviews(app,model.defaultTheme);
+  if(!images.length)return;
+  event.preventDefault();
+  openViewer(null,link,{name:app.name,images});
+ });
+}
+
+async function openViewer(card,trigger,preview=null){
+ stopTimer();viewerCard=card;viewerPreview=preview;viewerIndex=preview?1:card.index;returnFocus=trigger;
  document.documentElement.style.overflow='hidden';viewer.showModal();
  viewer.querySelector('[data-viewer-close]').focus();
  await showViewerSlide(viewerIndex);
 }
 async function showViewerSlide(index){
- if(!viewerCard)return;
- const request=++viewerRequest,app=viewerCard.app;
+ const app=viewerCard?.app||viewerPreview;
+ if(!app)return;
+ const request=++viewerRequest;
  viewerIndex=(index+app.images.length)%app.images.length;
  const capture=app.images[viewerIndex],current=document.querySelector('#viewer-image'),loading=viewer.querySelector('.image-loading');
  document.querySelector('#viewer-title').textContent=app.name;
@@ -207,7 +221,7 @@ viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRigh
 swipe(viewer.querySelector('.lightbox-image-wrap'),direction=>showViewerSlide(viewerIndex+direction));
 viewer.addEventListener('close',async()=>{
  const request=++viewerRequest,card=viewerCard,index=viewerIndex,trigger=returnFocus;
- viewerCard=null;returnFocus=null;document.documentElement.style.overflow='';
+ viewerCard=null;viewerPreview=null;returnFocus=null;document.documentElement.style.overflow='';
  document.querySelector('#viewer-image').removeAttribute('src');
  if(card)await changeSlide(card,index);
  if(request!==viewerRequest||viewer.open)return;

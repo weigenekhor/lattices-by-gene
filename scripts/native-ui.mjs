@@ -2,6 +2,7 @@ import {notificationGlyph} from '../notification-centre.js';
 import {homeMarkup,homeMaterialMarkup} from '../native-home.js';
 import {nativeText} from '../native-text.js';
 import {calendarAge} from '../application-age.js';
+import {heroPreviews} from '../hero-previews.js';
 export const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 export const icon=(name,size=20)=>{
  const paths={home:'M3 10 12 3l9 7v11h-6v-7H9v7H3Z',menu:'M3 5h18M3 12h18M3 19h18',external:'M8 4h12v12M20 4 5 19',minus:'M5 12h14',max:'M5 5h14v14H5Z',close:'m6 6 12 12M18 6 6 18',back:'m14 5-7 7 7 7',next:'m10 5 7 7-7 7',expand:'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5',pause:'M8 5v14M16 5v14',play:'m8 5 11 7-11 7Z'};
@@ -69,8 +70,13 @@ function nativeWindow(model,layouts,mode,theme='pentimento'){
  </div></div>`;
 }
 export function nativeShell(model,layouts){
- const markup=`<div class="hero-sequence"><div class="product-stage"><div class="product-environment" aria-hidden="true"><i class="pentimento-atmosphere"></i><i class="origin-atmosphere"></i></div><div class="mobile-product"><p class="mobile-edition">Pentimento <span>Edition</span></p><img src="assets/hero/diafano-1229.webp" srcset="assets/hero/diafano-1229.webp 1229w, assets/hero/diafano-2458.webp 2458w" sizes="(max-width:760px) calc(100vw - 44px), 88vw" width="2458" height="1640" fetchpriority="high" alt="LATTICES desktop homepage in Diafano, showing the Pentimento edition applications"></div><div class="product-rig"><div class="product-duet" role="group" aria-label="LATTICES application">${nativeWindow(model,layouts,model.defaultMode,model.defaultTheme)}
+ const links=model.apps.flatMap(app=>{
+  const [,loading]=heroPreviews(app,model.defaultTheme);
+  return loading?[`<a href="${esc(loading.base)}/full.webp?v=${loading.sha256.slice(0,12)}" data-hero-preview="${esc(app.id)}" aria-label="Preview ${esc(app.name)}">${esc(app.name)}</a>`]:[];
+ });
+ const shortcuts=links.length?`<nav class="mobile-preview-shortcuts" aria-label="App previews"><p>App previews</p><div>${links.join('')}</div></nav>`:'';
+ const markup=`<div class="hero-sequence"><div class="product-stage"><div class="product-environment" aria-hidden="true"><i class="pentimento-atmosphere"></i><i class="origin-atmosphere"></i></div><div class="mobile-product"><p class="mobile-edition">Pentimento <span>Edition</span></p><img src="assets/hero/diafano-1229.webp" srcset="assets/hero/diafano-1229.webp 1229w, assets/hero/diafano-2458.webp 2458w" sizes="(max-width:760px) calc(100vw - 44px), 88vw" width="2458" height="1640" fetchpriority="high" alt="LATTICES desktop homepage in Diafano, showing the Pentimento edition applications">${shortcuts}</div><div class="product-rig"><div class="product-duet" role="group" aria-label="LATTICES application">${nativeWindow(model,layouts,model.defaultMode,model.defaultTheme)}
  </div></div></div>
- <aside class="module-details" id="module-details" role="region" aria-label="Application details" hidden><div class="module-details-scroll" tabindex="0" aria-label="Application information and preview"><div class="module-details-body"><img class="native-panel" alt=""><img class="native-panel-motion" alt="" decoding="async" fetchpriority="low" hidden><div class="native-panel-text" data-panel-live></div><div class="sr-only" data-panel-text></div></div></div><button type="button" data-close-details aria-label="Close application details">${icon('close',16)}</button></aside>`;
+ <aside class="module-details" id="module-details" role="region" aria-label="Application details" hidden><div class="module-details-scroll" tabindex="0" aria-label="Application information and preview"><div class="module-details-body"><img class="native-panel" alt=""><img class="native-panel-motion" alt="" decoding="async" fetchpriority="low" hidden><div class="native-panel-text" data-panel-live></div><div class="hero-preview-pair" hidden></div><div class="sr-only" data-panel-text></div></div></div><button type="button" data-close-details aria-label="Close application details">${icon('close',16)}</button></aside>`;
  return markup.replace(/<button(?![^>]*disabled)/g,'<button disabled');
 }

@@ -12,7 +12,14 @@ test('Mobile hero has the exact desktop aspect ratio at both source resolutions'
  const block=html.match(/<div class="mobile-product">(.*?)<div class="product-rig">/s)?.[1];
  assert.ok(block);assert.match(block,/width="2458" height="1640"/);
  assert.match(block,/assets\/hero\/diafano-1229\.webp/);
- assert.doesNotMatch(block,/<button|<a\s|onclick=/);
+ const shortcuts=block.match(/<nav class="mobile-preview-shortcuts"[^>]*>(.*?)<\/nav>/s)?.[1];
+ assert.ok(shortcuts);
+ assert.doesNotMatch(block.replace(shortcuts,''),/<button|<a\s|onclick=/);
+ for(const id of ['aperture-spc','telemetry','manufacts']){
+  assert.ok(shortcuts.includes('href="assets/screens/'+id+'/diafano-loading/full.webp?v='));
+  assert.ok(shortcuts.includes('data-hero-preview="'+id+'"'));
+ }
+ assert.equal((shortcuts.match(/<a\s/g)||[]).length,3);
  assert.doesNotMatch(await fs.readFile('site.js','utf8'),/product-viewer/);
 });
 

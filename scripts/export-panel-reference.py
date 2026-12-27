@@ -41,6 +41,8 @@ refs=previous_refs.copy() if only or args.app else {}
 info_refs=json.loads(info_file.read_text(encoding='utf-8')) if only else {}
 catalog=json.loads((site/'content/apps.json').read_text(encoding='utf-8'))['apps']
 descriptions={app['sourceKey']:app['description'] for app in catalog}
+preview_themes={item['sourceKey']:capture['theme'] for item in catalog for capture in item['images']
+                if capture['base']==item.get('heroPreview')}
 selected_keys={item['sourceKey'] for item in catalog if item['id'] in args.app}
 if len(selected_keys)!=len(set(args.app)):
     parser.error('Unknown --app ID')
@@ -54,8 +56,6 @@ for item in catalog:
     public_previews[preview]={}
     for theme in themes_by_appearance.values():
         captures=[capture for capture in item['images'] if capture['theme']==theme]
-        if preferred:
-            captures.sort(key=lambda capture: capture['base']!=preferred)
         public_previews[preview][theme]=[
             (str(site/capture['base']/'full.webp'), Path(capture['sourceFilename']).name)
             for capture in captures
@@ -112,9 +112,17 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
         for card in home._cards:
             if selected_keys and card.tab_key not in selected_keys:continue
             key=f'{theme}-{mode}-{card.tab_key}'
+            preview=panel.preview_frame
+            slot=None
+            if preview_themes.get(card.tab_key)==theme:
+                slot=QWidget(panel)
+                slot.setFixedSize(preview.width(),146)
+                layout=panel.layout()
+                layout.insertWidget(layout.indexOf(preview),slot)
+                preview.hide()
             panel.set_module(card.tab_key,card.letters);panel.show();panel.ensurePolished();app.processEvents()
-            panel.motion.setPaused(True);panel.preview_frame._timer.stop();panel.motion._phase=.45
-            motion=panel.motion;refs[key]={'width':panel.width(),'height':panel.height(),'motion':bounds(motion,panel),'preview':bounds(panel.preview_frame,panel),'text':[]}
+            panel.motion.setPaused(True);preview._timer.stop();panel.motion._phase=.45
+            motion=panel.motion;refs[key]={'width':panel.width(),'height':panel.height(),'motion':bounds(motion,panel),'preview':bounds(slot if slot is not None else preview,panel),'text':[]}
             if version:=previous_refs.get(key,{}).get('motionVersion'):
                 refs[key]['motionVersion']=version
             styles=[]
@@ -139,6 +147,11 @@ for theme,appearance in (('diafano','diafano'),('imprimatura','original'),('tene
                 motion_manifest[key]=entry
                 refs[key]['motionVersion']=entry['sha256'][:12]
             panel.hide()
+            if slot is not None:
+                panel.layout().removeWidget(slot)
+                slot.hide()
+                slot.deleteLater()
+                preview.show()
         home.hide();home.deleteLater();parent.deleteLater();app.processEvents()
 reference_file.write_text(json.dumps(refs,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
 if not panels_only:

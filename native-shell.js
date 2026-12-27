@@ -8,6 +8,7 @@ import {createPanelCache} from './panel-cache.js';
 import {createPanelMovies} from './panel-movies.js?v=20261025-fluid-movies';
 import {layoutPanelText} from './panel-presentation.js?v=20261111-edge-zoom';
 import {nativeText} from './native-text.js?v=20261111-native-type';
+import {heroPreviews} from './hero-previews.js';
 
 const stage=document.querySelector('.product-stage');
 const viewport=stage.querySelector('.product-viewport');
@@ -25,7 +26,8 @@ notificationCentre(shell);
 maintainApplicationAge(drawer.querySelector('[data-info-age]'),value=>{drawer.querySelector('[data-info-age]').innerHTML=nativeText(value,{width:99,height:17,size:11.5});});
 drawer.querySelector('[data-close-info]').addEventListener('click',()=>{info=false;updatePanels();shell.querySelector('[data-settings]').focus({preventScroll:true});});
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-const coarse=matchMedia('(hover: none), (pointer: coarse), (max-width:1100px)');
+const panelPreviews=details.querySelector('.hero-preview-pair');
+const closeDetailsButton=details.querySelector('[data-close-details]');
 const appFor=id=>model.apps.find(app=>app.id===id);
 const cache=createPanelCache(async key=>{const image=new Image();image.className='native-panel';image.alt='';image.src=`assets/native/panels/${key}.webp?v=${panels[key].assetVersion||'20261114-previews'}`;await image.decode();return image;});
 details.querySelector('.native-panel-motion').remove();
@@ -47,10 +49,31 @@ function warmHoverImage(source){
  const image=new Image();image.decoding='async';image.src=source;
  hoverImagePromises.set(source,image.decode().catch(()=>{}));
 }
-let trigger=null,activeKey='',request=0,timer,placementFrame=0;
+let trigger=null,activeKey='',request=0,timer,placementFrame=0,restoringFocus=false;
 const controller={product:shell,theme:shell.dataset.theme,mode:shell.dataset.mode,reference:()=>layouts[`${controller.theme}-${controller.mode}-${expanded?(info?'both':'navigation'):(info?'information':'closed')}`]};
 let expanded=false,info=false,layoutTimer,lastScale=0,bounds=null,lastWarmed='',homeKey='';
 function closeDetails(){clearTimeout(timer);request++;details.hidden=true;movies.hide();trigger?.removeAttribute('aria-describedby');trigger=null;activeKey='';}
+function dismissDetails(restoreFocus){
+ const previous=trigger;
+ closeDetails();
+ if(!restoreFocus||!previous)return;
+ restoringFocus=true;
+ try{previous.focus({preventScroll:true});}finally{restoringFocus=false;}
+}
+function renderPanelPreviews(captures){
+ const figures=captures.map((capture,index)=>{
+  const figure=document.createElement('figure'),label=document.createElement('figcaption'),image=new Image();
+  label.textContent=index===0?'Workflow':'Loading state';
+  image.alt=capture.caption;
+  image.decoding='async';
+  const source=capture.sources.find(source=>source.width>=768)?.src||capture.base+'/full.webp';
+  image.src=source+'?v='+capture.sha256.slice(0,12);
+  figure.append(label,image);
+  return figure;
+ });
+ panelPreviews.replaceChildren(...figures);
+ panelPreviews.hidden=!figures.length;
+}
 function placeDetails(target){
  const ref=panels[activeKey];
  const zoom=Number.parseFloat(getComputedStyle(document.documentElement).zoom)||1;
@@ -63,6 +86,11 @@ function placeDetails(target){
  const position=panelPosition(anchor,{left:0,top:0,right:viewWidth,bottom:viewHeight},width,height);
  details.querySelector('.module-details-body').style.height=`${height}px`;
  Object.assign(details.style,{width:`${width}px`,height:`${height}px`,left:`${position.x}px`,top:`${position.y}px`});
+ if(!panelPreviews.hidden){
+  const {x,y,width,height}=ref.preview;
+  Object.assign(panelPreviews.style,{left:x*scale+'px',top:y*scale+'px',width:width*scale+'px',height:height*scale+'px'});
+  panelPreviews.style.setProperty('--preview-scale',scale);
+ }
  layoutPanelText(details.querySelector('[data-panel-live]'),ref,scale);
 }
 function panelKey(app){const mode=model.expeditions.some(e=>e.mode===controller.mode&&e.apps.includes(app.id))?controller.mode:model.expeditions.find(e=>e.apps.includes(app.id)).mode;return `${controller.theme}-${mode}-${app.sourceKey}`;}
@@ -77,6 +105,7 @@ async function showDetails(target,id){
  const current=details.querySelector('.native-panel');if(current!==entry.image)current.replaceWith(entry.image);
  details.querySelector('.module-details-scroll').scrollTop=0;details.querySelector('[data-panel-text]').textContent=`${app.name}. ${app.description} Version ${app.metadata.version}. Release ${app.metadata.release}.`;details.setAttribute('aria-label',`${app.name} information`);trigger.setAttribute('aria-describedby','module-details');
  const live=details.querySelector('[data-panel-live]');live.replaceChildren(...(ref?.text||[]).map(t=>{const span=document.createElement('span');span.innerHTML=nativeText(t.text,{...t,wrap:t.top||t.size>=17,lineHeight:1.2});return span;}));
+ renderPanelPreviews(heroPreviews(app,controller.theme));
  placeDetails(target);details.hidden=false;
  if(ref.motion)movies.show(key,{left:`${ref.motion.x/ref.width*100}%`,top:`${ref.motion.y/ref.height*100}%`,width:`${ref.motion.width/ref.width*100}%`,height:`${ref.motion.height/ref.height*100}%`});
  const members=controller.reference().cards||[],index=members.findIndex(card=>card.key===app.sourceKey);for(const adjacent of [members[index-1],members[index+1]])if(adjacent)cache.warm(`${controller.theme}-${controller.mode}-${adjacent.key}`);
@@ -178,10 +207,16 @@ shell.addEventListener('pointerenter',()=>{bounds=stage.querySelector('.product-
 shell.addEventListener('pointermove',e=>{if(!bounds||e.pointerType==='touch'||workspaces.active)return;const viewportScale=lastScale*(viewport.currentCSSZoom||1);const x=(e.clientX-bounds.left)/viewportScale-84-(expanded?180:0)-(info?218:0),y=(e.clientY-bounds.top)/viewportScale-63+home.querySelector('.home-scroll').scrollTop;let nearest=null,distance=Infinity;for(const card of controller.reference().cards||[]){const d=(x-card.x-card.width/2)**2+(y-card.y-card.height/2)**2;if(d<distance){distance=d;nearest=card;}}if(nearest&&nearest.key!==lastWarmed&&distance<85000){lastWarmed=nearest.key;const key=`${controller.theme}-${controller.mode}-${nearest.key}`;cache.warm(key);movies.warm(key);}}, {passive:true});
 shell.addEventListener('pointerover',e=>{const locateButton=e.target.closest('[data-locate-app]');if(locateButton){locate(locateButton.dataset.locateApp);return;}const target=e.target.closest('[data-inspect-app]');if(target&&e.pointerType!=='touch')showDetails(target);});
 shell.addEventListener('pointerout',e=>{if(e.target.closest('[data-locate-app]')){clearLocate();return;}if(e.target.closest('[data-inspect-app]')&&!e.relatedTarget?.closest('[data-inspect-app],.module-details'))scheduleClose();});
-shell.addEventListener('focusin',e=>{if(e.target.matches('[data-locate-app]'))locate(e.target.dataset.locateApp);if(e.target.matches('[data-inspect-app]'))showDetails(e.target);});
+shell.addEventListener('focusin',e=>{if(e.target.matches('[data-locate-app]'))locate(e.target.dataset.locateApp);if(!restoringFocus&&e.target.matches('[data-inspect-app]'))showDetails(e.target);});
+shell.addEventListener('keydown',e=>{
+ if(e.key==='ArrowDown'&&!details.hidden&&e.target===trigger){
+  e.preventDefault();
+  closeDetailsButton.focus({preventScroll:true});
+ }
+});
 shell.addEventListener('focusout',e=>{if(e.target.matches('[data-locate-app]'))clearLocate();if(!e.relatedTarget?.closest('[data-inspect-app],.module-details'))scheduleClose();});
 shell.addEventListener('click',e=>{const button=e.target.closest('button');if(!button)return;if(button.hasAttribute('data-expand-nav')){expanded=!expanded;updatePanels();}if(button.hasAttribute('data-settings')){info=!info;updatePanels();}if(button.hasAttribute('data-home')){workspaces.close();renderHome();updateInfoTint();closeDetails();home.querySelector('.home-scroll')?.scrollTo({top:0,behavior:reduced.matches?'instant':'smooth'});}if(button.hasAttribute('data-cycle-mode'))setEdition(controller.mode==='legacy'?'pentimento':'legacy');const appId=button.dataset.inspectApp||button.dataset.locateApp;if(appId){closeDetails();workspaces.open(appId);updateInfoTint();}});
 shell.querySelectorAll('button:not(.desktop-only)').forEach(button=>button.disabled=false);
 controller.warm=warmActiveAssets;
 const preloadObserver=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){controller.warm();preloadObserver.disconnect();}},{rootMargin:'350px'});preloadObserver.observe(stage);
-details.addEventListener('pointerenter',()=>clearTimeout(timer));details.addEventListener('pointerleave',scheduleClose);details.addEventListener('focusout',e=>{if(!details.contains(e.relatedTarget))scheduleClose();});details.querySelector('[data-close-details]').disabled=false;details.querySelector('[data-close-details]').addEventListener('click',()=>{const previous=trigger;closeDetails();previous?.focus({preventScroll:true});});document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeDetails();if(info){info=false;updatePanels();}}});document.addEventListener('pointerdown',e=>{if(!e.target.closest('.app-shell,.module-details'))closeDetails();});document.addEventListener('visibilitychange',()=>{if(document.hidden){closeDetails();movies.clear();}});window.addEventListener('scroll',trackPanel,{passive:true});document.addEventListener('experience-change',applyEdition);reduced.addEventListener('change',()=>{closeDetails();movies.clear();});applyEdition();document.documentElement.classList.add('native-ready');
+details.addEventListener('pointerenter',()=>clearTimeout(timer));details.addEventListener('pointerleave',scheduleClose);details.addEventListener('focusout',e=>{if(!details.contains(e.relatedTarget))scheduleClose();});closeDetailsButton.disabled=false;closeDetailsButton.addEventListener('click',()=>dismissDetails(true));document.addEventListener('keydown',e=>{if(e.key==='Escape'){dismissDetails(details.contains(document.activeElement));if(info){info=false;updatePanels();}}});document.addEventListener('pointerdown',e=>{if(!e.target.closest('.app-shell,.module-details'))closeDetails();});document.addEventListener('visibilitychange',()=>{if(document.hidden){closeDetails();movies.clear();}});window.addEventListener('scroll',trackPanel,{passive:true});document.addEventListener('experience-change',applyEdition);reduced.addEventListener('change',()=>{closeDetails();movies.clear();});applyEdition();document.documentElement.classList.add('native-ready');

@@ -11022,7 +11022,7 @@
   },
   "diafano-pentimento-aperture_spc_tab": {
     "width": 372,
-    "height": 548,
+    "height": 467,
     "motion": {
       "x": 19,
       "y": 150,
@@ -11033,7 +11033,7 @@
       "x": 19,
       "y": 309,
       "width": 336,
-      "height": 227
+      "height": 146
     },
     "text": [
       {
@@ -11228,7 +11228,7 @@
   },
   "diafano-pentimento-sentry_tab": {
     "width": 372,
-    "height": 548,
+    "height": 467,
     "motion": {
       "x": 19,
       "y": 150,
@@ -11239,7 +11239,7 @@
       "x": 19,
       "y": 309,
       "width": 336,
-      "height": 227
+      "height": 146
     },
     "text": [
       {
@@ -11331,7 +11331,7 @@
   },
   "diafano-pentimento-manufacts_tab": {
     "width": 372,
-    "height": 565,
+    "height": 484,
     "motion": {
       "x": 19,
       "y": 167,
@@ -11342,7 +11342,7 @@
       "x": 19,
       "y": 326,
       "width": 336,
-      "height": 227
+      "height": 146
     },
     "text": [
       {

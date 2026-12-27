@@ -6,6 +6,11 @@
  .mobile-product img{display:block;width:100%;height:auto;aspect-ratio:1229/820;object-fit:contain;border-radius:5px;box-shadow:var(--shadow)}
  .mobile-edition{position:absolute;right:2px;top:0;color:var(--muted);font-size:11px;line-height:20px;text-transform:uppercase;letter-spacing:.06em}
  .mobile-edition span{margin-left:8px;text-transform:none;letter-spacing:0}
+ .mobile-preview-shortcuts{margin-top:18px;max-width:430px}
+ .mobile-preview-shortcuts p{margin-bottom:6px;font-size:12px;color:var(--muted)}
+ .mobile-preview-shortcuts div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .mobile-preview-shortcuts a{display:grid;place-items:center;border:1px solid var(--border);border-radius:6px;background:var(--raised);min-height:44px;padding:4px;font-size:12px;font-weight:600;text-align:center}
+ .mobile-preview-shortcuts a:is(:hover,:focus-visible){background:var(--hover);border-color:var(--border-hover)}
  .hero-intro{padding-bottom:30px}
  .hero-sequence{padding-bottom:56px}
  .product-environment{height:calc(100% + 48px)}

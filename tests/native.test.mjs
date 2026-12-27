@@ -176,7 +176,7 @@ test('Closing the viewer restores gallery focus after the selected frame has ren
   return new Promise(resolve=>{ready=()=>{trigger.disabled=false;resolve();};});
  };
  const context=vm.createContext({document,viewer,changeSlide,card,trigger,schedule(){scheduled++;}});
- vm.runInContext('let viewerRequest=0,viewerCard=card,viewerIndex=1,returnFocus=trigger;',context);
+ vm.runInContext('let viewerRequest=0,viewerCard=card,viewerPreview=null,viewerIndex=1,returnFocus=trigger;',context);
  vm.runInContext(source.slice(source.indexOf("viewer.addEventListener('close'"),source.indexOf("window.addEventListener('pagehide'")),context);
  const pending=close();
  assert.equal(document.activeElement,body);
@@ -233,9 +233,11 @@ test('Native details assets match all available tools and retain readable, bound
  const motionManifest=JSON.parse(await fs.readFile('content/panel-motion-manifest.json','utf8'));
  for(const {id:theme} of model.themes)for(const mode of model.modes){
   for(const id of model.expeditions.filter(e=>e.mode===mode.id).flatMap(e=>e.apps)){
-   const key=`${theme}-${mode.id}-${model.apps.find(a=>a.id===id).sourceKey}`,ref=references[key];
+   const app=model.apps.find(a=>a.id===id);
+   const key=`${theme}-${mode.id}-${app.sourceKey}`,ref=references[key];
+   const pair=app.images.some(capture=>capture.theme===theme&&capture.base===app.heroPreview);
    assert.ok(ref,key);assert.equal(ref.width,372);
-   assert.equal(ref.preview.width,336);assert.equal(ref.preview.height,227);
+   assert.equal(ref.preview.width,336);assert.equal(ref.preview.height,pair?146:227);
    const metadataBottom=Math.max(...ref.text.map(label=>label.y+label.height));
    assert.equal(ref.preview.y-metadataBottom,6,key);
    assert.equal(ref.height-ref.preview.y-ref.preview.height,12,key);
