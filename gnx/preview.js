@@ -23,6 +23,7 @@ if ('IntersectionObserver' in window) {
 if (preview) {
   const { apps } = JSON.parse(document.getElementById('lattices-data').textContent);
   const cards = preview.querySelector('.engine-tiles');
+  const title = preview.querySelector('.window-brand span');
   const workspace = preview.querySelector('.engine-workspace');
   const screens = workspace.querySelector('.engine-workspace-screens');
   const galleryLink = preview.querySelector('.workspace-gallery-link');
@@ -58,8 +59,14 @@ if (preview) {
     const figure = document.createElement('figure');
     const frame = document.createElement('div');
     frame.className = 'engine-workspace-image';
-    frame.style.setProperty('--capture-ratio', `${screen.width} / ${screen.height}`);
-    frame.toggleAttribute('data-crop-shell', screen.width === 3100 && screen.height === 1900);
+    const [left, top, width, height] = screen.viewport ?? [0, 0, screen.width, screen.height];
+    frame.style.setProperty('--capture-ratio', `${width} / ${height}`);
+    if (screen.viewport) {
+      frame.dataset.cropShell = '';
+      frame.style.setProperty('--capture-left', `${-100 * left / width}%`);
+      frame.style.setProperty('--capture-top', `${-100 * top / height}%`);
+      frame.style.setProperty('--capture-width', `${100 * screen.width / width}%`);
+    }
     if (index) {
       const caption = document.createElement('figcaption');
       caption.textContent = screen.caption;
@@ -88,6 +95,7 @@ if (preview) {
     if ((preview.dataset.engineOpen ?? '') === id) return;
     if (app) preview.dataset.engineOpen = id;
     else delete preview.dataset.engineOpen;
+    title.textContent = app?.name ?? 'Gennex Dashboard';
     cards.hidden = Boolean(app);
     workspace.hidden = !app;
     galleryLink.hidden = !app;
