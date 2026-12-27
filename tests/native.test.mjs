@@ -328,7 +328,7 @@ test('All 21 apps have a Diafano sequence and preserve their three original sequ
  assert.equal(model.defaultTheme,'diafano');
  assert.equal(model.previewDisplayWidth,1920);
  assert.equal(model.apps.flatMap(a=>a.images).filter(image=>image.theme!=='diafano').length,279);
- assert.equal(model.apps.flatMap(a=>a.images).filter(image=>image.theme==='diafano').length,84);
+ assert.equal(model.apps.flatMap(a=>a.images).filter(image=>image.theme==='diafano').length,83);
  for(const [id,source] of [
   ['aperture-spc','aperture_spc7'],
   ['telemetry','telemetry7'],
@@ -336,7 +336,8 @@ test('All 21 apps have a Diafano sequence and preserve their three original sequ
  ])assert.ok(model.apps.find(app=>app.id===id).images.some(image=>
   image.theme==='diafano'&&image.sourceFilename===`diafano/${source}.webp`),id);
  assert.equal(model.apps.find(a=>a.id==='lt-zone-assistant').images.filter(image=>image.theme==='diafano').length,3);
- assert.equal(model.apps.find(a=>a.id==='anko-helper').images.filter(image=>image.theme==='diafano').length,3);
+ assert.deepEqual(model.apps.find(a=>a.id==='anko-helper').images.filter(image=>image.theme==='diafano').map(image=>image.base),
+  ['assets/screens/anko-helper/diafano-1','assets/screens/anko-helper/diafano-3']);
  assert.deepEqual(model.apps.find(a=>a.id==='lt-report-compiler').memberships,['monolith']);
  const previousThemes=model.themes.filter(theme=>theme.id!=='diafano');
  const expeditionSixCounts=new Map([

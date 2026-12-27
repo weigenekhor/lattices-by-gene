@@ -19,9 +19,9 @@
       "name": "Pentimento"
     }
   ],
-  "captures": 363,
+  "captures": 362,
   "encoding": "Lossless WebP. Public derivatives may include neutral title marks or fictional display identifiers. Responsive WebP quality 94.",
-  "bytes": 209642898,
+  "bytes": 209516778,
   "records": [
     {
       "app": "altus-lotviewer",
@@ -1483,16 +1483,6 @@
       "app": "anko-helper",
       "theme": "diafano",
       "source": "diafano/anko_helper2.webp",
-      "sourceSha256": "0df02ac5866bddf5b0bca661feda68f57698be46d358f5f7a59a5391c2b4f33b",
-      "displaySha256": "0df02ac5866bddf5b0bca661feda68f57698be46d358f5f7a59a5391c2b4f33b",
-      "width": 1550,
-      "height": 1031,
-      "full": "assets/screens/anko-helper/diafano-2/full.webp"
-    },
-    {
-      "app": "anko-helper",
-      "theme": "diafano",
-      "source": "diafano/anko_helper3.webp",
       "sourceSha256": "286c9a4a259d1fdcf2d2baffa0e5af49f9410eeedbba8c04c6891942fb0f487c",
       "displaySha256": "286c9a4a259d1fdcf2d2baffa0e5af49f9410eeedbba8c04c6891942fb0f487c",
       "width": 1550,

@@ -4455,29 +4455,8 @@
         },
         {
           "theme": "diafano",
-          "caption": "Family A report with the individual equipment sections collapsed",
-          "sourceFilename": "diafano/anko_helper2.webp",
-          "base": "assets/screens/anko-helper/diafano-2",
-          "width": 1550,
-          "height": 1031,
-          "sha256": "0df02ac5866bddf5b0bca661feda68f57698be46d358f5f7a59a5391c2b4f33b",
-          "sourceSha256": "0df02ac5866bddf5b0bca661feda68f57698be46d358f5f7a59a5391c2b4f33b",
-          "sources": [
-            {
-              "src": "assets/screens/anko-helper/diafano-2/768.webp",
-              "width": 768
-            },
-            {
-              "src": "assets/screens/anko-helper/diafano-2/1280.webp",
-              "width": 1280
-            }
-          ],
-          "encoding": "webp-lossless-native-v2"
-        },
-        {
-          "theme": "diafano",
           "caption": "Family A equipment section with a detailed ANKO schedule",
-          "sourceFilename": "diafano/anko_helper3.webp",
+          "sourceFilename": "diafano/anko_helper2.webp",
           "base": "assets/screens/anko-helper/diafano-3",
           "width": 1550,
           "height": 1031,
