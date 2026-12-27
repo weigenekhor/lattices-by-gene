@@ -4355,7 +4355,7 @@
           "base": "assets/screens/anko-helper/imprimatura-1",
           "width": 3076,
           "height": 2050,
-          "sha256": "82df1e610b382b3ba76267bc09a980085bd3025a12641f91f569c1e5729ea85d",
+          "sha256": "1aac496f7ef9651c3913378c1c85fbd97ce782f6266e65dcc9b8d7379a615987",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4374,8 +4374,7 @@
               "src": "assets/screens/anko-helper/imprimatura-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "82df1e610b382b3ba76267bc09a980085bd3025a12641f91f569c1e5729ea85d"
+          ]
         },
         {
           "sourceFilename": "void/anko_helper.webp",
@@ -4384,7 +4383,7 @@
           "base": "assets/screens/anko-helper/tenebrismo-1",
           "width": 3076,
           "height": 2050,
-          "sha256": "5cb326620cf9b8e2473a59414b0b9acc1f84da2a32fb816641a0778f4cd1284f",
+          "sha256": "ef571bee11dca5e762b637151c64f62dee1c5cb231b5eaea177c848120869771",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4403,8 +4402,7 @@
               "src": "assets/screens/anko-helper/tenebrismo-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "5cb326620cf9b8e2473a59414b0b9acc1f84da2a32fb816641a0778f4cd1284f"
+          ]
         },
         {
           "sourceFilename": "pentimento/anko_helper.webp",
@@ -4413,7 +4411,7 @@
           "base": "assets/screens/anko-helper/pentimento-1",
           "width": 3076,
           "height": 2050,
-          "sha256": "148dbe9820d3b7956046e62aa5d90fd094f74023388e3e474513dfb6e5897919",
+          "sha256": "113c1ca3a3aedc635b82302f816682541379eab97e7ea37305b7cd6036cd707c",
           "encoding": "webp-lossless-native-v2",
           "sources": [
             {
@@ -4432,8 +4430,7 @@
               "src": "assets/screens/anko-helper/pentimento-1/2560.webp",
               "width": 2560
             }
-          ],
-          "sourceSha256": "148dbe9820d3b7956046e62aa5d90fd094f74023388e3e474513dfb6e5897919"
+          ]
         },
         {
           "theme": "diafano",
@@ -4442,8 +4439,8 @@
           "base": "assets/screens/anko-helper/diafano-1",
           "width": 1550,
           "height": 1031,
-          "sha256": "19b74d05346cd02ae161c8c408a18db57b5b3d7e96e432d9b0cf5caf3d125d21",
-          "sourceSha256": "a7c51c0b12c45b5b97235f7f4e442b6c2ecaded4311b36df4f6d97067455426e",
+          "sha256": "6849c538bd74652c58b51d7448cb23f0b3492e2f56518605fb2c5f3a76fe6121",
+          "sourceSha256": "6849c538bd74652c58b51d7448cb23f0b3492e2f56518605fb2c5f3a76fe6121",
           "sources": [
             {
               "src": "assets/screens/anko-helper/diafano-1/768.webp",
@@ -4463,8 +4460,8 @@
           "base": "assets/screens/anko-helper/diafano-2",
           "width": 1550,
           "height": 1031,
-          "sha256": "12b20c79c67fc385e6b541eba0ca7827910546f1cb526825ef081fad3451d250",
-          "sourceSha256": "6850f0d316b1853d08e4c0b333ea85f3b85ab3c8db680b00f0eb97549ff6fc9f",
+          "sha256": "3cbfe2ebdf0c9a08c6ad2a89853396524dce1c515cffb70f5fb47465e6e66e82",
+          "sourceSha256": "3cbfe2ebdf0c9a08c6ad2a89853396524dce1c515cffb70f5fb47465e6e66e82",
           "sources": [
             {
               "src": "assets/screens/anko-helper/diafano-2/768.webp",
@@ -4484,8 +4481,8 @@
           "base": "assets/screens/anko-helper/diafano-3",
           "width": 1550,
           "height": 1031,
-          "sha256": "b18396ae47047104276cb9452ae2b18d2406cda9191fd01c3bf34c59ce54d6ec",
-          "sourceSha256": "9a42609722bbbaafcce0d654f722a8ae12677828508a0baf0c5501def821fa59",
+          "sha256": "48dd49646f9b6d89a5c5598349ef604644a35b43edfd95167c5286f3dcc83fcf",
+          "sourceSha256": "48dd49646f9b6d89a5c5598349ef604644a35b43edfd95167c5286f3dcc83fcf",
           "sources": [
             {
               "src": "assets/screens/anko-helper/diafano-3/768.webp",
