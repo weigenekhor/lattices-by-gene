@@ -13,19 +13,18 @@ function animate(element,frames,options){
 // A single event-driven scroll pass controls the two handoffs; nothing runs at rest.
 const hero=document.querySelector('.hero');
 const sequence=hero.querySelector('.hero-sequence'),stage=hero.querySelector('.product-stage');
-const credit=document.querySelector('.author-credit'),authorSection=document.querySelector('.authorship'),ghost=document.querySelector('.author-ghost');
-const opening=document.querySelector('.experience-opening'),principles=document.querySelector('.principles'),cycle=document.querySelector('.principle-cycle');
-let frame=0,rest=90,originTop=0,thinkingTop=0,authorTop=0;
+const credit=document.querySelector('.author-credit');
+const opening=document.querySelector('.experience-opening'),principles=document.querySelector('.principles');
+let frame=0,rest=90,originTop=0,thinkingTop=0;
 function measure(){
  rest=Math.max(32,(innerHeight-stage.offsetHeight)/2);
  originTop=sequence.getBoundingClientRect().top+scrollY;
  thinkingTop=principles.getBoundingClientRect().top+scrollY;
- authorTop=authorSection?.getBoundingClientRect().top+scrollY||0;
  stage.style.setProperty('--product-rest',`${rest}px`);schedule();
 }
 function render(){
  frame=0;
- if(reduced.matches||narrow.matches){hero.style.removeProperty('--product-y');hero.style.removeProperty('--intro-y');hero.style.removeProperty('--intro-opacity');hero.style.removeProperty('--product-presence');ghost?.style.removeProperty('--ghost-rise');return;}
+ if(reduced.matches||narrow.matches){hero.style.removeProperty('--product-y');hero.style.removeProperty('--intro-y');hero.style.removeProperty('--intro-opacity');hero.style.removeProperty('--product-presence');return;}
  const approach=smooth(scrollY/Math.max(1,originTop-rest));
  const handoff=smooth((scrollY+innerHeight*.85-thinkingTop)/Math.max(1,innerHeight*.85));
  const pixelRatio=window.devicePixelRatio||1;
@@ -33,8 +32,6 @@ function render(){
  hero.style.setProperty('--intro-y',`${-18*approach}px`);
  hero.style.setProperty('--intro-opacity',`${1-.34*approach}`);
  hero.style.setProperty('--product-presence',`${1-.12*handoff}`);
- const authorReveal=smooth((scrollY+innerHeight*.86-authorTop)/Math.max(1,innerHeight*.62));
- ghost?.style.setProperty('--ghost-rise',`${(1-authorReveal)*14}px`);
 }
 function schedule(){if(!frame)frame=requestAnimationFrame(render);}
 window.addEventListener('scroll',schedule,{...options,passive:true});window.addEventListener('resize',measure,{...options,passive:true});
@@ -64,18 +61,6 @@ const creditsObserver=new IntersectionObserver(entries=>{
 },{threshold:0,rootMargin:'0px 0px -8% 0px'});
 creditsObserver.observe(credit);
 if(reduced.matches)revealCredits();
-let ghostFrame=0,ghostX=0,ghostY=0,targetGhostX=0,targetGhostY=0;
-const pointerFine=matchMedia('(hover:hover) and (pointer:fine)');
-function renderGhost(){
- ghostFrame=0;if(!ghost||reduced.matches||narrow.matches)return;
- ghostX+=(targetGhostX-ghostX)*.12;ghostY+=(targetGhostY-ghostY)*.12;
- ghost.style.setProperty('--ghost-x',`${ghostX.toFixed(2)}px`);ghost.style.setProperty('--ghost-y',`${ghostY.toFixed(2)}px`);
- if(Math.abs(targetGhostX-ghostX)>.02||Math.abs(targetGhostY-ghostY)>.02)ghostFrame=requestAnimationFrame(renderGhost);
-}
-if(authorSection&&ghost){
- authorSection.addEventListener('pointermove',event=>{if(!pointerFine.matches||narrow.matches||reduced.matches)return;const rect=authorSection.getBoundingClientRect();targetGhostX=((event.clientX-rect.left)/rect.width-.5)*10;targetGhostY=((event.clientY-rect.top)/rect.height-.5)*6;if(!ghostFrame)ghostFrame=requestAnimationFrame(renderGhost)},{passive:true,signal:lifetime.signal});
- authorSection.addEventListener('pointerleave',()=>{targetGhostX=0;targetGhostY=0;if(!ghostFrame)ghostFrame=requestAnimationFrame(renderGhost)},{signal:lifetime.signal});
-}
 reduced.addEventListener('change',()=>{if(reduced.matches){revealCredits();for(const motion of running)motion.finish();}measure();},options);
 narrow.addEventListener('change',measure,options);
-window.addEventListener('pagehide',event=>{if(!event.persisted){lifetime.abort();geometry.disconnect();creditsObserver.disconnect();cancelAnimationFrame(frame);cancelAnimationFrame(ghostFrame);for(const motion of running)motion.cancel();}},options);
+window.addEventListener('pagehide',event=>{if(!event.persisted){lifetime.abort();geometry.disconnect();creditsObserver.disconnect();cancelAnimationFrame(frame);for(const motion of running)motion.cancel();}},options);

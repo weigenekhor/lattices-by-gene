@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import vm from 'node:vm';
 const source=await fs.readFile('site-motion.js','utf8');
-const reveal=source.slice(source.indexOf('function revealCredits()'),source.indexOf('let ghostFrame='));
+const reveal=source.slice(source.indexOf('function revealCredits()'),source.indexOf("reduced.addEventListener('change'"));
 function setup(reduce=false){
  let callback,observed,disconnected=false;const calls=[];
  const credit={dataset:{},querySelector:selector=>selector};
