@@ -48,7 +48,7 @@ html.js:not(.native-ready) .product-rig{opacity:0!important}
 .author-links svg{opacity:.65;transition:transform 180ms var(--ease),opacity 180ms}
 .author-links a:hover svg{transform:translate(3px,-3px);opacity:1}
 .ending{border-top:1px solid var(--border);padding-block:32px 48px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-.lattices-site :is(.website-nav.home-navigation,.ending){
+:is(.lattices-site,.gnx-site) :is(.website-nav,.ending){
  width:100%;
  padding-inline:max(var(--gutter),calc((100% - var(--page-max,1280px)) / 2))
 }
